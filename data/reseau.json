@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-18T15:10:00Z",
+ "updated": "2026-12-18T15:15:14Z",
  "articles": [
   {
    "id": "f470eb3c180c",
@@ -198,6 +198,28 @@
    "source": "cisco-psirt",
    "category": "reseau",
    "published": "2026-12-04T21:28:40Z",
+   "image": ""
+  },
+  {
+   "id": "1e19d4218224",
+   "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules",
+   "url": "https://azure.microsoft.com/updates?id=582030",
+   "summary": "Wildcard domain support in Azure Firewall network rules is now generally available. This capability enables customers to use wildcard patterns, such as *.contoso.com, when defining FQDN-based network rules. Wildcard support makes it easier…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "reseau",
+   "published": "2026-11-23T18:51:31Z",
+   "image": ""
+  },
+  {
+   "id": "a76c07e35ace",
+   "title": "[Launched] Generally Available: WAF Insights for Azure Application Gateway",
+   "url": "https://azure.microsoft.com/updates?id=579280",
+   "summary": "WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "reseau",
+   "published": "2026-11-23T18:02:38Z",
    "image": ""
   }
  ]

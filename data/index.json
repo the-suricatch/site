@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T15:10:00Z",
+ "updated": "2026-12-18T15:15:14Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 89
+   "count": 2002
   },
   {
    "id": "cyber",
@@ -15,22 +15,22 @@
   {
    "id": "reseau",
    "label": "Réseau",
-   "count": 18
+   "count": 20
   },
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 11
+   "count": 12
   },
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 7
+   "count": 48
   },
   {
    "id": "ia",
    "label": "IA",
-   "count": 4
+   "count": 23
   },
   {
    "id": "autre",

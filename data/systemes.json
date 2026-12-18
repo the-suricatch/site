@@ -1,6 +1,6 @@
 {
  "category": "systemes",
- "updated": "2026-12-18T15:10:00Z",
+ "updated": "2026-12-18T15:15:14Z",
  "articles": [
   {
    "id": "e6c352ec5961",
@@ -121,6 +121,17 @@
    "source": "fortiguard-psirt",
    "category": "systemes",
    "published": "2026-12-09T07:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "525ebe3b9195",
+   "title": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
+   "url": "https://azure.microsoft.com/updates?id=581048",
+   "summary": "Azure Backup now supports cross-subscription backup for Azure Virtual Machines, enabling customers to protect VMs using a Recovery Services vault located in a different Azure subscription within the same tenant.This capability allows…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "systemes",
+   "published": "2026-11-18T18:00:04Z",
    "image": ""
   }
  ]
