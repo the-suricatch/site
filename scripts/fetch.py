@@ -28,6 +28,8 @@ NS = {
     "media": "http://search.yahoo.com/mrss/",
 }
 
+CTRL_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f]")
+BARE_AMP_RE = re.compile(r"&(?!(?:[A-Za-z]+|#\d+|#x[0-9A-Fa-f]+);)")
 TAG_RE = re.compile(r"<[^>]+>")
 SPACE_RE = re.compile(r"\s+")
 # Pied de page ajouté par WordPress : « Le post X a été publié sur Y. »
@@ -76,7 +78,14 @@ def extract_image(el):
 
 def parse_feed(xml_bytes: bytes):
     """Retourne une liste de dicts bruts (title, link, author, date, summary, tags)."""
-    root = ET.fromstring(xml_bytes)
+    try:
+        root = ET.fromstring(xml_bytes)
+    except ET.ParseError:
+        # Flux mal formé (caractères de contrôle, « & » non échappé) : on nettoie et on réessaye
+        text = xml_bytes.decode("utf-8", errors="replace")
+        text = CTRL_RE.sub("", text)
+        text = BARE_AMP_RE.sub("&amp;", text)
+        root = ET.fromstring(text.encode("utf-8"))
     items = []
     if root.tag.endswith("feed"):  # Atom
         for e in root.findall("atom:entry", NS):
@@ -156,6 +165,10 @@ def main() -> int:
                 existing[a["id"]] = a
         except (json.JSONDecodeError, KeyError):
             print(f"⚠️  {f.name} illisible, ignoré", file=sys.stderr)
+
+    # Supprime les articles dont la source a été retirée de sources.json
+    known = {s["id"] for s in cfg["sources"]}
+    existing = {k: a for k, a in existing.items() if a["source"] in known}
 
     # Reclasse les articles déjà stockés (catégories ou mots-clés modifiés dans sources.json)
     defaults = {s["id"]: s.get("default_category", "autre") for s in cfg["sources"]}

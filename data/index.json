@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T15:15:14Z",
+ "updated": "2026-12-18T15:24:10Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 2002
+   "count": 89
   },
   {
    "id": "cyber",
@@ -15,7 +15,7 @@
   {
    "id": "reseau",
    "label": "Réseau",
-   "count": 20
+   "count": 21
   },
   {
    "id": "systemes",
@@ -25,12 +25,12 @@
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 48
+   "count": 57
   },
   {
    "id": "ia",
    "label": "IA",
-   "count": 23
+   "count": 11
   },
   {
    "id": "autre",
@@ -62,10 +62,6 @@
   {
    "id": "cisa-advisories",
    "name": "CISA · Avis et alertes (CVE)"
-  },
-  {
-   "id": "msrc-blog",
-   "name": "Microsoft Security Response Center"
   },
   {
    "id": "ms-security-blog",
