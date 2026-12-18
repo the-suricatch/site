@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-18T14:55:56Z",
+ "updated": "2026-12-18T15:05:50Z",
  "articles": [
   {
    "id": "ad479af52c11",
@@ -11,6 +11,28 @@
    "source": "it-connect",
    "category": "ia",
    "published": "2026-12-16T06:29:00Z",
+   "image": ""
+  },
+  {
+   "id": "dedb8d5ba319",
+   "title": "ClickFix campaign targets crypto users with AI coding agent",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+   "summary": "Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.",
+   "author": "Sagar Patil",
+   "source": "ms-security-blog",
+   "category": "ia",
+   "published": "2026-12-08T19:31:32Z",
+   "image": ""
+  },
+  {
+   "id": "ec551370b659",
+   "title": "What’s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+   "author": "Lindsay Myers",
+   "source": "ms-security-blog",
+   "category": "ia",
+   "published": "2026-12-03T17:00:00Z",
    "image": ""
   }
  ]

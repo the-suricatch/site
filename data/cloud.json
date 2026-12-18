@@ -1,5 +1,50 @@
 {
  "category": "cloud",
- "updated": "2026-12-18T14:55:56Z",
- "articles": []
+ "updated": "2026-12-18T15:05:50Z",
+ "articles": [
+  {
+   "id": "0c6ccb3ec762",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.",
+   "author": "FORGE Lab",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-17T21:07:16Z",
+   "image": ""
+  },
+  {
+   "id": "84dc40921549",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.",
+   "author": "Ran Rosin",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-15T19:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "374d4439d3e6",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular…",
+   "author": "Microsoft Threat Intelligence",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-11T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "901aa98df3c5",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.",
+   "author": "Microsoft Security Team",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-10T20:37:18Z",
+   "image": ""
+  }
+ ]
 }

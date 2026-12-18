@@ -1,31 +1,31 @@
 {
- "updated": "2026-12-18T14:55:56Z",
+ "updated": "2026-12-18T15:05:50Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 9
+   "count": 84
   },
   {
    "id": "reseau",
    "label": "Réseau",
-   "count": 0
+   "count": 34
   },
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 5
+   "count": 15
   },
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 0
+   "count": 4
   },
   {
    "id": "ia",
    "label": "IA",
-   "count": 1
+   "count": 3
   },
   {
    "id": "autre",
@@ -37,6 +37,50 @@
   {
    "id": "it-connect",
    "name": "IT-Connect"
+  },
+  {
+   "id": "cert-fr-avis",
+   "name": "CERT-FR · Avis de sécurité"
+  },
+  {
+   "id": "cert-fr-alertes",
+   "name": "CERT-FR · Alertes"
+  },
+  {
+   "id": "cert-fr-cti",
+   "name": "CERT-FR · Menaces et incidents"
+  },
+  {
+   "id": "cert-fr-actualites",
+   "name": "CERT-FR · Actualités"
+  },
+  {
+   "id": "cisa-advisories",
+   "name": "CISA · Avis et alertes (CVE)"
+  },
+  {
+   "id": "msrc-blog",
+   "name": "Microsoft Security Response Center"
+  },
+  {
+   "id": "ms-security-blog",
+   "name": "Microsoft Security Blog"
+  },
+  {
+   "id": "ms-m365-blog",
+   "name": "Microsoft 365 Blog"
+  },
+  {
+   "id": "azure-updates",
+   "name": "Azure Updates"
+  },
+  {
+   "id": "cisco-psirt",
+   "name": "Cisco Security Advisories"
+  },
+  {
+   "id": "fortiguard-psirt",
+   "name": "Fortinet PSIRT"
   }
  ]
 }
