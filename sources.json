@@ -5,27 +5,136 @@
     {
       "id": "cyber",
       "label": "Cybersécurité",
-      "keywords": ["cyber", "cybersécurité", "sécurité", "faille", "vulnérabilité", "cve", "ransomware", "malware", "phishing", "hameçonnage", "piratage", "pirate", "attaque", "zero-day", "0-day", "exploit", "exploitée", "fuite de données", "backdoor", "botnet", "cert-fr", "anssi", "edr", "mfa", "authentification"]
+      "keywords": [
+        "cyber",
+        "cybersécurité",
+        "sécurité",
+        "faille",
+        "vulnérabilité",
+        "cve",
+        "ransomware",
+        "malware",
+        "phishing",
+        "hameçonnage",
+        "piratage",
+        "pirate",
+        "attaque",
+        "zero-day",
+        "0-day",
+        "exploit",
+        "exploitée",
+        "fuite de données",
+        "backdoor",
+        "botnet",
+        "cert-fr",
+        "anssi",
+        "edr",
+        "mfa",
+        "authentification"
+      ]
     },
     {
       "id": "reseau",
       "label": "Réseau",
-      "keywords": ["réseau", "réseaux", "wi-fi", "wifi", "vpn", "firewall", "pare-feu", "fortigate", "fortinet", "cisco", "switch", "routeur", "dns", "dhcp", "bgp", "sd-wan", "vlan", "5g", "fibre", "tcp", "ipv6", "ubiquiti", "unifi", "pfsense", "opnsense", "proxmox"]
+      "keywords": [
+        "réseau",
+        "réseaux",
+        "wi-fi",
+        "wifi",
+        "vpn",
+        "firewall",
+        "pare-feu",
+        "fortigate",
+        "fortinet",
+        "cisco",
+        "switch",
+        "routeur",
+        "dns",
+        "dhcp",
+        "bgp",
+        "sd-wan",
+        "vlan",
+        "5g",
+        "fibre",
+        "tcp",
+        "ipv6",
+        "ubiquiti",
+        "unifi",
+        "pfsense",
+        "opnsense",
+        "proxmox"
+      ]
     },
     {
       "id": "systemes",
       "label": "Systèmes",
-      "keywords": ["windows", "windows server", "linux", "ubuntu", "debian", "active directory", "powershell", "hyper-v", "vmware", "esxi", "serveur", "sauvegarde", "backup", "docker", "kubernetes", "macos", "gpo", "veeam", "nas", "synology", "stockage"]
+      "keywords": [
+        "windows",
+        "windows server",
+        "linux",
+        "ubuntu",
+        "debian",
+        "active directory",
+        "powershell",
+        "hyper-v",
+        "vmware",
+        "esxi",
+        "serveur",
+        "sauvegarde",
+        "backup",
+        "docker",
+        "kubernetes",
+        "macos",
+        "gpo",
+        "veeam",
+        "nas",
+        "synology",
+        "stockage"
+      ]
     },
     {
       "id": "cloud",
       "label": "Cloud & M365",
-      "keywords": ["microsoft 365", "m365", "office 365", "entra", "intune", "azure", "exchange online", "sharepoint", "teams", "onedrive", "defender", "copilot", "aws", "gcp", "google cloud", "cloud", "saas"]
+      "keywords": [
+        "microsoft 365",
+        "m365",
+        "office 365",
+        "entra",
+        "intune",
+        "azure",
+        "exchange online",
+        "sharepoint",
+        "teams",
+        "onedrive",
+        "defender",
+        "copilot",
+        "aws",
+        "gcp",
+        "google cloud",
+        "cloud",
+        "saas"
+      ]
     },
     {
       "id": "ia",
       "label": "IA",
-      "keywords": ["ia", "intelligence artificielle", "llm", "chatgpt", "openai", "claude", "anthropic", "gemini", "mistral", "agent", "agents", "machine learning", "deep learning", "ollama", "mcp"]
+      "keywords": [
+        "ia",
+        "intelligence artificielle",
+        "llm",
+        "chatgpt",
+        "openai",
+        "claude",
+        "anthropic",
+        "gemini",
+        "mistral",
+        "agent",
+        "agents",
+        "machine learning",
+        "deep learning",
+        "ollama",
+        "mcp"
+      ]
     },
     {
       "id": "autre",
@@ -39,6 +148,72 @@
       "name": "IT-Connect",
       "url": "https://www.it-connect.fr/feed/",
       "default_category": "systemes"
+    },
+    {
+      "id": "cert-fr-avis",
+      "name": "CERT-FR · Avis de sécurité",
+      "url": "https://cert.cyber.gouv.fr/avis/feed/",
+      "default_category": "cyber"
+    },
+    {
+      "id": "cert-fr-alertes",
+      "name": "CERT-FR · Alertes",
+      "url": "https://cert.cyber.gouv.fr/alerte/feed/",
+      "default_category": "cyber"
+    },
+    {
+      "id": "cert-fr-cti",
+      "name": "CERT-FR · Menaces et incidents",
+      "url": "https://cert.cyber.gouv.fr/cti/feed/",
+      "default_category": "cyber"
+    },
+    {
+      "id": "cert-fr-actualites",
+      "name": "CERT-FR · Actualités",
+      "url": "https://cert.cyber.gouv.fr/actualite/feed/",
+      "default_category": "cyber"
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA · Avis et alertes (CVE)",
+      "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+      "default_category": "cyber"
+    },
+    {
+      "id": "msrc-blog",
+      "name": "Microsoft Security Response Center",
+      "url": "https://msrc.microsoft.com/blog/feed",
+      "default_category": "cloud"
+    },
+    {
+      "id": "ms-security-blog",
+      "name": "Microsoft Security Blog",
+      "url": "https://www.microsoft.com/en-us/security/blog/feed/",
+      "default_category": "cloud"
+    },
+    {
+      "id": "ms-m365-blog",
+      "name": "Microsoft 365 Blog",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=Microsoft365Blog",
+      "default_category": "cloud"
+    },
+    {
+      "id": "azure-updates",
+      "name": "Azure Updates",
+      "url": "https://azure.microsoft.com/en-us/updates/feed/",
+      "default_category": "cloud"
+    },
+    {
+      "id": "cisco-psirt",
+      "name": "Cisco Security Advisories",
+      "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
+      "default_category": "reseau"
+    },
+    {
+      "id": "fortiguard-psirt",
+      "name": "Fortinet PSIRT",
+      "url": "https://www.fortiguard.com/rss/ir.xml",
+      "default_category": "reseau"
     }
   ]
 }
