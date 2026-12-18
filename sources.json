@@ -3,6 +3,26 @@
   "summary_max_chars": 240,
   "categories": [
     {
+      "id": "cve",
+      "label": "CVE",
+      "keywords": [
+        "cve",
+        "vulnérabilité",
+        "vulnérabilités",
+        "vulnerability",
+        "vulnerabilities",
+        "advisory",
+        "advisories",
+        "avis de sécurité",
+        "kev",
+        "zero-day",
+        "0-day",
+        "patch",
+        "correctif",
+        "correctifs"
+      ]
+    },
+    {
       "id": "cyber",
       "label": "Cybersécurité",
       "keywords": [
@@ -177,7 +197,7 @@
       "id": "cisa-advisories",
       "name": "CISA · Avis et alertes (CVE)",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "default_category": "cyber"
+      "default_category": "cve"
     },
     {
       "id": "msrc-blog",
