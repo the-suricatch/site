@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:51:22Z",
+ "updated": "2026-12-18T15:56:37Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,12 +10,12 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 19
+   "count": 28
   },
   {
    "id": "reseau",
    "label": "Réseau",
-   "count": 34
+   "count": 35
   },
   {
    "id": "systemes",
@@ -78,6 +78,14 @@
   {
    "id": "fortiguard-psirt",
    "name": "Fortinet PSIRT"
+  },
+  {
+   "id": "zataz",
+   "name": "ZATAZ"
+  },
+  {
+   "id": "cybermalveillance",
+   "name": "Cybermalveillance.gouv.fr"
   }
  ]
 }

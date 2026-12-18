@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-18T15:51:22Z",
+ "updated": "2026-12-18T15:56:37Z",
  "articles": [
   {
    "id": "8f39e8fca37b",
@@ -23,6 +23,17 @@
    "category": "reseau",
    "published": "2026-12-17T19:43:20Z",
    "image": ""
+  },
+  {
+   "id": "a093f78fcc0d",
+   "title": "Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics",
+   "url": "https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/",
+   "summary": "Cloudflare et OpenDNS quittent la Belgique, menaçant la connectivité des particuliers et des entreprises. Cet article Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "reseau",
+   "published": "2026-12-17T17:08:28Z",
+   "image": "https://www.zataz.com/wp-content/uploads/DNS_Belgique.jpg"
   },
   {
    "id": "5e770780f62d",

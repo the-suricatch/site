@@ -1,7 +1,51 @@
 {
  "category": "cyber",
- "updated": "2026-12-18T15:51:22Z",
+ "updated": "2026-12-18T15:56:37Z",
  "articles": [
+  {
+   "id": "4ac1a0fb6b55",
+   "title": "Booking.com : alerte sur les données d’identité",
+   "url": "https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/",
+   "summary": "Booking.com alerte sur une fuite d’identités. Quels risques pour les voyageurs et comment se protéger ? Cet article Booking.com : alerte sur les données d’identité est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-18T15:25:28Z",
+   "image": "https://www.zataz.com/wp-content/uploads/fuite_booking.jpg"
+  },
+  {
+   "id": "1803fe7d0923",
+   "title": "Alerte ZATAZ : attention à la fausse mise à jour Ledger",
+   "url": "https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/",
+   "summary": "ZATAZ alerte sur une fausse mise à jour Ledger destinée à piéger les détenteurs de cryptomonnaies. Cet article Alerte ZATAZ : attention à la fausse mise à jour Ledger est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-18T15:10:38Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Ledger_fraude.jpg"
+  },
+  {
+   "id": "5012bdd65138",
+   "title": "Paiement en ligne : cloisonner pour mieux se protéger",
+   "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
+   "summary": "Carte prépayée : cloisonnez vos paiements en ligne pour limiter votre exposition aux risques de fraude. Cet article Paiement en ligne : cloisonner pour mieux se protéger est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-18T13:31:00Z",
+   "image": "https://www.zataz.com/wp-content/uploads/bureau-travail.png"
+  },
+  {
+   "id": "2b015a6c456f",
+   "title": "Cormeilles-en-Parisis : Majin diffuse 225 979 documents",
+   "url": "https://www.zataz.com/cormeilles-en-parisis-majin-diffuse-225-979-documents/",
+   "summary": "Cyberattaque à Cormeilles-en-Parisis : Majin revendique la diffusion de 225 979 documents dérobés à la mairie. Cet article Cormeilles-en-Parisis : Majin diffuse 225 979 documents est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-18T10:06:09Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Corneille_majin.jpg"
+  },
   {
    "id": "0c6ccb3ec762",
    "title": "How Project Hyenas found a missing reference in ksmbd",
@@ -14,6 +58,17 @@
    "image": ""
   },
   {
+   "id": "b56575d16a18",
+   "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
+   "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
+   "summary": "NIS 2, cyberattaques et fuites de données : Marie-Agnès Poussier-Winsback répond aux questions de ZATAZ. Cet article NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback est…",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-17T16:28:19Z",
+   "image": "https://www.zataz.com/wp-content/uploads/4m_nis2.jpg"
+  },
+  {
    "id": "6f99cceab84d",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
    "url": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
@@ -23,6 +78,28 @@
    "category": "cyber",
    "published": "2026-12-17T15:08:21Z",
    "image": ""
+  },
+  {
+   "id": "d7e5f9e72ae7",
+   "title": "Ce que l’IA change dans le métier d’expert en cybersécurité",
+   "url": "https://www.zataz.com/expert-cybersecurite-intelligence-artificielle/",
+   "summary": "L'intelligence artificielle transforme le métier d'expert en cybersécurité, ses outils, ses missions et ses compétences. Cet article Ce que l’IA change dans le métier d’expert en cybersécurité est apparu en premier sur ZATAZ.COM .",
+   "author": "Auteur exterieur",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-17T15:00:09Z",
+   "image": "https://www.zataz.com/wp-content/uploads/mot-de-passe-bureau-image-zataz.png"
+  },
+  {
+   "id": "9c7e44635632",
+   "title": "Vestiaire Collective : fuite de données d’anciens clients",
+   "url": "https://www.zataz.com/vestiaire-collective-fuite-de-donnees-danciens-clients/",
+   "summary": "Vestiaire Collective révèle une fuite de données touchant les données personnelles d’anciens utilisateurs. Cet article Vestiaire Collective : fuite de données d’anciens clients est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-17T13:34:28Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Vestiaire_alerte.jpg"
   },
   {
    "id": "8b01381e166a",
@@ -89,6 +166,28 @@
    "category": "cyber",
    "published": "2026-12-15T19:15:00Z",
    "image": ""
+  },
+  {
+   "id": "7a80a0750f4b",
+   "title": "Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire",
+   "url": "https://www.zataz.com/retrospective-2026-cybercriminalite/",
+   "summary": "Cybercriminalité 2026 : retour sur les piratages, fuites de données et sabotages qui ont marqué l’année. Cet article Cyberattaques et cybercriminalité en 2026 dans le monde, le bilan d’une année noire est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-15T15:00:04Z",
+   "image": "https://www.zataz.com/wp-content/uploads/2026_annee_hack.jpg"
+  },
+  {
+   "id": "b95594f90311",
+   "title": "NIS2 et fuites de données : ce que change le texte",
+   "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
+   "summary": "Le projet de loi Résilience transpose NIS2 et précise l’information du public face aux risques après une fuite de données. Cet article NIS2 et fuites de données : ce que change le texte est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-15T10:41:15Z",
+   "image": "https://www.zataz.com/wp-content/uploads/NIS2_france.jpg"
   },
   {
    "id": "2e3d2a824b63",
