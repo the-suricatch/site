@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-18T15:15:14Z",
+ "updated": "2026-12-18T15:16:52Z",
  "articles": [
   {
    "id": "489c3a872b53",
@@ -91,39 +91,6 @@
    "image": ""
   },
   {
-   "id": "8b7c474bc893",
-   "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581333",
-   "summary": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:16:32Z",
-   "image": ""
-  },
-  {
-   "id": "e450fed4f95b",
-   "title": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581338",
-   "summary": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:15:04Z",
-   "image": ""
-  },
-  {
-   "id": "29511465ef21",
-   "title": "[In preview] Public Preview: IQ Retriever Zero in Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581343",
-   "summary": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:13:44Z",
-   "image": ""
-  },
-  {
    "id": "0ffdc67fff9b",
    "title": "[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
    "url": "https://azure.microsoft.com/updates?id=581358",
@@ -146,72 +113,6 @@
    "image": ""
   },
   {
-   "id": "c9b6a0614bf4",
-   "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581368",
-   "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:08:46Z",
-   "image": ""
-  },
-  {
-   "id": "244aaad12d7b",
-   "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581378",
-   "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T20:32:57Z",
-   "image": ""
-  },
-  {
-   "id": "231477b57782",
-   "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581383",
-   "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T20:31:40Z",
-   "image": ""
-  },
-  {
-   "id": "23554844339f",
-   "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581388",
-   "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T20:29:36Z",
-   "image": ""
-  },
-  {
-   "id": "5cfc9f6214ec",
-   "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581393",
-   "summary": "Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints. Set model to your model router deployment name to add automatic model selection to Responses-based…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T20:28:24Z",
-   "image": ""
-  },
-  {
-   "id": "746d25d40f4e",
-   "title": "[In preview] Public Preview: Use model router with AI Gateway",
-   "url": "https://azure.microsoft.com/updates?id=581398",
-   "summary": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T20:15:53Z",
-   "image": ""
-  },
-  {
    "id": "450fda41dfae",
    "title": "[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code",
    "url": "https://azure.microsoft.com/updates?id=581478",
@@ -220,39 +121,6 @@
    "source": "azure-updates",
    "category": "ia",
    "published": "2026-11-23T20:13:42Z",
-   "image": ""
-  },
-  {
-   "id": "f03764e801e5",
-   "title": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
-   "url": "https://azure.microsoft.com/updates?id=581463",
-   "summary": "Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences surface relevant policies for agent types, models, toolboxes, and…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-21T00:45:13Z",
-   "image": ""
-  },
-  {
-   "id": "1e7651cd0e9b",
-   "title": "[In preview] Public Preview: Programmed Training in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581713",
-   "summary": "Programmed Training, an API for building your own post-training loop over open-weight models, is available in public preview in Microsoft Foundry. Access is available by request through the preview sign-up form.Managed training jobs work…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-20T22:58:28Z",
-   "image": ""
-  },
-  {
-   "id": "c5b7d92919e2",
-   "title": "[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581746",
-   "summary": "Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not only individual responses.A response can look correct on its own and still be part of a…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-20T22:56:51Z",
    "image": ""
   }
  ]

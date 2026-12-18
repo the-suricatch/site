@@ -200,9 +200,9 @@
       "default_category": "cve"
     },
     {
-      "id": "msrc-blog",
-      "name": "Microsoft Security Response Center",
-      "url": "https://api.msrc.microsoft.com/update-guide/rss",
+      "id": "msrc-blog-posts",
+      "name": "Microsoft Security Response Center · Blog",
+      "url": "https://msrc.microsoft.com/blog/feed",
       "default_category": "cloud"
     },
     {

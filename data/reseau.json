@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-18T15:15:14Z",
+ "updated": "2026-12-18T15:16:52Z",
  "articles": [
   {
    "id": "f470eb3c180c",
@@ -201,6 +201,17 @@
    "image": ""
   },
   {
+   "id": "dbfa8c6bacbf",
+   "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
+   "url": "https://azure.microsoft.com/updates?id=582247",
+   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "reseau",
+   "published": "2026-11-30T19:57:41Z",
+   "image": ""
+  },
+  {
    "id": "1e19d4218224",
    "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules",
    "url": "https://azure.microsoft.com/updates?id=582030",
@@ -212,14 +223,14 @@
    "image": ""
   },
   {
-   "id": "a76c07e35ace",
-   "title": "[Launched] Generally Available: WAF Insights for Azure Application Gateway",
-   "url": "https://azure.microsoft.com/updates?id=579280",
-   "summary": "WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can…",
+   "id": "f8841e03938b",
+   "title": "[In preview] Public Preview: Azure Firewall for Containers",
+   "url": "https://azure.microsoft.com/updates?id=581963",
+   "summary": "Azure Firewall for Containers extends Azure Firewall protection to containerized workloads, providing a centralized approach to securing network traffic for container environments. Customers can use Azure Firewall capabilities as part of…",
    "author": "",
    "source": "azure-updates",
    "category": "reseau",
-   "published": "2026-11-23T18:02:38Z",
+   "published": "2026-11-20T20:05:17Z",
    "image": ""
   }
  ]
