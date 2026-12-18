@@ -1,7 +1,18 @@
 {
  "category": "reseau",
- "updated": "2026-12-18T15:49:39Z",
+ "updated": "2026-12-18T15:51:22Z",
  "articles": [
+  {
+   "id": "8f39e8fca37b",
+   "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nginx-nov-2026-e8jska2s?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20nginx%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "summary": "On November 18, 2026, nginx announced the availability of a fix for multiple critical vulnerabilities in nginx that could lead to remote code execution. These vulnerabilities affect nginx releases 1.9.5 through 1.31.8 and is fixed in…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-17T20:53:21Z",
+   "image": ""
+  },
   {
    "id": "f470eb3c180c",
    "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
@@ -14,14 +25,25 @@
    "image": ""
   },
   {
-   "id": "bb877131d17d",
-   "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT…",
-   "author": "CISA",
-   "source": "cisa-advisories",
+   "id": "5e770780f62d",
+   "title": "Vulnerability in Oracle OpenJDK (Java4Shell) Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-nov2026-java-rce-eCa6ss9z?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20Oracle%20OpenJDK%20(Java4Shell)%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "summary": "On November 17, 2026, Oracle announced the availability of fixes for a vulnerability in OpenJDK that could lead to remote code execution identified by CVE-2026-114938. The vulnerability affects OpenJDK Java 17.0.6 and later on x86-64…",
+   "author": "",
+   "source": "cisco-psirt",
    "category": "reseau",
-   "published": "2026-12-17T12:00:00Z",
+   "published": "2026-12-16T16:44:54Z",
+   "image": ""
+  },
+  {
+   "id": "9978b73a2f3b",
+   "title": "Cisco Advance Notification for Publication of December 16, 2026, Security Advisories",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-notice-j8koP0jH?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Advance%20Notification%20for%20Publication%20of%20December%2016,%202026,%20Security%20Advisories%26vs_k=1",
+   "summary": "On December 16, 2026, the Cisco Product Security Incident Response Team (PSIRT) published the following advisories: Cisco Security Advisory CVE ID Security Impact Rating CVSS Base Score Cisco Secure Firewall Adaptive Security Appliance and…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-16T16:00:53Z",
    "image": ""
   },
   {
@@ -36,6 +58,17 @@
    "image": ""
   },
   {
+   "id": "2d0967b75dcc",
+   "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
+   "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-10T22:30:25Z",
+   "image": ""
+  },
+  {
    "id": "d6f3692f98dc",
    "title": "Out-of-bound write",
    "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-281",
@@ -44,6 +77,50 @@
    "source": "fortiguard-psirt",
    "category": "reseau",
    "published": "2026-12-10T07:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "bc11b4ad3e74",
+   "title": "Vulnerabilities in Node.js and Brotli Affecting Cisco Products: October 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-oct2026-node-js-Jj3SQ19u?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerabilities%20in%20Node.js%20and%20Brotli%20Affecting%20Cisco%20Products:%20October%202026%26vs_k=1",
+   "summary": "On October 21, 2026, Node.js announced the availability of fixes for multiple vulnerabilities across the following supported release lines: 22.x, 24.x, and 26.x. These vulnerabilities impact critical operations such as the Brotli decoder…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-09T18:24:24Z",
+   "image": ""
+  },
+  {
+   "id": "5fda05b7639a",
+   "title": "Cisco Secure Email Gateway Code Injection Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Email%20Gateway%20Code%20Injection%20Vulnerability%26vs_k=1",
+   "summary": "A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root privileges on the underlying…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-09T16:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "6ab77489b873",
+   "title": "Path confusion vulnerability in GUI",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-280",
+   "summary": "CVSSv3 Score: 9.8 An Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') [CWE-22] in the GUI may allow a remote unauthenticated attacker to bypass the authentication and execute any requests as an…",
+   "author": "",
+   "source": "fortiguard-psirt",
+   "category": "reseau",
+   "published": "2026-12-09T07:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "57a52b16008e",
+   "title": "Multiple Improper Access Control vulnerabilities inside API endpoints",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-283",
+   "summary": "CVSSv3 Score: 7.5 Improper Access Control vulnerabilities [CWE-284] in FortiSIEM may allow an attacker to disclose confidential information via crafted requests. Revised on 2026-12-09 00:00:00",
+   "author": "",
+   "source": "fortiguard-psirt",
+   "category": "reseau",
+   "published": "2026-12-09T07:00:00Z",
    "image": ""
   },
   {
@@ -201,6 +278,39 @@
    "image": ""
   },
   {
+   "id": "7ac97e42315d",
+   "title": "ClamAV Vulnerabilities Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-clamav-multi-e93M3vdA?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=ClamAV%20Vulnerabilities%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "summary": "Multiple vulnerabilities in ClamAV could allow a remote attacker to bypass configured file and scan time limits and cause a denial of service (DoS) condition, interrupting scanning operations. For more information about these…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-04T17:26:50Z",
+   "image": ""
+  },
+  {
+   "id": "15b9e222ab34",
+   "title": "Cisco Finesse Server-Side Request Forgery Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-finesse-ssrf-mmSuyugS?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Finesse%20Server-Side%20Request%20Forgery%20Vulnerability%26vs_k=1",
+   "summary": "A vulnerability in the web-based management interface of Cisco Finesse could allow an unauthenticated, remote attacker to conduct server-side request forgery (SSRF) attacks through an affected device. This vulnerability is due to improper…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-03T13:30:20Z",
+   "image": ""
+  },
+  {
+   "id": "57568f801dbe",
+   "title": "Vulnerability in PHP Affecting Cisco Products: November 2026",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-phpaftershell-nov-2026-kT9pL4Xe?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Vulnerability%20in%20PHP%20Affecting%20Cisco%20Products:%20November%202026%26vs_k=1",
+   "summary": "On November 19, 2026, the PHP Foundation announced the availability of security fixes that address a critical vulnerability that could lead to remote code execution. This vulnerability is identified by CVE-2026-126714. For information…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-12-01T16:11:16Z",
+   "image": ""
+  },
+  {
    "id": "dbfa8c6bacbf",
    "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
    "url": "https://azure.microsoft.com/updates?id=582247",
@@ -209,6 +319,17 @@
    "source": "azure-updates",
    "category": "reseau",
    "published": "2026-11-30T19:57:41Z",
+   "image": ""
+  },
+  {
+   "id": "3151e3a60c00",
+   "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20and%20UCS-Based%20Appliances%20UEFI%20Shell%20Secure%20Boot%20Bypass%20Vulnerability%26vs_k=1",
+   "summary": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of user or…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-11-25T18:29:45Z",
    "image": ""
   },
   {
@@ -223,6 +344,17 @@
    "image": ""
   },
   {
+   "id": "b154e045b40b",
+   "title": "Cisco Expressway Series Remote Code Execution Vulnerability",
+   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-vcs-static-cred-hr7EWZ8t?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Expressway%20Series%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+   "summary": "A vulnerability in the database service feature of Cisco Expressway Series could allow an unauthenticated, remote attacker with network access to a Cisco Expressway device to execute arbitrary operating system commands as root . This…",
+   "author": "",
+   "source": "cisco-psirt",
+   "category": "reseau",
+   "published": "2026-11-23T15:51:28Z",
+   "image": ""
+  },
+  {
    "id": "f8841e03938b",
    "title": "[In preview] Public Preview: Azure Firewall for Containers",
    "url": "https://azure.microsoft.com/updates?id=581963",
@@ -231,6 +363,17 @@
    "source": "azure-updates",
    "category": "reseau",
    "published": "2026-11-20T20:05:17Z",
+   "image": ""
+  },
+  {
+   "id": "8c171e133dd7",
+   "title": "NGINX vulnerabilities",
+   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
+   "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810…",
+   "author": "",
+   "source": "fortiguard-psirt",
+   "category": "reseau",
+   "published": "2026-11-20T07:00:00Z",
    "image": ""
   }
  ]
