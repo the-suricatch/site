@@ -157,6 +157,12 @@ def main() -> int:
         except (json.JSONDecodeError, KeyError):
             print(f"⚠️  {f.name} illisible, ignoré", file=sys.stderr)
 
+    # Reclasse les articles déjà stockés (catégories ou mots-clés modifiés dans sources.json)
+    defaults = {s["id"]: s.get("default_category", "autre") for s in cfg["sources"]}
+    for a in existing.values():
+        cat = categorize({"title": a["title"], "tags": []}, matchers, defaults.get(a["source"], "autre"))
+        a["category"] = cat if cat in valid_cats else "autre"
+
     errors, added = [], 0
     for src in cfg["sources"]:
         try:

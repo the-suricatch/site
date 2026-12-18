@@ -1,7 +1,29 @@
 {
  "category": "ia",
- "updated": "2026-12-18T15:05:50Z",
+ "updated": "2026-12-18T15:10:00Z",
  "articles": [
+  {
+   "id": "489c3a872b53",
+   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "url": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.",
+   "author": "Mickael Dorigny",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-17T08:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "6411083bf1c4",
+   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+   "url": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+   "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-16T15:17:26Z",
+   "image": ""
+  },
   {
    "id": "ad479af52c11",
    "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
@@ -22,17 +44,6 @@
    "source": "ms-security-blog",
    "category": "ia",
    "published": "2026-12-08T19:31:32Z",
-   "image": ""
-  },
-  {
-   "id": "ec551370b659",
-   "title": "What’s new in Microsoft Security: December 2026",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-   "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
-   "author": "Lindsay Myers",
-   "source": "ms-security-blog",
-   "category": "ia",
-   "published": "2026-12-03T17:00:00Z",
    "image": ""
   }
  ]

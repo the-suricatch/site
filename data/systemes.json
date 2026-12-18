@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-18T15:05:50Z",
+ "updated": "2026-12-18T15:10:00Z",
  "articles": [
+  {
+   "id": "e6c352ec5961",
+   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "url": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-17T05:58:15Z",
+   "image": ""
+  },
   {
    "id": "41b02c721383",
    "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
@@ -33,6 +44,17 @@
    "source": "it-connect",
    "category": "systemes",
    "published": "2026-12-16T16:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "f89a290305b3",
+   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+   "url": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T11:12:00Z",
    "image": ""
   },
   {
@@ -80,43 +102,10 @@
    "image": ""
   },
   {
-   "id": "abfbd315410f",
-   "title": "Multiples vulnérabilités dans Microsoft Windows (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1731/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une élévation de privilèges.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
-   "image": ""
-  },
-  {
    "id": "e22701a3a6e2",
    "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
    "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "ad0d023fbf2a",
-   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à…",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "b12179fde21e",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
    "author": "",
    "source": "cert-fr-avis",
    "category": "systemes",
@@ -132,39 +121,6 @@
    "source": "fortiguard-psirt",
    "category": "systemes",
    "published": "2026-12-09T07:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "0e490394aacf",
-   "title": "Multiples vulnérabilités dans Microsoft Windows (09 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1710/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Microsoft Windows. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-09T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "760864be3d5b",
-   "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-   "summary": "[Mise à jour du 17 décembre 2026] Microsoft confirme la présence d'un vers informatique exploitant la vulnérabilité CVE-2026-142748 (NemesIIS) [4]. Ce dernier scannant d'autres machines vulnérables et établissant un mécanisme de…",
-   "author": "",
-   "source": "cert-fr-alertes",
-   "category": "systemes",
-   "published": "2026-12-09T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "7ddd96786850",
-   "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-11-25T00:00:00Z",
    "image": ""
   }
  ]

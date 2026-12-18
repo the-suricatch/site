@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-18T15:05:50Z",
+ "updated": "2026-12-18T15:10:00Z",
  "articles": [
   {
    "id": "0c6ccb3ec762",
@@ -25,6 +25,28 @@
    "image": ""
   },
   {
+   "id": "2e3d2a824b63",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with…",
+   "author": "Microsoft Security Research",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-14T18:45:07Z",
+   "image": ""
+  },
+  {
+   "id": "48aed1f145d6",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive…",
+   "author": "Ron Pessner",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-12T03:20:24Z",
+   "image": ""
+  },
+  {
    "id": "374d4439d3e6",
    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
@@ -44,6 +66,17 @@
    "source": "ms-security-blog",
    "category": "cloud",
    "published": "2026-12-10T20:37:18Z",
+   "image": ""
+  },
+  {
+   "id": "ec551370b659",
+   "title": "What’s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+   "author": "Lindsay Myers",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-03T17:00:00Z",
    "image": ""
   }
  ]
