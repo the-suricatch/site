@@ -1,0 +1,44 @@
+{
+  "retention_days": 30,
+  "summary_max_chars": 240,
+  "categories": [
+    {
+      "id": "cyber",
+      "label": "Cybersécurité",
+      "keywords": ["cyber", "cybersécurité", "sécurité", "faille", "vulnérabilité", "cve", "ransomware", "malware", "phishing", "hameçonnage", "piratage", "pirate", "attaque", "zero-day", "0-day", "exploit", "exploitée", "fuite de données", "backdoor", "botnet", "cert-fr", "anssi", "edr", "mfa", "authentification"]
+    },
+    {
+      "id": "reseau",
+      "label": "Réseau",
+      "keywords": ["réseau", "réseaux", "wi-fi", "wifi", "vpn", "firewall", "pare-feu", "fortigate", "fortinet", "cisco", "switch", "routeur", "dns", "dhcp", "bgp", "sd-wan", "vlan", "5g", "fibre", "tcp", "ipv6", "ubiquiti", "unifi", "pfsense", "opnsense", "proxmox"]
+    },
+    {
+      "id": "systemes",
+      "label": "Systèmes",
+      "keywords": ["windows", "windows server", "linux", "ubuntu", "debian", "active directory", "powershell", "hyper-v", "vmware", "esxi", "serveur", "sauvegarde", "backup", "docker", "kubernetes", "macos", "gpo", "veeam", "nas", "synology", "stockage"]
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & M365",
+      "keywords": ["microsoft 365", "m365", "office 365", "entra", "intune", "azure", "exchange online", "sharepoint", "teams", "onedrive", "defender", "copilot", "aws", "gcp", "google cloud", "cloud", "saas"]
+    },
+    {
+      "id": "ia",
+      "label": "IA",
+      "keywords": ["ia", "intelligence artificielle", "llm", "chatgpt", "openai", "claude", "anthropic", "gemini", "mistral", "agent", "agents", "machine learning", "deep learning", "ollama", "mcp"]
+    },
+    {
+      "id": "autre",
+      "label": "Autres",
+      "keywords": []
+    }
+  ],
+  "sources": [
+    {
+      "id": "it-connect",
+      "name": "IT-Connect",
+      "url": "https://www.it-connect.fr/feed/",
+      "default_category": "systemes"
+    }
+  ]
+}

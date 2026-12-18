@@ -1,0 +1,105 @@
+{
+ "category": "cyber",
+ "updated": "2026-12-18T14:33:44Z",
+ "articles": [
+  {
+   "id": "6f99cceab84d",
+   "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
+   "url": "https://www.it-connect.fr/fortiweb-cve-2026-142383-faille-exploitee/",
+   "summary": "La faille critique CVE-2026-142383 de FortiWeb est exploitée pour créer des comptes admins pirates, qui survivent au patch. Voici ce qu'il faut savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-17T15:08:21Z",
+   "image": ""
+  },
+  {
+   "id": "489c3a872b53",
+   "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
+   "url": "https://www.it-connect.fr/skillspector-auditer-securite-skills-agents-ia/",
+   "summary": "Un skill peut-il voler vos identifiants ou exécuter du code sur votre poste ? Testez SkillSpector, le scanner open source de NVIDIA pour agents IA.",
+   "author": "Mickael Dorigny",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-17T08:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "8b01381e166a",
+   "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
+   "url": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
+   "summary": "Oracle24Shell (CVE-2026-127507) permet d'exécuter des commandes sur un serveur Oracle Database sans identifiant. Elle a 24 ans : voici comment s'en protéger.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-17T08:10:28Z",
+   "image": ""
+  },
+  {
+   "id": "e6c352ec5961",
+   "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
+   "url": "https://www.it-connect.fr/gpt-6-3-astra-code-iphone-video/",
+   "summary": "D'après la startup Intelligence, GPT-6.3 Astra a deviné en dix essais le code d'un iPhone dans 4 vidéos sur 5, écran caché. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-17T05:58:15Z",
+   "image": ""
+  },
+  {
+   "id": "c6c04f58413b",
+   "title": "Sécurité Active Directory : 7 bonnes résolutions pour 2027 à mettre en œuvre dès maintenant",
+   "url": "https://www.it-connect.fr/securite-active-directory-resolutions-2027/",
+   "summary": "Audit, mots de passe compromis, retour de congés, helpdesk, onboarding : 7 actions concrètes pour sécuriser votre Active Directory avant de démarrer 2027.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-16T16:24:13Z",
+   "image": ""
+  },
+  {
+   "id": "6411083bf1c4",
+   "title": "Sysmon : Microsoft réécrit son outil de journalisation en Rust avec l’aide de l’IA",
+   "url": "https://www.it-connect.fr/sysmon-15-3-rust-sysinternals/",
+   "summary": "Sysmon 15.3 repose sur une nouvelle implémentation en Rust, réalisée en grande partie avec l'IA agentique. D'autres outils Sysinternals suivront.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-16T15:17:26Z",
+   "image": ""
+  },
+  {
+   "id": "f89a290305b3",
+   "title": "NIS 2 : la loi Résilience est définitivement adoptée, voici ce qui attend plus de 15 000 organisations",
+   "url": "https://www.it-connect.fr/nis-2-loi-resilience-adoptee/",
+   "summary": "Le Parlement a définitivement adopté la loi Résilience, qui transpose NIS 2 avec plus de deux ans de retard. Qui est concerné et que faire ? Voici l'essentiel.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-16T11:12:00Z",
+   "image": ""
+  },
+  {
+   "id": "cef2cc5026ee",
+   "title": "NemesIIS Autohunt : ce ver informatique pirate tout seul les serveurs IIS non patchés",
+   "url": "https://www.it-connect.fr/nemesiis-autohunt-ver-serveurs-iis/",
+   "summary": "NemesIIS Autohunt, un ver repéré par ESET, exploite la faille CVE-2026-142748 pour pirater les serveurs IIS. La France fait partie de ses cibles prioritaires.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-16T06:58:00Z",
+   "image": ""
+  },
+  {
+   "id": "bd3eaee87a7e",
+   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+   "url": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+   "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-16T05:53:40Z",
+   "image": ""
+  }
+ ]
+}
