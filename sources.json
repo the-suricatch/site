@@ -209,6 +209,18 @@
       "name": "Fortinet PSIRT",
       "url": "https://www.fortiguard.com/rss/ir.xml",
       "default_category": "reseau"
+    },
+    {
+      "id": "zataz",
+      "name": "ZATAZ",
+      "url": "https://www.zataz.com/feed/",
+      "default_category": "cyber"
+    },
+    {
+      "id": "cybermalveillance",
+      "name": "Cybermalveillance.gouv.fr",
+      "url": "https://www.cybermalveillance.gouv.fr/feed",
+      "default_category": "cyber"
     }
   ]
 }
