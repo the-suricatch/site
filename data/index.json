@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:16:52Z",
+ "updated": "2026-12-18T15:24:10Z",
  "retention_days": 30,
  "categories": [
   {
@@ -62,10 +62,6 @@
   {
    "id": "cisa-advisories",
    "name": "CISA · Avis et alertes (CVE)"
-  },
-  {
-   "id": "msrc-blog-posts",
-   "name": "Microsoft Security Response Center · Blog"
   },
   {
    "id": "ms-security-blog",
