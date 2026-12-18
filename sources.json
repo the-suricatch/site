@@ -217,9 +217,15 @@
       "default_category": "cyber"
     },
     {
-      "id": "cybermalveillance",
-      "name": "Cybermalveillance.gouv.fr",
-      "url": "https://www.cybermalveillance.gouv.fr/feed",
+      "id": "lemagit-securite",
+      "name": "LeMagIT · Sécurité",
+      "url": "https://www.lemagit.fr/rss/Securite.xml",
+      "default_category": "cyber"
+    },
+    {
+      "id": "lmi-securite",
+      "name": "Le Monde Informatique · Sécurité",
+      "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
       "default_category": "cyber"
     }
   ]
