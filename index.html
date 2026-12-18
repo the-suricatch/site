@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f2f2f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="Suricatch : la veille IT qui guette et attrape l’actu — cybersécurité, réseau, systèmes, cloud et IA.">
+  <title>Suricatch</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/logo.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="bar" id="bar">
+    <div class="wrap">
+      <div class="title-row">
+        <div>
+          <h1><img class="logo" src="assets/logo.svg" alt="" width="34" height="34">Suricatch</h1>
+          <p class="subtitle" id="updated">Chargement…</p>
+        </div>
+        <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème"></button>
+      </div>
+
+      <label class="search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+        <input id="q" type="search" placeholder="Rechercher" autocomplete="off" enterkeyhint="search">
+      </label>
+
+      <nav class="segments" id="segments" aria-label="Catégories"></nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="list" aria-live="polite"></main>
+
+  <footer class="wrap foot">
+    <p>Mis à jour chaque matin à 8 h · articles conservés <span id="ret">30</span> jours</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-18T14:33:44Z",
+ "retention_days": 30,
+ "categories": [
+  {
+   "id": "cyber",
+   "label": "Cybersécurité",
+   "count": 9
+  },
+  {
+   "id": "reseau",
+   "label": "Réseau",
+   "count": 0
+  },
+  {
+   "id": "systemes",
+   "label": "Systèmes",
+   "count": 5
+  },
+  {
+   "id": "cloud",
+   "label": "Cloud & M365",
+   "count": 0
+  },
+  {
+   "id": "ia",
+   "label": "IA",
+   "count": 1
+  },
+  {
+   "id": "autre",
+   "label": "Autres",
+   "count": 0
+  }
+ ],
+ "sources": [
+  {
+   "id": "it-connect",
+   "name": "IT-Connect"
+  }
+ ]
+}

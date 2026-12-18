@@ -1,0 +1,61 @@
+{
+ "category": "systemes",
+ "updated": "2026-12-18T14:33:44Z",
+ "articles": [
+  {
+   "id": "41b02c721383",
+   "title": "Portable Markdown : ce nouveau format open source veut concurrencer le PDF",
+   "url": "https://www.it-connect.fr/portable-markdown-format-alternative-pdf/",
+   "summary": "Portable Markdown (PMD) est un format open source : un fichier texte éditable, avec ses polices et une mise en page fixe comme un PDF.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T17:49:00Z",
+   "image": ""
+  },
+  {
+   "id": "addf28a48f69",
+   "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+   "url": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+   "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T16:57:00Z",
+   "image": ""
+  },
+  {
+   "id": "7f566cd4a7ba",
+   "title": "Bon plan Noël 2026 : jusqu’à 60 € de remise sur les serrures connectées WELOCK",
+   "url": "https://www.it-connect.fr/bon-plan-welock-noel-nouvel-an-2026/",
+   "summary": "Pour les fêtes, WELOCK propose jusqu'à 60 € de remise sur trois serrures connectées : U81, ToucA51 Pro et PCB41 Plus. Codes promo, prix et conseils de choix.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T16:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "a10c28a38fac",
+   "title": "Le top du mini-PC chez VZMORE : les offres de Noël jusqu’à -27 % sur l’iX9 Max et l’AX9 Max",
+   "url": "https://www.it-connect.fr/bon-plan-vzmore-ix9-max-ax9-max-noel-2026/",
+   "summary": "Pour Noël, le mini PC VZMORE iX9 Max passe à 839,16 € au lieu de 1 149 € (-27 %) et l'AX9 Max descend à 1 310 €. Voici les codes promo à utiliser sur Amazon.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T10:35:02Z",
+   "image": ""
+  },
+  {
+   "id": "5380a6a40e58",
+   "title": "Alimentation d’un PC : pourquoi le nombre de watts ne suffit pas à dimensionner",
+   "url": "https://www.it-connect.fr/alimentation-pc-watts-dimensionner/",
+   "summary": "Pics transitoires, norme ATX 3.1, rendement 80 PLUS, protections : pourquoi le nombre de watts ne suffit pas pour choisir l'alimentation de votre PC.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-16T05:00:00Z",
+   "image": ""
+  }
+ ]
+}
