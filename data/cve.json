@@ -1,6 +1,6 @@
 {
  "category": "cve",
- "updated": "2026-12-18T15:25:58Z",
+ "updated": "2026-12-18T15:49:39Z",
  "articles": [
   {
    "id": "9573f03c5725",
@@ -9,6 +9,28 @@
    "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation…",
    "author": "",
    "source": "cert-fr-alertes",
+   "category": "cve",
+   "published": "2026-12-18T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "f1e1b1ed1067",
+   "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
+   "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-18T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "20aa3363962c",
+   "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
+   "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "author": "",
+   "source": "cert-fr-avis",
    "category": "cve",
    "published": "2026-12-18T00:00:00Z",
    "image": ""

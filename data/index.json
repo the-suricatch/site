@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T15:25:58Z",
+ "updated": "2026-12-18T15:49:39Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 89
+   "count": 91
   },
   {
    "id": "cyber",
@@ -66,10 +66,6 @@
   {
    "id": "ms-security-blog",
    "name": "Microsoft Security Blog"
-  },
-  {
-   "id": "ms-m365-blog",
-   "name": "Microsoft 365 Blog"
   },
   {
    "id": "azure-updates",
