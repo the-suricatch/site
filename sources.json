@@ -152,25 +152,25 @@
     {
       "id": "cert-fr-avis",
       "name": "CERT-FR · Avis de sécurité",
-      "url": "https://www.cert.ssi.gouv.fr/avis/feed/",
+      "url": "https://cert.cyber.gouv.fr/avis/feed/",
       "default_category": "cyber"
     },
     {
       "id": "cert-fr-alertes",
       "name": "CERT-FR · Alertes",
-      "url": "https://www.cert.ssi.gouv.fr/alerte/feed/",
+      "url": "https://cert.cyber.gouv.fr/alerte/feed/",
       "default_category": "cyber"
     },
     {
       "id": "cert-fr-cti",
       "name": "CERT-FR · Menaces et incidents",
-      "url": "https://www.cert.ssi.gouv.fr/cti/feed/",
+      "url": "https://cert.cyber.gouv.fr/cti/feed/",
       "default_category": "cyber"
     },
     {
       "id": "cert-fr-actualites",
       "name": "CERT-FR · Actualités",
-      "url": "https://www.cert.ssi.gouv.fr/actualite/feed/",
+      "url": "https://cert.cyber.gouv.fr/actualite/feed/",
       "default_category": "cyber"
     },
     {
