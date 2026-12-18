@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-18T15:49:39Z",
+ "updated": "2026-12-18T15:51:22Z",
  "articles": [
+  {
+   "id": "0c6ccb3ec762",
+   "title": "How Project Hyenas found a missing reference in ksmbd",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+   "summary": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.",
+   "author": "FORGE Lab",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-17T21:07:16Z",
+   "image": ""
+  },
   {
    "id": "6f99cceab84d",
    "title": "FortiWeb : la faille critique CVE-2026-142383 est exploitée pour créer des comptes admins pirates",
@@ -22,6 +33,17 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-17T08:10:28Z",
+   "image": ""
+  },
+  {
+   "id": "a1a1f392d3ea",
+   "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+   "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre…",
+   "author": "",
+   "source": "cert-fr-actualites",
+   "category": "cyber",
+   "published": "2026-12-17T00:00:00Z",
    "image": ""
   },
   {
@@ -58,14 +80,25 @@
    "image": ""
   },
   {
-   "id": "33555147599c",
-   "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
-   "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud…",
-   "author": "",
-   "source": "cert-fr-avis",
+   "id": "84dc40921549",
+   "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+   "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.",
+   "author": "Ran Rosin",
+   "source": "ms-security-blog",
    "category": "cyber",
-   "published": "2026-12-16T00:00:00Z",
+   "published": "2026-12-15T19:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "2e3d2a824b63",
+   "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with…",
+   "author": "Microsoft Security Research",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-14T18:45:07Z",
    "image": ""
   },
   {
@@ -80,6 +113,50 @@
    "image": ""
   },
   {
+   "id": "48aed1f145d6",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+   "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive…",
+   "author": "Ron Pessner",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-12T03:20:24Z",
+   "image": ""
+  },
+  {
+   "id": "da14fd789519",
+   "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+   "summary": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.",
+   "author": "Jeremiah Jasmin",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-11T21:40:18Z",
+   "image": ""
+  },
+  {
+   "id": "374d4439d3e6",
+   "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+   "summary": "To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular…",
+   "author": "Microsoft Threat Intelligence",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-11T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "901aa98df3c5",
+   "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
+   "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+   "summary": "How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.",
+   "author": "Microsoft Security Team",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-10T20:37:18Z",
+   "image": ""
+  },
+  {
    "id": "fac54ced4ba7",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
    "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
@@ -88,6 +165,17 @@
    "source": "cert-fr-actualites",
    "category": "cyber",
    "published": "2026-12-07T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "ec551370b659",
+   "title": "What’s new in Microsoft Security: December 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+   "summary": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.",
+   "author": "Lindsay Myers",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-03T17:00:00Z",
    "image": ""
   },
   {

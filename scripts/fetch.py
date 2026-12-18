@@ -172,8 +172,9 @@ def main() -> int:
 
     # Reclasse les articles déjà stockés (catégories ou mots-clés modifiés dans sources.json)
     defaults = {s["id"]: s.get("default_category", "autre") for s in cfg["sources"]}
+    forced = {s["id"]: s["force_category"] for s in cfg["sources"] if s.get("force_category")}
     for a in existing.values():
-        cat = categorize({"title": a["title"], "tags": []}, matchers, defaults.get(a["source"], "autre"))
+        cat = forced.get(a["source"]) or categorize({"title": a["title"], "tags": []}, matchers, defaults.get(a["source"], "autre"))
         a["category"] = cat if cat in valid_cats else "autre"
 
     errors, added = [], 0
@@ -190,7 +191,7 @@ def main() -> int:
             art_id = hashlib.sha1(it["link"].encode()).hexdigest()[:12]
             if art_id in existing:
                 continue
-            cat = categorize(it, matchers, src.get("default_category", "autre"))
+            cat = src.get("force_category") or categorize(it, matchers, src.get("default_category", "autre"))
             if cat not in valid_cats:
                 cat = "autre"
             existing[art_id] = {

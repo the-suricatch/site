@@ -1,6 +1,6 @@
 {
  "category": "systemes",
- "updated": "2026-12-18T15:49:39Z",
+ "updated": "2026-12-18T15:51:22Z",
  "articles": [
   {
    "id": "e6c352ec5961",
@@ -77,39 +77,6 @@
    "source": "it-connect",
    "category": "systemes",
    "published": "2026-12-16T05:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "268ebba5c62e",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1725/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "58cc8c6abc28",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1726/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et un déni de service.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "e22701a3a6e2",
-   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "systemes",
-   "published": "2026-12-11T00:00:00Z",
    "image": ""
   },
   {
