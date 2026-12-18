@@ -1,4 +1,4 @@
-name: Suricatch : mise à jour des articles
+name: "Suricatch : mise à jour des articles"
 
 on:
   schedule:
