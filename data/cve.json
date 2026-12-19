@@ -1,7 +1,18 @@
 {
  "category": "cve",
- "updated": "2026-12-18T15:56:37Z",
+ "updated": "2026-12-19T07:42:45Z",
  "articles": [
+  {
+   "id": "a9ddf10af16b",
+   "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command…",
+   "author": "CISA",
+   "source": "cisa-advisories",
+   "category": "cve",
+   "published": "2026-12-18T12:00:00Z",
+   "image": ""
+  },
   {
    "id": "9573f03c5725",
    "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
@@ -869,17 +880,6 @@
    "source": "cert-fr-avis",
    "category": "cve",
    "published": "2026-11-25T00:00:00Z",
-   "image": ""
-  },
-  {
-   "id": "8ce4471b5c20",
-   "title": "Multiples vulnérabilités dans les produits Mitel (19 novembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1569/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la…",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "cve",
-   "published": "2026-11-19T00:00:00Z",
    "image": ""
   }
  ]

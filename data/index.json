@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:56:37Z",
+ "updated": "2026-12-19T07:42:45Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 28
+   "count": 74
   },
   {
    "id": "reseau",
@@ -20,17 +20,17 @@
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 9
+   "count": 8
   },
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 50
+   "count": 51
   },
   {
    "id": "ia",
    "label": "IA",
-   "count": 11
+   "count": 14
   },
   {
    "id": "autre",
@@ -84,8 +84,12 @@
    "name": "ZATAZ"
   },
   {
-   "id": "cybermalveillance",
-   "name": "Cybermalveillance.gouv.fr"
+   "id": "lemagit-securite",
+   "name": "LeMagIT · Sécurité"
+  },
+  {
+   "id": "lmi-securite",
+   "name": "Le Monde Informatique · Sécurité"
   }
  ]
 }

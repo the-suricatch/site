@@ -1,7 +1,29 @@
 {
  "category": "cloud",
- "updated": "2026-12-18T15:56:37Z",
+ "updated": "2026-12-19T07:42:45Z",
  "articles": [
+  {
+   "id": "2851357ad738",
+   "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+   "url": "https://azure.microsoft.com/updates?id=583590",
+   "summary": "Private network gateway for Azure Databricks is now generally available. It connects Azure Databricks serverless compute to resources in a customer's virtual network (VNet), and to networks connected to it, through a single managed…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "cloud",
+   "published": "2026-12-18T18:22:05Z",
+   "image": ""
+  },
+  {
+   "id": "479426669976",
+   "title": "MDASH helps teams strengthen cryptography in source code",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+   "summary": "New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.",
+   "author": "Dana Baril",
+   "source": "ms-security-blog",
+   "category": "cloud",
+   "published": "2026-12-18T17:00:00Z",
+   "image": ""
+  },
   {
    "id": "e36c3b6cab37",
    "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
@@ -58,6 +80,17 @@
    "image": ""
   },
   {
+   "id": "88e81e9cca2c",
+   "title": "Pannes Azure et Microsoft 365, ministères piratés : un week-end sous tension pour l'IT",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ministeres-pirates-pannes-microsoft-365-les-revelations-d-un-week-end-sous-tension",
+   "summary": "La direction générale du Trésor et les ministères de la Santé et du Travail ont révélé avoir été victimes de cyberattaques, tandis que plusieurs incidents techniques ont perturbé Microsoft 365, notamment Outlook, Word et Excel, au cours du…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cloud",
+   "published": "2026-12-14T07:15:00Z",
+   "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38482455_7f646191dc.jpg"
+  },
+  {
    "id": "0c5110d21dc6",
    "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
    "url": "https://azure.microsoft.com/updates?id=582477",
@@ -67,6 +100,17 @@
    "category": "cloud",
    "published": "2026-12-09T18:13:23Z",
    "image": ""
+  },
+  {
+   "id": "97be1da1f008",
+   "title": "Bruxelles donne six mois à AWS et Azure pour se conformer au DMA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bruxelles-donne-six-mois-a-aws-et-azure-pour-se-conformer-au-dma",
+   "summary": "La Commission européenne impose à Amazon et Microsoft de se conformer au Digital Markets Act sous six mois. L’objectif est de faciliter la migration des entreprises vers d'autres fournisseurs cloud.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cloud",
+   "published": "2026-12-09T07:44:36Z",
+   "image": "https://cdn.overlord.media/000000095904_2fcaba0f58.jpg"
   },
   {
    "id": "2c51f35ff74d",
@@ -517,39 +561,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-19T17:25:28Z",
-   "image": ""
-  },
-  {
-   "id": "2bde3308d445",
-   "title": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
-   "url": "https://azure.microsoft.com/updates?id=581604",
-   "summary": "Announcing the public preview of the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front Door Premium. AI crawlers and agents visit your site for different reasons, and you may want to allow some but not others…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-18T18:27:29Z",
-   "image": ""
-  },
-  {
-   "id": "daf6f8c9f3e0",
-   "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
-   "url": "https://azure.microsoft.com/updates?id=581645",
-   "summary": "A new Azure Databricks environment is now available in Beta on Microsoft Azure Government. It brings the modern data and AI platform from global Azure to U.S. public sector agencies and their partners, delivered as a first-party Azure…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-18T18:01:03Z",
-   "image": ""
-  },
-  {
-   "id": "16e0375d9583",
-   "title": "[In preview] Public Preview: AI-powered application and database modernization with Modernize CLI",
-   "url": "https://azure.microsoft.com/updates?id=579943",
-   "summary": "Modernize CLI brings application and database modernization together as one connected, agentic journey. It assesses application architecture, dependencies, and cloud readiness while discovering the databases the application relies on and…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-18T17:58:45Z",
    "image": ""
   }
  ]

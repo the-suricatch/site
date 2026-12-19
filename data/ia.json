@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-18T15:56:37Z",
+ "updated": "2026-12-19T07:42:45Z",
  "articles": [
   {
    "id": "489c3a872b53",
@@ -12,6 +12,17 @@
    "category": "ia",
    "published": "2026-12-17T08:15:00Z",
    "image": ""
+  },
+  {
+   "id": "7e13b21ea497",
+   "title": "Anthropic, OpenAI et Meta mettent au jour un réseau de recrutement militaire russe exploitant l'IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-openai-et-meta-mettent-au-jour-un-reseau-de-recrutement-militaire-russe-exploitant-l-ia",
+   "summary": "Une société informatique basée à Moscou aurait détourné plusieurs outils d'IA générative pour recruter des ressortissants étrangers destinés à combattre en Ukraine. Les investigations d'Anthropic, d'OpenAI et de Meta révèlent une…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-17T07:00:00Z",
+   "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38486967_6455d177d5.jpg"
   },
   {
    "id": "6411083bf1c4",
@@ -45,6 +56,28 @@
    "category": "ia",
    "published": "2026-12-08T19:31:32Z",
    "image": ""
+  },
+  {
+   "id": "d25ccefec179",
+   "title": "Anthropic et OpenAI : le New York Times révèle des faiblesses mathématiques dans la cryptographie ECC",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-le-new-york-times-revele-des-faiblesses-mathematiques-dans-la-cryptographie-ecc",
+   "summary": "Selon le New York Times, Anthropic et OpenAI ont identifié, à l’aide de leurs modèles d’intelligence artificielle, des faiblesses mathématiques dans la cryptographie sur les courbes elliptiques (ECC). Leur exploitation ne nécessiterait pas…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-08T14:47:50Z",
+   "image": "https://cdn.overlord.media/cryptographie_ia_informatique_classique_quantique_17a3e6af34.jpg"
+  },
+  {
+   "id": "ad298c34a650",
+   "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
+   "summary": "Grâce à des modèles d'IA encore inédits, Anthropic et OpenAI affirment avoir découvert, indépendamment, des faiblesses dans les fondements mathématiques de certains mécanismes cryptographiques. Sans dévoiler les algorithmes concernés, les…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-07T08:00:00Z",
+   "image": "https://cdn.overlord.media/encryption_lettres_papier_dechire_anthropic_openai_post_quantique_6b5c162861.jpg"
   },
   {
    "id": "b255e5ecd1c0",

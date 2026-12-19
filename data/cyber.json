@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-18T15:56:37Z",
+ "updated": "2026-12-19T07:42:45Z",
  "articles": [
+  {
+   "id": "715f3b40e6ac",
+   "title": "Accelerating the transition to stronger cryptography",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "summary": "The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.",
+   "author": "Mark Russinovich",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-18T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "cc9936743c45",
+   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+   "summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-18T15:54:19Z",
+   "image": "https://cdn.overlord.media/nvidia_e5c0ebfa6e.png"
+  },
   {
    "id": "4ac1a0fb6b55",
    "title": "Booking.com : alerte sur les données d’identité",
@@ -25,6 +47,17 @@
    "image": "https://www.zataz.com/wp-content/uploads/Ledger_fraude.jpg"
   },
   {
+   "id": "573ddfc4d5a0",
+   "title": "Régulation numérique : Meta débouté par la justice britannique face à Ofcom",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/regulation-numerique-meta-deboute-par-la-justice-britannique-face-a-ofcom",
+   "summary": "Le groupe de Mark Zuckerberg a perdu son recours devant la Haute Cour de Londres contre Ofcom, le régulateur britannique des médias et des télécommunications.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-18T13:34:46Z",
+   "image": "https://cdn.overlord.media/000000108395_78d064ba93.png"
+  },
+  {
    "id": "5012bdd65138",
    "title": "Paiement en ligne : cloisonner pour mieux se protéger",
    "url": "https://www.zataz.com/paiement-en-ligne-cloisonner-pour-mieux-se-proteger/",
@@ -34,6 +67,17 @@
    "category": "cyber",
    "published": "2026-12-18T13:31:00Z",
    "image": "https://www.zataz.com/wp-content/uploads/bureau-travail.png"
+  },
+  {
+   "id": "b3e22a3f5f81",
+   "title": "Face aux progrès de l'IA, l'Anssi recommande de renforcer la cryptographie RSA et ECC",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/face-aux-progres-de-l-ia-l-anssi-recommande-de-renforcer-la-cryptographie-rsa-et-ecc",
+   "summary": "Les progrès de la cryptanalyse assistée par intelligence artificielle conduisent l'Anssi à revoir ses recommandations. L'agence préconise désormais des paramètres d'au moins 384 bits pour les courbes elliptiques et des clés RSA de 3 072…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-18T12:03:45Z",
+   "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
   },
   {
    "id": "2b015a6c456f",
@@ -58,6 +102,17 @@
    "image": ""
   },
   {
+   "id": "17f864a0e6ab",
+   "title": "PHP corrige cinq failles critiques dans ses versions 8.2 à 8.6",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-corrige-cinq-failles-critiques-dans-ses-versions-8-2-a-8-6",
+   "summary": "L'équipe de développement de PHP a publié ce 17 décembre les correctifs de sécurité annoncés la veille. Parmi les vulnérabilités corrigées, plusieurs peuvent conduire à l'exécution de code à distance ou à des injections SQL. Les…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T16:53:48Z",
+   "image": "https://cdn.overlord.media/php_logo_megaphone_correctifs_securite_f3534a4fdc.png"
+  },
+  {
    "id": "b56575d16a18",
    "title": "NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback",
    "url": "https://www.zataz.com/nis2-victimes-cyberattaques/",
@@ -67,6 +122,17 @@
    "category": "cyber",
    "published": "2026-12-17T16:28:19Z",
    "image": "https://www.zataz.com/wp-content/uploads/4m_nis2.jpg"
+  },
+  {
+   "id": "8172d18743d3",
+   "title": "Pare-feu Cisco : le CERT-FR alerte sur une vulnérabilité critique activement exploitée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/pare-feu-cisco-le-cert-fr-alerte-sur-une-vulnerabilite-critique-activement-exploitee",
+   "summary": "L'Agence nationale de la sécurité des systèmes d'information (Anssi) a publié, ce 17 décembre, une alerte concernant les pare-feu Cisco Secure Firewall ASA et FTD. Elle recommande aux entreprises d'installer les dernières versions…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T16:11:48Z",
+   "image": "https://cdn.overlord.media/anssi_cisco_alerte_pare_feu_asa_ftd_ce6d1b62a5.png"
   },
   {
    "id": "6f99cceab84d",
@@ -102,6 +168,50 @@
    "image": "https://www.zataz.com/wp-content/uploads/Vestiaire_alerte.jpg"
   },
   {
+   "id": "1ec0c2518699",
+   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+   "summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T13:15:00Z",
+   "image": "https://cdn.overlord.media/i_tracing_agentic_voc_ia_agentique_vulnerabilites_31aa10ae0c.png"
+  },
+  {
+   "id": "d5e13d5782d6",
+   "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
+   "summary": "Cisco alerte sur l'exploitation active d'une vulnérabilité critique dans ses pare-feux Secure Firewall ASA et FTD. Notée 10 sur 10 sur l'échelle CVSS, cette faille permet à un attaquant distant non authentifié d'exécuter du code avec les…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T12:30:00Z",
+   "image": "https://cdn.overlord.media/cisco_faille_critique_pare_feux_asa_ftd_jpg_7ddad863ad.png"
+  },
+  {
+   "id": "5e089cdce295",
+   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T12:08:37Z",
+   "image": "https://cdn.overlord.media/sergeitokmakov_gavel_7233485_1920_fb61647c6f.jpg"
+  },
+  {
+   "id": "bb2af624734b",
+   "title": "PHP prépare de nouveaux correctifs pour des failles critiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/php-prepare-de-nouveaux-correctifs-pour-des-failles-critiques",
+   "summary": "Après les alertes d'octobre et de novembre, l'équipe de sécurité de PHP s'apprête à publier de nouveaux correctifs ce jeudi 17 décembre. Cette troisième vague de mises à jour en moins de deux mois concerne toutes les versions encore sous…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T10:55:11Z",
+   "image": "https://cdn.overlord.media/php_correctifs_failles_critiques_securite_dda51d4a1d.jpg"
+  },
+  {
    "id": "8b01381e166a",
    "title": "Oracle24Shell : cette faille vieille de 24 ans permet de prendre le contrôle d’un serveur Oracle Database",
    "url": "https://www.it-connect.fr/oracle24shell-cve-2026-127507-oracle-database/",
@@ -111,6 +221,17 @@
    "category": "cyber",
    "published": "2026-12-17T08:10:28Z",
    "image": ""
+  },
+  {
+   "id": "568b32081cbc",
+   "title": "NemesIIS : un ver automatise les attaques contre les serveurs Microsoft IIS",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nemesiis-un-ver-automatise-les-attaques-contre-les-serveurs-microsoft-iis",
+   "summary": "La vulnérabilité critique NemesIIS est désormais exploitée par un ver informatique capable de se propager de manière autonome. Microsoft confirme cette menace, tandis que les chercheurs d'ESET identifient la France parmi les 34 pays…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-17T07:15:00Z",
+   "image": "https://cdn.overlord.media/Sans_titre_24_novembre_2026_a_22_48_07_40e0add1c1.png"
   },
   {
    "id": "a1a1f392d3ea",
@@ -133,6 +254,28 @@
    "category": "cyber",
    "published": "2026-12-16T16:24:13Z",
    "image": ""
+  },
+  {
+   "id": "beff3ad1c82a",
+   "title": "Oracle corrige une faille critique vieille de 24 ans dans Oracle Database",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/oracle-corrige-une-faille-critique-vieille-de-24-ans-dans-oracle-database",
+   "summary": "Présente dans Oracle Database depuis une version de 2002, la vulnérabilité Oracle24Shell permet d'exécuter du code à distance sans authentification. Notée 9,8 sur 10 sur l'échelle CVSS, elle a été corrigée par l'éditeur le 15 décembre…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-16T15:18:47Z",
+   "image": "https://cdn.overlord.media/oracle24shell_faille_critique_oracle_database_jpg_588b696127.png"
+  },
+  {
+   "id": "81bb82c01546",
+   "title": "Floa : une fuite de données interne expose les IBAN de milliers de clients",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/floa-une-fuite-de-donnees-interne-expose-les-iban-de-milliers-de-clients",
+   "summary": "Floa, filiale de BNP Paribas spécialisée dans le paiement fractionné, a confirmé le vol de données personnelles et bancaires de certains de ses clients. L'incident, qui impliquerait une personne interne à l'entreprise, concernerait moins…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-16T07:30:00Z",
+   "image": "https://cdn.overlord.media/Sans_titre_27_novembre_2026_a_11_23_19_84d3b0be0b.png"
   },
   {
    "id": "cef2cc5026ee",
@@ -179,6 +322,17 @@
    "image": "https://www.zataz.com/wp-content/uploads/2026_annee_hack.jpg"
   },
   {
+   "id": "79acdf60b95c",
+   "title": "Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne",
+   "summary": "Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-15T12:00:00Z",
+   "image": "https://cdn.overlord.media/quantum_act_commission_europeenne_strasbourg_f5e2f6405e.jpg"
+  },
+  {
    "id": "b95594f90311",
    "title": "NIS2 et fuites de données : ce que change le texte",
    "url": "https://www.zataz.com/nis2-et-fuites-de-donnees-ce-que-change-le-texte/",
@@ -190,6 +344,28 @@
    "image": "https://www.zataz.com/wp-content/uploads/NIS2_france.jpg"
   },
   {
+   "id": "604eb10ca9c3",
+   "title": "iLovePDF victime d'une fuite de données après une intrusion",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ilovepdf-victime-d-une-fuite-de-donnees-apres-une-intrusion",
+   "summary": "Le service de traitement de fichiers PDF iLovePDF a confirmé un accès non autorisé à une partie de ses systèmes informatiques. Les noms, prénoms et adresses e-mail d'un nombre limité d'utilisateurs ont pu être copiés, tandis que les…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-15T10:17:02Z",
+   "image": "https://cdn.overlord.media/ilovepdf_53bade8ed7.png"
+  },
+  {
+   "id": "e2197115a225",
+   "title": "La cybersécurité reste un point faible des TPE-PME françaises",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-cybersecurite-reste-un-point-faible-des-tpe-pme-francaises",
+   "summary": "Si les petites entreprises françaises sont convaincues de l'intérêt d'une présence en ligne, la sécurisation de leurs sites web reste perfectible. Selon l'édition 2026 de l'étude de l'Afnic, seuls 39 % des répondants effectuent des…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-15T09:24:39Z",
+   "image": "https://cdn.overlord.media/afnic_etude_reussir_avec_le_web_2026_tpe_pme_fr_fond_bleu_jpg_52f51dcb78.png"
+  },
+  {
    "id": "2e3d2a824b63",
    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -199,6 +375,61 @@
    "category": "cyber",
    "published": "2026-12-14T18:45:07Z",
    "image": ""
+  },
+  {
+   "id": "a5e3713023fd",
+   "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+   "summary": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif est de détecter les effets de bord avant leur déploiement…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-14T15:24:27Z",
+   "image": "https://cdn.overlord.media/code_a7a24eb509.webp"
+  },
+  {
+   "id": "1b5379eab339",
+   "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
+   "summary": "Référencée CVE-2026-105519, elle permet notamment de contourner certaines restrictions d'accès aux applications et pourrait conduire à une exécution de code à distance. Les entreprises doivent prioriser les serveurs exposés à Internet.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-14T14:44:55Z",
+   "image": "https://cdn.overlord.media/1784620871075_246b445089.jpeg"
+  },
+  {
+   "id": "46cf9920b68c",
+   "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+   "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-14T14:04:29Z",
+   "image": "https://cdn.overlord.media/images_c98c86a28b.jpeg"
+  },
+  {
+   "id": "7609a80630e7",
+   "title": "EY France mobilise 600 experts dans un pôle Défense et Sécurité",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ey-france-mobilise-600-experts-dans-un-pole-defense-et-securite",
+   "summary": "EY France regroupe ses compétences en cybersécurité, cloud, intelligence artificielle et conseil stratégique au sein d'un pôle Défense et Sécurité. Dirigée par Dorothée Belle et implantée au Campus Cyber, cette structure pourra mobiliser…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-14T08:15:01Z",
+   "image": "https://cdn.overlord.media/ey_france_pole_defense_securite_siege_5c17f3bf23.png"
+  },
+  {
+   "id": "8c2d0f5940f0",
+   "title": "Cybersécurité : seules 26 % des organisations s’estiment capables de corriger une faille critique en moins de 24 heures",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-seules-26-des-organisations-s-estiment-capables-de-corriger-une-faille-critique-en-moins-de-24-heures",
+   "summary": "L’intelligence artificielle accélère la découverte et l’exploitation des vulnérabilités, obligeant les entreprises à revoir leurs stratégies de cyberdéfense. Selon le Capgemini Research Institute, 85 % des organisations craignent d’être…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-14T07:30:00Z",
+   "image": "https://cdn.overlord.media/capgemini_frontier_ai_cybersecurity_rapport_couverture_b658c82b77.png"
   },
   {
    "id": "50dc8b349cbc",
@@ -245,6 +476,50 @@
    "image": ""
   },
   {
+   "id": "17a6132f4122",
+   "title": "NIS 2 et DORA : un accord parlementaire débloque la transposition française",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-et-dora-un-accord-parlementaire-debloque-la-transposition-francaise",
+   "summary": "Après plusieurs mois d'impasse, députés et sénateurs sont parvenus à un compromis sur le projet de loi relatif à la résilience des infrastructures critiques et à la cybersécurité. Plus de 15 000 organisations sont concernées par le…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-11T14:58:19Z",
+   "image": "https://cdn.overlord.media/000000095904_2fcaba0f58.jpg"
+  },
+  {
+   "id": "837fdc61dd60",
+   "title": "Microsoft publie un correctif d'urgence pour une faille exploitée dans IIS",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-publie-un-correctif-d-urgence-pour-une-faille-exploitee-dans-iis",
+   "summary": "Microsoft a diffusé une mise à jour de sécurité hors cycle pour corriger une vulnérabilité critique dans Internet Information Services (IIS). Déjà exploitée, elle permet de contourner certaines restrictions d'accès aux applications sans…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-11T13:52:02Z",
+   "image": "https://cdn.overlord.media/Building92microsoft_c86aa05f8c.jpg"
+  },
+  {
+   "id": "0e446c8fe1f5",
+   "title": "Télémétrie industrielle : Flare révèle des milliers d'équipements exposés sur Internet",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/telemetrie-industrielle-flare-revele-des-milliers-d-equipements-exposes-sur-internet",
+   "summary": "Une étude de Flare met en évidence les risques liés à l'exposition sur Internet de milliers de dispositifs de télémétrie utilisés dans la surveillance des crues, la gestion de l'eau et le positionnement de précision. Parmi les 2 677…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-11T10:14:15Z",
+   "image": "https://cdn.overlord.media/telemetrie_industrielle_equipement_ot_colonne_lumineuse_735e61b449.jpg"
+  },
+  {
+   "id": "099a13afde84",
+   "title": "Tesla : sa conduite assistée divise les Européens avant un vote décisif",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/tesla-sa-conduite-assistee-divise-les-europeens-avant-un-vote-decisif",
+   "summary": "Alors que l'Union européenne pourrait autoriser le déploiement du logiciel Tesla Assisted Driving le 15 décembre, seuls 52 % des Européens interrogés dans six pays soutiennent son arrivée. Une enquête du cabinet Caliber révèle des réserves…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-11T08:12:30Z",
+   "image": "https://cdn.overlord.media/tesla_tableau_de_bord_conduite_assistee_europe_975f311cc5.jpg"
+  },
+  {
    "id": "901aa98df3c5",
    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
    "url": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
@@ -254,6 +529,149 @@
    "category": "cyber",
    "published": "2026-12-10T20:37:18Z",
    "image": ""
+  },
+  {
+   "id": "9b96093f0dcc",
+   "title": "Cyberattaques contre le fisc : la CNIL dénonce les faiblesses de Bercy",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-le-fisc-la-cnil-denonce-les-faiblesses-de-bercy",
+   "summary": "L’autorité de protection des données met en demeure le ministère de l’Action et des Comptes publics après deux cyberattaques ayant exposé les informations de plus d'un million de personnes.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-10T15:18:32Z",
+   "image": "https://cdn.overlord.media/000000062833_debe5bf3d7.jpg"
+  },
+  {
+   "id": "65655ac55d07",
+   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-10T06:42:44Z",
+   "image": "https://cdn.overlord.media/Capture_d_ecran_2026_12_10_073805_e852154f60.png"
+  },
+  {
+   "id": "52e8131aec0e",
+   "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
+   "summary": "Baptisée NemesIIS, une vulnérabilité critique dans Microsoft .NET Framework permet l'exécution de code à distance sans authentification sur les serveurs Windows exécutant ASP.NET. L'Anssi indique avoir constaté des tentatives…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-09T17:38:45Z",
+   "image": "https://cdn.overlord.media/microsoft_net_faille_critique_nemesiis_alerte_ba60129753.png"
+  },
+  {
+   "id": "368e80c2634f",
+   "title": "Meta perd son bras de fer judiciaire contre l'Europe sur la publicité ciblée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-perd-son-bras-de-fer-judiciaire-contre-l-europe-sur-la-publicite-ciblee",
+   "summary": "Le Tribunal de l'Union européenne a rejeté le recours de Meta contre l'encadrement de la publicité ciblée. Le groupe ne peut pas s'appuyer sur ses intérêts commerciaux pour exploiter les données personnelles des utilisateurs sans leur…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-09T14:33:38Z",
+   "image": "https://cdn.overlord.media/000000108343_313434ed5f.png"
+  },
+  {
+   "id": "8cfc4811356a",
+   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-08T10:09:28Z",
+   "image": "https://cdn.overlord.media/Previsions_cybersecurite_et_identite_2027_1a05cc7905.png"
+  },
+  {
+   "id": "7654e536fa5a",
+   "title": "Cybersécurité : 130 M€ fléchés vers l’IA défensive dans le plan de 200 millions de l’État",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-130-m-fleches-vers-l-ia-defensive-dans-le-plan-de-200-millions-de-l-etat",
+   "summary": "Sur les 200 M€ annoncés pour renforcer la cybersécurité française, près des deux tiers seront consacrés à l’IA appliquée à la défense numérique. Le reste financera notamment la cryptographie post-quantique,la sécurité des télécoms et le…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-08T09:43:14Z",
+   "image": "https://cdn.overlord.media/dan_nelson_Av_SF_Pw5_Tp68_unsplash_3324403055.jpg"
+  },
+  {
+   "id": "fb6894c29aa3",
+   "title": "Les cyberattaques paralysent les usines et perturbent les opérations financières en Asie",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-cyberattaques-paralysent-les-usines-et-perturbent-les-operations-financieres-en-asie",
+   "summary": "En Corée du Sud, LG Energy Solution a suspendu la production de ses quinze usines dans le monde à la suite d'une cyberattaque. Au Japon, l'éditeur de logiciels WHI Holdings a reporté son introduction en Bourse tandis que Rakuten Securities…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T13:18:58Z",
+   "image": "https://cdn.overlord.media/cyberattaques_asie_alerte_fichier_malveillant_ordinateur_cb816143d3.jpg"
+  },
+  {
+   "id": "b234866ad173",
+   "title": "Microsoft Exchange : une faille zero-day critique activement exploitée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-exchange-une-faille-zero-day-critique-activement-exploitee",
+   "summary": "Microsoft a confirmé l’exploitation active d’une vulnérabilité critique dans l’interface de messagerie web de ses serveurs Exchange. Référencée CVE-2026-145693, cette faille permet à un attaquant d’exécuter du code JavaScript malveillant…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T09:12:29Z",
+   "image": "https://cdn.overlord.media/microsoft_exchange_logo_faille_zero_day_owa_cve_2026_145693_efb7c0c86a.png"
+  },
+  {
+   "id": "4a2a9a66590b",
+   "title": "Google et Mozilla accélèrent l'abandon de P-256 après l'alerte de la NSA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-et-mozilla-accelerent-l-abandon-de-p-256-apres-l-alerte-de-la-nsa",
+   "summary": "Google et Mozilla accélèrent leur transition cryptographique après les avertissements de la NSA sur de récentes avancées en cryptanalyse. À partir du 15 mars 2027, Chrome prévoit de ne plus reconnaître les chaînes de certificats reposant…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T08:15:00Z",
+   "image": "https://cdn.overlord.media/000000083983_4669bc2686.jpg"
+  },
+  {
+   "id": "dd9531ad2d5c",
+   "title": "Standard Chartered suspend ses services bancaires en ligne pour renforcer sa cybersécurité",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/standard-chartered-suspend-ses-services-bancaires-en-ligne-pour-renforcer-sa-cybersecurite",
+   "summary": "La banque britannique Standard Chartered a temporairement interrompu ses services bancaires numériques dans plusieurs pays d'Asie, d'Afrique et du Moyen-Orient afin de déployer des mesures de sécurité supplémentaires. Si le rétablissement…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T07:45:00Z",
+   "image": "https://cdn.overlord.media/standard_chartered_facade_suspension_services_bancaires_en_ligne_58fd070d2f.jpg"
+  },
+  {
+   "id": "4db34a6fbcfc",
+   "title": "Microsoft 365 : une campagne de phishing compromet 305 organisations",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-365-une-campagne-de-phishing-compromet-305-organisations",
+   "summary": "Une campagne de phishing ciblant Microsoft 365 a conduit à 468 enregistrements frauduleux d'appareils dans Microsoft Entra ID en novembre 2026. Selon les chercheurs de Huntress, 326 identités ont été compromises au sein de 305…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T07:30:00Z",
+   "image": "https://cdn.overlord.media/outlook_smartphone_0ffe56c7d1.jpg"
+  },
+  {
+   "id": "76a07d1dce92",
+   "title": "Artex aurait été utilisé pour pirater des systèmes de la CIA et du FBI",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/artex-aurait-ete-utilise-pour-pirater-des-systemes-de-la-cia-et-du-fbi",
+   "summary": "Des cyberattaquants liés à la Chine auraient exploité le framework d'IA agentique Artex pour compromettre plusieurs systèmes informatiques gouvernementaux américains, notamment ceux utilisés par la CIA, le FBI et le département de…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T07:20:00Z",
+   "image": "https://cdn.overlord.media/artex_site_web_pentest_ia_open_source_cia_fbi_bb93cc0946.png"
+  },
+  {
+   "id": "6a77d523659b",
+   "title": "Binance engage 10 Md$ pour préparer les cryptomonnaies au risque quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/binance-engage-10-m-pour-preparer-les-cryptomonnaies-au-risque-quantique",
+   "summary": "Binance lance un programme d'au moins 10 Md$ pour financer la recherche et les outils nécessaires à la migration des blockchains vers la cryptographie post-quantique. La plateforme prévoit également de renforcer la sécurité de ses…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-07T07:00:01Z",
+   "image": "https://cdn.overlord.media/pexels_shutter_speed_9169177_4f60509247.jpg"
   },
   {
    "id": "fac54ced4ba7",
@@ -267,6 +685,83 @@
    "image": ""
   },
   {
+   "id": "20031fd0211e",
+   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T18:04:33Z",
+   "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
+  },
+  {
+   "id": "ad3d93a91fce",
+   "title": "Cyberattaques en série, les systèmes IT sous pression",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
+   "summary": "Cloud militaire américain, infrastructures critiques suisses, administration britannique, SAP et AFP ont été touchés par des incidents de sécurité ces derniers jours. Ces attaques mettent en évidence la diversité des cibles et la fragilité…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T16:31:15Z",
+   "image": "https://cdn.overlord.media/cyber_c091cb2706.webp"
+  },
+  {
+   "id": "c2b397d7f101",
+   "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+   "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T16:17:56Z",
+   "image": "https://cdn.overlord.media/quantum_9af6b9d3a8.webp"
+  },
+  {
+   "id": "7eee6410dd9b",
+   "title": "NIS 2 : la Bretagne mobilise ses experts cyber pour accompagner 1 700 établissements",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nis-2-la-bretagne-mobilise-ses-experts-cyber-pour-accompagner-1-700-etablissements",
+   "summary": "Après l'adoption en première lecture du projet de loi Résilience par l'Assemblée nationale, Bretagne Cyber Alliance lance une série de cinq rendez-vous à travers la région. L'initiative vise à accompagner les quelque 1 700 établissements…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T15:05:04Z",
+   "image": "https://cdn.overlord.media/tour_de_bretagne_nis2_bretagne_cyber_alliance_314c7c5e24.png"
+  },
+  {
+   "id": "89f0fedf826e",
+   "title": "AstraZeneca : des pirates revendiquent le vol de données de plus de 751 000 patients",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/astrazeneca-des-pirates-revendiquent-le-vol-de-donnees-de-plus-de-751-000-patients",
+   "summary": "Le groupe cybercriminel Inception affirme avoir dérobé 35 Go de données au laboratoire pharmaceutique AstraZeneca, dont des informations médicales et des documents de recherche clinique confidentiels. Les pirates menacent de divulguer ces…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T14:53:52Z",
+   "image": "https://cdn.overlord.media/mufid_majnun_t4l_Wf_Vw2_Jl_Q_unsplash_3cee2cd51a.jpg"
+  },
+  {
+   "id": "3d9e142dd923",
+   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés…",
+   "author": "Hanna Elgodjam",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T13:44:00Z",
+   "image": "https://cdn.overlord.media/Perplexity_4febee537a.jpeg"
+  },
+  {
+   "id": "69625c425cec",
+   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-04T09:43:39Z",
+   "image": "https://cdn.overlord.media/pexels_thales13_39589930_6c0897b3ae.jpg"
+  },
+  {
    "id": "ec551370b659",
    "title": "What’s new in Microsoft Security: December 2026",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
@@ -276,6 +771,17 @@
    "category": "cyber",
    "published": "2026-12-03T17:00:00Z",
    "image": ""
+  },
+  {
+   "id": "1325a015ae06",
+   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
+   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-03T16:52:52Z",
+   "image": "https://cdn.overlord.media/cryptographie_post_quantique_nsa_migration_rsa_bf316585c5.png"
   },
   {
    "id": "63a9d84153c9",
