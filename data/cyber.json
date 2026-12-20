@@ -1,7 +1,73 @@
 {
  "category": "cyber",
- "updated": "2026-12-19T07:42:45Z",
+ "updated": "2026-12-20T07:45:49Z",
  "articles": [
+  {
+   "id": "df61a0e8a562",
+   "title": "Leocare piraté : les données d’assurés dérobées",
+   "url": "https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/",
+   "summary": "Leocare victime d'un piratage : données personnelles, IBAN et immatriculations dérobés. Cet article Leocare piraté : les données d’assurés dérobées est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T13:38:13Z",
+   "image": "https://www.zataz.com/wp-content/uploads/leo_leak.jpg"
+  },
+  {
+   "id": "a81916a9f236",
+   "title": "Jacquie et Michel : deux fuites affichées !",
+   "url": "https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/",
+   "summary": "Jacquie et Michel : deux fuites revendiquées, avec des risques de sextorsion. Cet article Jacquie et Michel : deux fuites affichées ! est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T13:05:38Z",
+   "image": "https://www.zataz.com/wp-content/uploads/JM_leak.jpg"
+  },
+  {
+   "id": "4c080e4344c2",
+   "title": "Auchan et Waltio : la vengeance d’un pirate informatique",
+   "url": "https://www.zataz.com/pirate-informatique-waltio-auchan/",
+   "summary": "Pirate informatique : Auchan et Waltio voient leurs données ressurgir, sur fond de règlement de comptes. Cet article Auchan et Waltio : la vengeance d’un pirate informatique est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T12:51:40Z",
+   "image": "https://www.zataz.com/wp-content/uploads/auch_walti_victim.jpg"
+  },
+  {
+   "id": "8309822930ba",
+   "title": "Magic Box : quand les pirates jouent à la boîte mystère",
+   "url": "https://www.zataz.com/magic-box-quand-les-pirates-jouent-a-la-boite-mystere/",
+   "summary": "Magic box : une boîte mystère cybercriminelle expose des données personnelles. Cet article Magic Box : quand les pirates jouent à la boîte mystère est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T12:29:11Z",
+   "image": "https://www.zataz.com/wp-content/uploads/La-boite-mystere-sous-le-sapin.jpg"
+  },
+  {
+   "id": "7dff5ca5493f",
+   "title": "Banque alimentaire : une fuite de données revendiquée",
+   "url": "https://www.zataz.com/banque-alimentaire-pirate/",
+   "summary": "Une fuite présumée expose des données personnelles et sociales attribuées aux bénéficiaires de la Banque alimentaire. Cet article Banque alimentaire : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T11:42:24Z",
+   "image": "https://www.zataz.com/wp-content/uploads/leak_banque-al.jpg"
+  },
+  {
+   "id": "85d68f359844",
+   "title": "Manifestations : les réseaux sociaux sous surveillance",
+   "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-19T11:19:45Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Manif_reseau.jpg"
+  },
   {
    "id": "715f3b40e6ac",
    "title": "Accelerating the transition to stronger cryptography",
@@ -12,17 +78,6 @@
    "category": "cyber",
    "published": "2026-12-18T17:00:00Z",
    "image": ""
-  },
-  {
-   "id": "cc9936743c45",
-   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
-   "summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de…",
-   "author": "Elgodjam Hanna",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-18T15:54:19Z",
-   "image": "https://cdn.overlord.media/nvidia_e5c0ebfa6e.png"
   },
   {
    "id": "4ac1a0fb6b55",
@@ -168,17 +223,6 @@
    "image": "https://www.zataz.com/wp-content/uploads/Vestiaire_alerte.jpg"
   },
   {
-   "id": "1ec0c2518699",
-   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
-   "summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-17T13:15:00Z",
-   "image": "https://cdn.overlord.media/i_tracing_agentic_voc_ia_agentique_vulnerabilites_31aa10ae0c.png"
-  },
-  {
    "id": "d5e13d5782d6",
    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
@@ -188,17 +232,6 @@
    "category": "cyber",
    "published": "2026-12-17T12:30:00Z",
    "image": "https://cdn.overlord.media/cisco_faille_critique_pare_feux_asa_ftd_jpg_7ddad863ad.png"
-  },
-  {
-   "id": "5e089cdce295",
-   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
-   "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement…",
-   "author": "Elgodjam Hanna",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-17T12:08:37Z",
-   "image": "https://cdn.overlord.media/sergeitokmakov_gavel_7233485_1920_fb61647c6f.jpg"
   },
   {
    "id": "bb2af624734b",
@@ -377,17 +410,6 @@
    "image": ""
   },
   {
-   "id": "a5e3713023fd",
-   "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
-   "summary": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif est de détecter les effets de bord avant leur déploiement…",
-   "author": "Elgodjam Hanna",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-14T15:24:27Z",
-   "image": "https://cdn.overlord.media/code_a7a24eb509.webp"
-  },
-  {
    "id": "1b5379eab339",
    "title": "Microsoft corrige en urgence une faille IIS déjà exploitée par des pirates",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-corrige-en-urgence-une-faille-iis-deja-exploitee-par-des-pirates",
@@ -397,17 +419,6 @@
    "category": "cyber",
    "published": "2026-12-14T14:44:55Z",
    "image": "https://cdn.overlord.media/1784620871075_246b445089.jpeg"
-  },
-  {
-   "id": "46cf9920b68c",
-   "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
-   "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
-   "author": "Louise Costa",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-14T14:04:29Z",
-   "image": "https://cdn.overlord.media/images_c98c86a28b.jpeg"
   },
   {
    "id": "7609a80630e7",
@@ -542,17 +553,6 @@
    "image": "https://cdn.overlord.media/000000062833_debe5bf3d7.jpg"
   },
   {
-   "id": "65655ac55d07",
-   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
-   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-10T06:42:44Z",
-   "image": "https://cdn.overlord.media/Capture_d_ecran_2026_12_10_073805_e852154f60.png"
-  },
-  {
    "id": "52e8131aec0e",
    "title": "Microsoft .NET : l'Anssi alerte sur une faille critique déjà exploitée",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-net-l-anssi-alerte-sur-une-faille-critique-deja-exploitee",
@@ -573,17 +573,6 @@
    "category": "cyber",
    "published": "2026-12-09T14:33:38Z",
    "image": "https://cdn.overlord.media/000000108343_313434ed5f.png"
-  },
-  {
-   "id": "8cfc4811356a",
-   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
-   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-08T10:09:28Z",
-   "image": "https://cdn.overlord.media/Previsions_cybersecurite_et_identite_2027_1a05cc7905.png"
   },
   {
    "id": "7654e536fa5a",
@@ -685,17 +674,6 @@
    "image": ""
   },
   {
-   "id": "20031fd0211e",
-   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
-   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-04T18:04:33Z",
-   "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
-  },
-  {
    "id": "ad3d93a91fce",
    "title": "Cyberattaques en série, les systèmes IT sous pression",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-les-systemes-it-sous-pression",
@@ -738,28 +716,6 @@
    "category": "cyber",
    "published": "2026-12-04T14:53:52Z",
    "image": "https://cdn.overlord.media/mufid_majnun_t4l_Wf_Vw2_Jl_Q_unsplash_3cee2cd51a.jpg"
-  },
-  {
-   "id": "3d9e142dd923",
-   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
-   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés…",
-   "author": "Hanna Elgodjam",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-04T13:44:00Z",
-   "image": "https://cdn.overlord.media/Perplexity_4febee537a.jpeg"
-  },
-  {
-   "id": "69625c425cec",
-   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
-   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-04T09:43:39Z",
-   "image": "https://cdn.overlord.media/pexels_thales13_39589930_6c0897b3ae.jpg"
   },
   {
    "id": "ec551370b659",

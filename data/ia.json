@@ -1,7 +1,29 @@
 {
  "category": "ia",
- "updated": "2026-12-19T07:42:45Z",
+ "updated": "2026-12-20T07:45:49Z",
  "articles": [
+  {
+   "id": "1ec0c2518699",
+   "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/i-tracing-mise-sur-l-ia-agentique-pour-accelerer-la-qualification-des-vulnerabilites-critiques",
+   "summary": "Avec Agentic VOC, I-Tracing développe un service de qualification des vulnérabilités reposant sur des agents IA. L'objectif est d'identifier les systèmes potentiellement exposés dès la divulgation d'une faille, sans attendre la mise à jour…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-17T13:15:00Z",
+   "image": "https://cdn.overlord.media/i_tracing_agentic_voc_ia_agentique_vulnerabilites_31aa10ae0c.png"
+  },
+  {
+   "id": "5e089cdce295",
+   "title": "IA : quatre États américains veulent suspendre le développement des modèles jugés à haut risque",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-quatre-etats-americains-veulent-suspendre-le-developpement-des-modeles-juges-a-haut-risque",
+   "summary": "Le Kentucky, le Nouveau-Mexique, le New Hampshire et le Rhode Island ont engagé des poursuites contre neuf entreprises spécialisées dans l'IA, dont OpenAI, Google, Meta et Anthropic. Ils demandent à la justice de suspendre le développement…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-17T12:08:37Z",
+   "image": "https://cdn.overlord.media/sergeitokmakov_gavel_7233485_1920_fb61647c6f.jpg"
+  },
   {
    "id": "489c3a872b53",
    "title": "SkillSpector : auditer la sécurité des skills de vos agents IA avant de les installer",
@@ -47,6 +69,39 @@
    "image": ""
   },
   {
+   "id": "a5e3713023fd",
+   "title": "Stag lève 10,2 M$ pour anticiper les défaillances liées au code généré par IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/stag-leve-10-2-m-pour-anticiper-les-defaillances-liees-au-code-genere-par-ia",
+   "summary": "La start-up américaine Stag a bouclé un tour de table d'amorçage de 10,2 M$ pour développer sa plateforme de simulation des changements logiciels et d'infrastructure. Son objectif est de détecter les effets de bord avant leur déploiement…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-14T15:24:27Z",
+   "image": "https://cdn.overlord.media/code_a7a24eb509.webp"
+  },
+  {
+   "id": "46cf9920b68c",
+   "title": "Cyberattaques : l’IA utilisée pour cibler près de 80 agences gouvernementales américaines",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-l-ia-utilisee-pour-cibler-pres-de-80-agences-gouvernementales-americaines",
+   "summary": "La NASA, le département américain de l’Énergie et l’Office des brevets figurent parmi les victimes d’une nouvelle vague de cyberattaques assistées par IA.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-14T14:04:29Z",
+   "image": "https://cdn.overlord.media/images_c98c86a28b.jpeg"
+  },
+  {
+   "id": "65655ac55d07",
+   "title": "Cyberattaques : le modèle ouvert Kimi K3.1 Pro rivalise avec Claude Mythos 5",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-le-modele-ouvert-kimi-k3-1-pro-rivalise-avec-claude-mythos-5",
+   "summary": "Le modèle d'intelligence artificielle Kimi K3.1 Pro, développé par le chinois Moonshot AI, affiche des capacités offensives comparables à celles de Claude Mythos 5 d'Anthropic dans plusieurs simulations de cyberattaques. Selon l'AI…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-10T06:42:44Z",
+   "image": "https://cdn.overlord.media/Capture_d_ecran_2026_12_10_073805_e852154f60.png"
+  },
+  {
    "id": "dedb8d5ba319",
    "title": "ClickFix campaign targets crypto users with AI coding agent",
    "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
@@ -69,6 +124,17 @@
    "image": "https://cdn.overlord.media/cryptographie_ia_informatique_classique_quantique_17a3e6af34.jpg"
   },
   {
+   "id": "8cfc4811356a",
+   "title": "Cybersécurité : Okta alerte sur la prolifération des agents IA en entreprise",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-okta-alerte-sur-la-proliferation-des-agents-ia-en-entreprise",
+   "summary": "Dans ses prévisions pour 2027, Okta place la gestion des identités non humaines parmi les principaux défis des entreprises. Le spécialiste de la sécurité des identités anticipe également une multiplication des incidents liés aux…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-08T10:09:28Z",
+   "image": "https://cdn.overlord.media/Previsions_cybersecurite_et_identite_2027_1a05cc7905.png"
+  },
+  {
    "id": "ad298c34a650",
    "title": "Anthropic et OpenAI accélèrent leur migration post-quantique après des découvertes cryptographiques",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-et-openai-accelerent-leur-migration-post-quantique-apres-des-decouvertes-cryptographiques",
@@ -78,6 +144,28 @@
    "category": "ia",
    "published": "2026-12-07T08:00:00Z",
    "image": "https://cdn.overlord.media/encryption_lettres_papier_dechire_anthropic_openai_post_quantique_6b5c162861.jpg"
+  },
+  {
+   "id": "20031fd0211e",
+   "title": "IA et cryptographie : l’ANSII appelle à accélérer la transition post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/ia-et-cryptographie-l-anssi-maintient-le-cap-sur-2030",
+   "summary": "Les avancées de l'intelligence artificielle dans la résolution de problèmes mathématiques utilisés en cryptographie ne constituent pas, à ce stade, une menace opérationnelle immédiate, selon l'Anssi. L'agence française appelle néanmoins…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-04T18:04:33Z",
+   "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
+  },
+  {
+   "id": "69625c425cec",
+   "title": "Les craintes d'une IA capable de casser le chiffrement secouent les marchés financiers",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/les-craintes-d-une-ia-capable-de-casser-le-chiffrement-secouent-les-marches-financiers",
+   "summary": "Les récentes découvertes en cryptographie et les avertissements des autorités américaines ébranlent les marchés des cryptoactifs et profitent aux valeurs de la cybersécurité. Alors que les autorités américaines et britanniques appellent à…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-04T09:43:39Z",
+   "image": "https://cdn.overlord.media/pexels_thales13_39589930_6c0897b3ae.jpg"
   },
   {
    "id": "b255e5ecd1c0",

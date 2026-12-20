@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-19T07:42:45Z",
+ "updated": "2026-12-20T07:45:49Z",
  "articles": [
   {
    "id": "8f39e8fca37b",
@@ -374,17 +374,6 @@
    "source": "azure-updates",
    "category": "reseau",
    "published": "2026-11-20T20:05:17Z",
-   "image": ""
-  },
-  {
-   "id": "8c171e133dd7",
-   "title": "NGINX vulnerabilities",
-   "url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-279",
-   "summary": "CVSSv3 Score: 8.1 CVE-2026-123007 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.9.5 - 1.30.6.CVE-2026-123633 (high)This vulnerability affects NGINX OSS versions 1.31.0 - 1.31.8, 1.19.7 - 1.30.6.CVE-2026-121810…",
-   "author": "",
-   "source": "fortiguard-psirt",
-   "category": "reseau",
-   "published": "2026-11-20T07:00:00Z",
    "image": ""
   }
  ]

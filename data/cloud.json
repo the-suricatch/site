@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-19T07:42:45Z",
+ "updated": "2026-12-20T07:45:49Z",
  "articles": [
   {
    "id": "2851357ad738",
@@ -23,6 +23,17 @@
    "category": "cloud",
    "published": "2026-12-18T17:00:00Z",
    "image": ""
+  },
+  {
+   "id": "cc9936743c45",
+   "title": "Nvidia renforce la surveillance des utilisateurs de ses puces chez les fournisseurs cloud",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/nvidia-renforce-la-surveillance-des-utilisateurs-de-ses-puces-chez-les-fournisseurs-cloud",
+   "summary": "Nvidia demande aux fournisseurs de cloud spécialisés dans l'IA de mieux contrôler l'identité des entreprises qui utilisent leurs infrastructures, y compris les clients de leurs propres clients. Cette évolution de ses procédures de…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cloud",
+   "published": "2026-12-18T15:54:19Z",
+   "image": "https://cdn.overlord.media/nvidia_e5c0ebfa6e.png"
   },
   {
    "id": "e36c3b6cab37",
@@ -155,6 +166,17 @@
    "category": "cloud",
    "published": "2026-12-07T16:52:26Z",
    "image": ""
+  },
+  {
+   "id": "3d9e142dd923",
+   "title": "Un agent autonome a tenté de pirater Perplexity pour dérober des identifiants cloud",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/un-agent-autonome-a-tente-de-pirater-perplexity-pour-derober-des-identifiants-cloud",
+   "summary": "Entre fin octobre et début novembre, Perplexity a été la cible d'une campagne de cyberattaque orchestrée par un agent autonome utilisant l’IA. L'objectif était de récupérer des identifiants cloud donnant accès à des modèles d'IA hébergés…",
+   "author": "Hanna Elgodjam",
+   "source": "lmi-securite",
+   "category": "cloud",
+   "published": "2026-12-04T13:44:00Z",
+   "image": "https://cdn.overlord.media/Perplexity_4febee537a.jpeg"
   },
   {
    "id": "09ba0c0026de",
@@ -506,61 +528,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-20T22:56:51Z",
-   "image": ""
-  },
-  {
-   "id": "2893ddefc880",
-   "title": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
-   "url": "https://azure.microsoft.com/updates?id=580700",
-   "summary": "Multiparty private offers give Microsoft partners a way to procure third-party cloud and AI solutions for customers through Marketplace. Software companies can expand into new markets by working with partners that bring established…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-20T00:00:14Z",
-   "image": ""
-  },
-  {
-   "id": "bad9c7d342db",
-   "title": "[Launched] Generally Available: Soft delete in Azure Compute Gallery",
-   "url": "https://azure.microsoft.com/updates?id=581907",
-   "summary": "Soft delete in Azure Compute Gallery is now generally available, so you can recover image versions that were deleted by accident. You can set a retention period of 7 to 365 days. During retention, you can still deploy from soft-deleted…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-19T23:47:55Z",
-   "image": ""
-  },
-  {
-   "id": "06b6789737c1",
-   "title": "[In preview] Public Preview: PostgreSQL 19 on Azure Database for PostgreSQL",
-   "url": "https://azure.microsoft.com/updates?id=574587",
-   "summary": "You can now try PostgreSQL 19 in public preview on Azure Database for PostgreSQL – Flexible Server in the East Asia region. With this preview, you can provision new PostgreSQL 19 servers through the Azure portal and Azure CLI, enabling you…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-19T23:25:49Z",
-   "image": ""
-  },
-  {
-   "id": "926f80f59895",
-   "title": "[In preview] Public Preview: Zone resilience for Azure VMs",
-   "url": "https://azure.microsoft.com/updates?id=581254",
-   "summary": "Zone resilience for Azure VMs, now in public preview, lets you recover an eligible zonal VM in another availability zone in the same region, retaining the existing VM resource and configuration.ZRS managed disks replicate data…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-19T20:34:19Z",
-   "image": ""
-  },
-  {
-   "id": "d6c57780cf9b",
-   "title": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL",
-   "url": "https://azure.microsoft.com/updates?id=579579",
-   "summary": "Database Agent helps you detect, understand, and respond to database health and performance issues more quickly in Azure Database for PostgreSQL. It proactively monitors database health to identify issues, brings together database metrics…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-19T17:25:28Z",
    "image": ""
   }
  ]
