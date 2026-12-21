@@ -20,7 +20,13 @@
           <h1><img class="logo" src="assets/logo.svg" alt="" width="34" height="34">Suricatch</h1>
           <p class="subtitle" id="updated">Chargement…</p>
         </div>
-        <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème"></button>
+        <div class="actions">
+          <button class="icon-btn" id="sources-btn" type="button" aria-label="Choisir mes sources" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/></svg>
+            <span class="badge" id="sources-badge" hidden></span>
+          </button>
+          <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème"></button>
+        </div>
       </div>
 
       <label class="search">
@@ -37,6 +43,16 @@
   <footer class="wrap foot">
     <p>Mis à jour chaque matin à 8 h · articles conservés <span id="ret">30</span> jours</p>
   </footer>
+
+  <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-head">
+      <button class="link" id="sheet-all" type="button">Tout afficher</button>
+      <h2 id="sheet-title">Mes sources</h2>
+      <button class="link strong" id="sheet-done" type="button">OK</button>
+    </div>
+    <p class="sheet-hint">Choisissez les sources à afficher. Votre choix est enregistré sur cet appareil.</p>
+    <ul class="sheet-list" id="sheet-list"></ul>
+  </dialog>
 
   <script src="assets/app.js"></script>
 </body>
