@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data
+          git add -A data assets/sources
           git diff --staged --quiet || git commit -m "Mise à jour des articles $(TZ=Europe/Paris date '+%F %Hh')"
           git push

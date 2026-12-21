@@ -18,6 +18,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import enrich  # noqa: E402
+import icons  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "sources.json"
@@ -321,12 +322,23 @@ def main() -> int:
         arts = [a for a in kept if a["category"] == cat["id"]]
         counts[cat["id"]] = len(arts)
         write_json(DATA / f"{cat['id']}.json", {"category": cat["id"], "updated": stamp, "articles": arts})
+    # Icônes des sources (hébergées dans assets/sources/)
+    try:
+        icon_state = json.loads((DATA / "icons.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        icon_state = {}
+    try:
+        icon_files = icons.ensure_icons(cfg["sources"], ROOT / "assets" / "sources", icon_state, now)
+    except Exception as exc:  # noqa: BLE001 : les icônes ne doivent jamais bloquer la collecte
+        print(f"❌ Icônes : {str(exc)[:120]}", file=sys.stderr)
+        icon_files = {}
+    write_json(DATA / "icons.json", icon_state)
     # Fichier d'index : ce que le site lit en premier
     write_json(DATA / "index.json", {
         "updated": stamp,
         "retention_days": cfg.get("retention_days", 30),
         "categories": [{"id": c["id"], "label": c["label"], "count": counts[c["id"]]} for c in cfg["categories"]],
-        "sources": [{"id": s["id"], "name": s["name"], **({"hide_in_all": True} if s.get("hide_in_all") else {}), **({"alert": True} if s.get("alert") else {}), **({"lang": s["lang"]} if s.get("lang") else {})} for s in cfg["sources"]],
+        "sources": [{"id": s["id"], "name": s["name"], **({"hide_in_all": True} if s.get("hide_in_all") else {}), **({"alert": True} if s.get("alert") else {}), **({"lang": s["lang"]} if s.get("lang") else {}), **({"icon": "assets/sources/" + icon_files[s["id"]]} if s["id"] in icon_files else {})} for s in cfg["sources"]],
     })
     print(f"→ {added} ajoutés, {dropped} purgés, {len(kept)} au total")
     # Échec seulement si TOUTES les sources sont en erreur

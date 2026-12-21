@@ -194,10 +194,25 @@
   }
 
   const kevOf = (a) => [a, ...(a.also || [])].some(isExploited);
+  // Pastille de la source : icône hébergée sur le site, à défaut un monogramme coloré
+  const MONO_COLORS = ["#1769B5", "#F28A24", "#0B2340", "#16A36A", "#DC4545", "#2B7FCB", "#B5651D", "#3B5B8C"];
+  function srcIconHTML(id, name) {
+    const base = String(name || id).split(" · ")[0];
+    const words = base.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
+    const mono = (words.length > 1 ? words[0][0] + words[1][0] : (words[0] || "?").slice(0, 2)).toUpperCase();
+    let h = 0; for (const c of base) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    const icon = ((state.data.sources.find((x) => x.id === id)) || {}).icon;
+    return `<span class="src-ico${icon ? "" : " mono"}" data-mono="${esc(mono)}" style="--ic:${MONO_COLORS[h % MONO_COLORS.length]}" aria-hidden="true">${icon ? `<img src="${esc(icon)}" alt="" loading="lazy" decoding="async">` : ""}</span>`;
+  }
+  // Icône introuvable ou illisible : on bascule sur le monogramme
+  list.addEventListener("error", (e) => {
+    if (e.target.tagName === "IMG" && e.target.parentElement.classList.contains("src-ico")) { e.target.parentElement.classList.add("mono"); e.target.remove(); }
+  }, true);
   function cellHTML(a, i, srcName, catName) {
     const rd = isRead(a);
     return `<li class="cell${rd ? " is-read" : ""}" data-ids="${esc(idsOf(a).join(" "))}" style="--i:${Math.min(i, 14)}">
           <button type="button" class="rd" aria-pressed="${rd}" aria-label="${rd ? "Marquer comme non lu" : "Marquer comme lu"}" title="${rd ? "Marquer comme non lu" : "Marquer comme lu"}"></button>
+          ${srcIconHTML(a.source, srcName[a.source])}
           <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span></div>
           <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${highlight(a.title, state.query)}</a></h3>
           ${cveBadges([...new Set([a, ...a.also].flatMap((x) => x.cves || []))])}

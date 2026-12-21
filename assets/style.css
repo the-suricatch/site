@@ -475,3 +475,16 @@ footer.foot p { margin: 0; }
 /* Logo sombre : même largeur que la version claire (proportions différentes) */
 .bar.scrolled .brand-dark { height: 38px; width: auto; }
 @media (min-width: 700px) { .brand-dark { height: 95px; width: auto; } }
+
+/* ---------- Icône de la source dans chaque carte ---------- */
+.cell { padding-left: 70px; }
+.cell + .cell::before { left: 70px; }
+.src-ico { position: absolute; left: 22px; top: 14px; width: 38px; height: 38px; display: flex; align-items: center; justify-content: center; overflow: hidden; border-radius: 10px; background: var(--suricatch-white); box-shadow: inset 0 0 0 1px var(--sep); }
+.src-ico img { width: 100%; height: 100%; padding: 5px; object-fit: contain; }
+.src-ico.mono { background: var(--ic, var(--suricatch-blue)); box-shadow: none; }
+.src-ico.mono::after { content: attr(data-mono); color: var(--suricatch-white); font-size: 14px; font-weight: 700; letter-spacing: .02em; }
+.cell.is-read .src-ico { opacity: .55; filter: grayscale(.5); }
+@media (min-width: 1000px) {
+  .cell { padding-left: 82px; }
+  .src-ico { left: 28px; top: 16px; width: 42px; height: 42px; }
+}
