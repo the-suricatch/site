@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:45:49Z",
+ "updated": "2026-12-21T07:52:06Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 70
+   "count": 69
   },
   {
    "id": "reseau",
@@ -25,7 +25,7 @@
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 48
+   "count": 43
   },
   {
    "id": "ia",
@@ -81,7 +81,8 @@
   },
   {
    "id": "zataz",
-   "name": "ZATAZ"
+   "name": "ZATAZ",
+   "hide_in_all": true
   },
   {
    "id": "lemagit-securite",

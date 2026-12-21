@@ -214,7 +214,8 @@
       "id": "zataz",
       "name": "ZATAZ",
       "url": "https://www.zataz.com/feed/",
-      "default_category": "cyber"
+      "default_category": "cyber",
+      "hide_in_all": true
     },
     {
       "id": "lemagit-securite",
