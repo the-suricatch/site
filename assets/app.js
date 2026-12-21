@@ -9,7 +9,36 @@
   const HIDDEN_KEY = "hidden-sources";
   const hidden = new Set((() => { try { return JSON.parse(localStorage.getItem(HIDDEN_KEY)) || []; } catch { return []; } })());
   const saveHidden = () => localStorage.setItem(HIDDEN_KEY, JSON.stringify([...hidden]));
-  const visibleArticles = () => state.data.articles.filter((a) => !hidden.has(a.source));
+
+  // ---------- Filtres : période et mots-clés (enregistrés dans le navigateur) ----------
+  const FILTERS_KEY = "filters";
+  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any" },
+    (() => { try { return JSON.parse(localStorage.getItem(FILTERS_KEY)) || {}; } catch { return {}; } })());
+  if (!Array.isArray(filters.keywords)) filters.keywords = [];
+  const saveFilters = () => localStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
+  const startOfDay = (d) => new Date(d.getFullYear(), d.getMonth(), d.getDate());
+  function inPeriod(iso) {
+    const t = new Date(iso).getTime(), now = new Date();
+    switch (filters.period) {
+      case "today": return t >= startOfDay(now).getTime();
+      case "7": return t >= now.getTime() - 7 * 864e5;
+      case "30": return t >= now.getTime() - 30 * 864e5;
+      case "custom": {
+        if (filters.from && t < new Date(filters.from + "T00:00:00").getTime()) return false;
+        if (filters.to && t > new Date(filters.to + "T23:59:59.999").getTime()) return false;
+        return true;
+      }
+      default: return true;
+    }
+  }
+  function matchesKeywords(a) {
+    if (!filters.keywords.length) return true;
+    const hay = norm(`${a.title} ${a.summary} ${a.author} ${srcNameOf(a.source)}`);
+    const test = (k) => hay.includes(norm(k));
+    return filters.mode === "all" ? filters.keywords.every(test) : filters.keywords.some(test);
+  }
+  const srcNameOf = (id) => (state.data.sources.find((s) => s.id === id) || {}).name || id;
+  const visibleArticles = () => state.data.articles.filter((a) => !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a));
 
   // ---------- Thème (clair / sombre / auto) ----------
   const root = document.documentElement;
@@ -115,7 +144,7 @@
     if (!items.length) {
       const none = hidden.size >= state.data.sources.length;
       list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query ? "Essayez un autre mot-clé." : "Rien dans cette catégorie pour l’instant."}</div>`;
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
@@ -176,6 +205,100 @@
     applySources();
   });
 
+  // ---------- Feuille « Filtres » ----------
+  const fsheet = $("#fsheet"), badgeF = $("#filters-badge"), strip = $("#active-filters");
+  const PERIOD_LABEL = { today: "Aujourd’hui", 7: "7 jours", 30: "30 jours" };
+  const fmtDay = (v) => new Date(v + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+  function periodLabel() {
+    if (filters.period === "custom") {
+      if (filters.from && filters.to) return `${fmtDay(filters.from)} → ${fmtDay(filters.to)}`;
+      if (filters.from) return `Depuis le ${fmtDay(filters.from)}`;
+      if (filters.to) return `Jusqu’au ${fmtDay(filters.to)}`;
+      return "";
+    }
+    return PERIOD_LABEL[filters.period] || "";
+  }
+  function refreshFiltersUI() {
+    const label = periodLabel();
+    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0);
+    badgeF.hidden = !n; badgeF.textContent = n;
+    $("#filters-btn").classList.toggle("on", !!n);
+    strip.hidden = !n;
+    strip.innerHTML = n ? [
+      label && `<span class="af">${esc(label)}</span>`,
+      ...filters.keywords.map((k) => `<span class="af">${esc(k)}</span>`),
+      filters.keywords.length > 1 ? `<span class="af-mode">${filters.mode === "all" ? "tous" : "au moins un"}</span>` : "",
+      `<button type="button" class="af-clear" id="af-clear">Effacer</button>`,
+    ].filter(Boolean).join("") : "";
+  }
+  function renderFilterSheet() {
+    fsheet.querySelectorAll("#period-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.period === filters.period));
+    fsheet.querySelectorAll("#kw-mode .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.mode === filters.mode));
+    $("#kw-mode").hidden = filters.keywords.length < 2;
+    $("#date-range").hidden = filters.period !== "custom";
+    $("#date-from").value = filters.from; $("#date-to").value = filters.to;
+    $("#kw-chips").innerHTML = filters.keywords.map((k, i) =>
+      `<span class="chip kw" >${esc(k)}<button type="button" data-rm="${i}" aria-label="Retirer ${esc(k)}">×</button></span>`).join("");
+  }
+  function applyFilters() {
+    saveFilters();
+    refreshFiltersUI();
+    buildSegments();
+    if (state.cat !== "all" && !segs.querySelector(`[data-cat="${state.cat}"]`)) {
+      state.cat = "all";
+      history.replaceState(null, "", location.pathname);
+      segs.querySelector('[data-cat="all"]').setAttribute("aria-selected", "true");
+    }
+    moveThumb(false);
+    render();
+  }
+  function addKeywords(raw) {
+    raw.split(/[,;\n]/).map((k) => k.trim()).filter(Boolean).forEach((k) => {
+      if (!filters.keywords.some((x) => norm(x) === norm(k))) filters.keywords.push(k);
+    });
+  }
+  const todayStr = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+  $("#filters-btn").addEventListener("click", () => {
+    $("#date-from").max = $("#date-to").max = todayStr();
+    renderFilterSheet();
+    typeof fsheet.showModal === "function" ? fsheet.showModal() : fsheet.setAttribute("open", "");
+  });
+  $("#fsheet-done").addEventListener("click", () => fsheet.close());
+  fsheet.addEventListener("click", (e) => { if (e.target === fsheet) fsheet.close(); });
+  $("#fsheet-reset").addEventListener("click", () => {
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any" });
+    renderFilterSheet(); applyFilters();
+  });
+  $("#period-chips").addEventListener("click", (e) => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    filters.period = c.dataset.period;
+    renderFilterSheet(); applyFilters();
+  });
+  $("#kw-mode").addEventListener("click", (e) => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    filters.mode = c.dataset.mode; renderFilterSheet(); applyFilters();
+  });
+  ["#date-from", "#date-to"].forEach((id) => $(id).addEventListener("change", () => {
+    filters.from = $("#date-from").value; filters.to = $("#date-to").value;
+    if (filters.from && filters.to && filters.from > filters.to) [filters.from, filters.to] = [filters.to, filters.from];
+    renderFilterSheet(); applyFilters();
+  }));
+  $("#kw-form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    addKeywords($("#kw-input").value); $("#kw-input").value = "";
+    renderFilterSheet(); applyFilters();
+  });
+  $("#kw-chips").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-rm]"); if (!b) return;
+    filters.keywords.splice(+b.dataset.rm, 1);
+    renderFilterSheet(); applyFilters();
+  });
+  strip.addEventListener("click", (e) => {
+    if (!e.target.closest("#af-clear")) return;
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any" });
+    applyFilters();
+  });
+
   q.addEventListener("input", () => { state.query = q.value.trim(); render(); });
   addEventListener("scroll", () => bar.classList.toggle("scrolled", scrollY > 8), { passive: true });
   addEventListener("resize", () => moveThumb(false));
@@ -199,6 +322,7 @@
         d.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) + " à " +
         d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
       refreshSourcesUI();
+      refreshFiltersUI();
       buildSegments();
       render();
     })
