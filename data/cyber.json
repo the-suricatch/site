@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T11:05:10Z",
  "articles": [
+  {
+   "id": "366e5f4144be",
+   "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-du-week-end-le-prejudice-d-arkea-reevalue-a-220-m",
+   "summary": "Le parquet de Paris a revu à la hausse le montant du préjudice subi par Crédit Mutuel Arkéa. Le week-end des 19 et 20 décembre 2026 a également été marqué par des révélations sur des compromissions de données chez E.Leclerc et Eurostar, à…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-21T10:41:09Z",
+   "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38701975_2f4b410a39.jpg"
+  },
   {
    "id": "1f6d28b23da7",
    "title": "Microsoft avance de deux ans son calendrier post-quantique",

@@ -1,7 +1,18 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T11:05:10Z",
  "articles": [
+  {
+   "id": "5f6296bf95dd",
+   "title": "Serveurs : la virtualisation de la RAM sur SSD s’impose",
+   "url": "https://www.lemagit.fr/actualites/366656076/Serveurs-la-virtualisation-de-la-RAM-sur-SSD-simpose",
+   "summary": "Les analystes constatent que les entreprises préfèrent se lancer dans l’utilisation de stockage NVMe en guise de mémoire de travail, plutôt qu’acheter des barrettes cinq fois plus chères qu’il y a deux ans. Une pratique désormais facilitée…",
+   "author": "",
+   "source": "lemagit",
+   "category": "hyperviseur",
+   "published": "2026-12-21T05:46:00Z",
+   "image": ""
+  },
   {
    "id": "af93effe8f53",
    "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
