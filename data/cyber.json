@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T16:03:07Z",
+ "updated": "2026-12-21T17:02:40Z",
  "articles": [
+  {
+   "id": "3c7afcbaeff3",
+   "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",
+   "url": "https://www.zataz.com/piratage-du-credit-mutuel-arkea-neuf-mises-en-examen/",
+   "summary": "Piratage du Crédit Mutuel Arkéa : neuf mises en examen. Des pirates d'à peine 20 ans, spécialistes de la crypto. Cet article Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-21T16:25:33Z",
+   "image": "https://www.zataz.com/wp-content/uploads/neuf_pirates.jpg"
+  },
+  {
+   "id": "5b3414128738",
+   "title": "Le PDG de Microsoft alerte sur le coût croissant de la cybersécurité face à l'IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/le-pdg-de-microsoft-alerte-sur-le-cout-croissant-de-la-cybersecurite-face-a-l-ia",
+   "summary": "Le développement de l'IA facilite la découverte et l'exploitation des vulnérabilités informatiques, accélérant le rythme des cyberattaques. Le patron de Microsoft appelle les acteurs de l'IA à renforcer les capacités de défense des…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-21T16:00:57Z",
+   "image": "https://cdn.overlord.media/microsoft_3fce81d57c.jpeg"
+  },
   {
    "id": "9f263e5cd38d",
    "title": "Carte de presse : une fuite menace les journalistes",
