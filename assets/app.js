@@ -126,10 +126,10 @@
       html += `<section class="group"><h2 class="group-title">${esc(label)}</h2><ul class="cell-list">`;
       for (const a of arr) {
         html += `<li class="cell" style="--i:${Math.min(i++, 14)}">
-          <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span>${esc(srcName[a.source] || a.source)}</span></div>
+          <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span></div>
           <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${highlight(a.title, state.query)}</a></h3>
           ${a.summary ? `<p>${highlight(a.summary, state.query)}</p>` : ""}
-          <div class="by">${a.author ? esc(a.author) + " · " : ""}${relTime(a.published)}</div>${chevron}
+          <div class="by">${a.author ? `<span class="auth">${esc(a.author)}</span> · ` : ""}${relTime(a.published)}</div>${chevron}
         </li>`;
       }
       html += "</ul></section>";
