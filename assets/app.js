@@ -12,7 +12,7 @@
 
   // ---------- Filtres : période et mots-clés (enregistrés dans le navigateur) ----------
   const FILTERS_KEY = "filters";
-  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false },
+  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false },
     (() => { try { return JSON.parse(localStorage.getItem(FILTERS_KEY)) || {}; } catch { return {}; } })());
   if (!Array.isArray(filters.keywords)) filters.keywords = [];
   const saveFilters = () => localStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
@@ -38,9 +38,17 @@
     return filters.mode === "all" ? filters.keywords.every(test) : filters.keywords.some(test);
   }
   const srcNameOf = (id) => (state.data.sources.find((s) => s.id === id) || {}).name || id;
+  // ---------- Lu / non lu (enregistré dans le navigateur) ----------
+  const READ_KEY = "read-articles";
+  const read = new Set((() => { try { return JSON.parse(localStorage.getItem(READ_KEY)) || []; } catch { return []; } })());
+  const saveRead = () => localStorage.setItem(READ_KEY, JSON.stringify([...read]));
+  const idsOf = (a) => [a.id, ...(a.also || []).map((o) => o.id)];
+  const isRead = (a) => idsOf(a).every((id) => read.has(id));
+  const langOf = (id) => ((state.data.sources.find((s) => s.id === id)) || {}).lang || "";
   const isExploited = (a) => (a.cves || []).some((id) => ((state.data.cve || {})[id] || {}).kev);
   const visibleArticles = () => state.data.articles.filter((a) =>
-    !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.exploited || isExploited(a)));
+    !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.exploited || isExploited(a))
+    && (filters.lang === "all" || langOf(a.source) === filters.lang) && (!filters.unread || !read.has(a.id)));
 
   // ---------- Thème (clair / sombre / auto) ----------
   const root = document.documentElement;
@@ -158,23 +166,29 @@
   }
 
   const chevron = '<svg class="chev" viewBox="0 0 8 13"><path d="M1.5 1.5l5 5-5 5"/></svg>';
-  function render() {
-    const { categories, sources } = state.data;
-    const articles = visibleArticles();
-    const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
+  // Articles affichés dans l'onglet courant (avant regroupement) : filtres + recherche
+  function currentItems() {
+    const { sources } = state.data;
     const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
     const terms = norm(state.query).split(/\s+/).filter(Boolean);
-
     // Sources marquées « hide_in_all » : absentes de l'onglet « Tout », visibles dans leur catégorie
     const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
-    const items = articles.filter((a) =>
+    return visibleArticles().filter((a) =>
       (state.cat === "all" ? !hiddenInAll.has(a.source) : a.category === state.cat) &&
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
+  }
+
+  function render() {
+    const { categories, sources } = state.data;
+    const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
+    const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
+
+    const items = currentItems();
 
     if (!items.length) {
       const none = hidden.size >= state.data.sources.length;
       list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
@@ -184,7 +198,9 @@
     for (const [label, arr] of groups) {
       html += `<section class="group"><h2 class="group-title">${esc(label)}</h2><ul class="cell-list">`;
       for (const a of arr) {
-        html += `<li class="cell" style="--i:${Math.min(i++, 14)}">
+        const rd = isRead(a);
+        html += `<li class="cell${rd ? " is-read" : ""}" data-ids="${esc(idsOf(a).join(" "))}" style="--i:${Math.min(i++, 14)}">
+          <button type="button" class="rd" aria-pressed="${rd}" aria-label="${rd ? "Marquer comme non lu" : "Marquer comme lu"}" title="${rd ? "Marquer comme non lu" : "Marquer comme lu"}"></button>
           <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span></div>
           <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${highlight(a.title, state.query)}</a></h3>
           ${cveBadges([...new Set([a, ...a.also].flatMap((x) => x.cves || []))])}
@@ -197,6 +213,29 @@
     }
     list.innerHTML = html;
   }
+
+  // Clic sur un titre ou un lien « Aussi chez » : article lu (mise à jour sur place, sans faire sauter la liste)
+  function setCellRead(cell, on) {
+    cell.dataset.ids.split(" ").forEach((id) => (on ? read.add(id) : read.delete(id)));
+    saveRead();
+    cell.classList.toggle("is-read", on);
+    const b = cell.querySelector(".rd");
+    b.setAttribute("aria-pressed", on);
+    b.setAttribute("aria-label", on ? "Marquer comme non lu" : "Marquer comme lu");
+    b.title = b.getAttribute("aria-label");
+    refreshFiltersUI();
+  }
+  list.addEventListener("click", (e) => {
+    const cell = e.target.closest(".cell"); if (!cell) return;
+    if (e.target.closest(".rd")) {
+      setCellRead(cell, !cell.classList.contains("is-read"));
+      if (filters.unread) applyFilters();
+    } else if (e.target.closest("h3 a, .also a")) setCellRead(cell, true);
+  });
+  list.addEventListener("auxclick", (e) => {
+    const cell = e.target.closest(".cell");
+    if (cell && e.target.closest("h3 a, .also a")) setCellRead(cell, true);
+  });
 
   // ---------- Feuille « Mes sources » ----------
   const sheet = $("#sheet"), sheetList = $("#sheet-list"), badge = $("#sources-badge");
@@ -252,12 +291,14 @@
   }
   function refreshFiltersUI() {
     const label = periodLabel();
-    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0) + (filters.exploited ? 1 : 0);
+    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0) + (filters.exploited ? 1 : 0) + (filters.lang !== "all" ? 1 : 0) + (filters.unread ? 1 : 0);
     badgeF.hidden = !n; badgeF.textContent = n;
     $("#filters-btn").classList.toggle("on", !!n);
     strip.hidden = !n;
     strip.innerHTML = n ? [
       label && `<span class="af">${esc(label)}</span>`,
+      filters.lang !== "all" && `<span class="af">${filters.lang === "fr" ? "Français" : "Anglais"}</span>`,
+      filters.unread && `<span class="af">Non lus</span>`,
       filters.exploited && `<span class="af af-kev">Exploitée uniquement</span>`,
       ...filters.keywords.map((k) => `<span class="af">${esc(k)}</span>`),
       filters.keywords.length > 1 ? `<span class="af-mode">${filters.mode === "all" ? "tous" : "au moins un"}</span>` : "",
@@ -268,6 +309,10 @@
     fsheet.querySelectorAll("#period-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.period === filters.period));
     fsheet.querySelectorAll("#kw-mode .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.mode === filters.mode));
     $("#f-exploited").checked = !!filters.exploited;
+    $("#f-unread").checked = !!filters.unread;
+    fsheet.querySelectorAll("#lang-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.lang === filters.lang));
+    const nu = state.data.articles.filter((a) => !hidden.has(a.source) && !read.has(a.id)).length;
+    $("#unread-count").textContent = nu ? `${nu} article${nu > 1 ? "s" : ""} non lu${nu > 1 ? "s" : ""}` : "Tout est lu";
     $("#kw-mode").hidden = filters.keywords.length < 2;
     $("#date-range").hidden = filters.period !== "custom";
     $("#date-from").value = filters.from; $("#date-to").value = filters.to;
@@ -300,13 +345,24 @@
   $("#fsheet-done").addEventListener("click", () => fsheet.close());
   fsheet.addEventListener("click", (e) => { if (e.target === fsheet) fsheet.close(); });
   $("#fsheet-reset").addEventListener("click", () => {
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false });
     renderFilterSheet(); applyFilters();
   });
   $("#period-chips").addEventListener("click", (e) => {
     const c = e.target.closest(".chip"); if (!c) return;
     filters.period = c.dataset.period;
     renderFilterSheet(); applyFilters();
+  });
+  $("#lang-chips").addEventListener("click", (e) => {
+    const c = e.target.closest(".chip"); if (!c) return;
+    filters.lang = c.dataset.lang; renderFilterSheet(); applyFilters();
+  });
+  $("#f-unread").addEventListener("change", (e) => { filters.unread = e.target.checked; applyFilters(); });
+  $("#mark-all-read").addEventListener("click", () => {
+    currentItems().forEach((a) => idsOf(a).forEach((id) => read.add(id)));
+    // les articles regroupés derrière un autre sont aussi marqués
+    collapseGroups(currentItems()).forEach((a) => idsOf(a).forEach((id) => read.add(id)));
+    saveRead(); renderFilterSheet(); applyFilters(); fsheet.close();
   });
   $("#f-exploited").addEventListener("change", (e) => { filters.exploited = e.target.checked; applyFilters(); });
   $("#kw-mode").addEventListener("click", (e) => {
@@ -330,7 +386,7 @@
   });
   strip.addEventListener("click", (e) => {
     if (!e.target.closest("#af-clear")) return;
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false });
     applyFilters();
   });
 
@@ -360,6 +416,10 @@
       getJSON("data/health.json").then((h) => {
         if (h.problems) $("#health-link").innerHTML = `État des sources <span class="health-dot" aria-label="${h.problems} source(s) à vérifier">${h.problems}</span>`;
       }).catch(() => {});
+      const known = new Set(data.articles.map((a) => a.id));
+      let pruned = false;
+      read.forEach((id) => { if (!known.has(id)) { read.delete(id); pruned = true; } });
+      if (pruned) saveRead();
       refreshSourcesUI();
       refreshFiltersUI();
       buildSegments();
