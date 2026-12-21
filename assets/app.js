@@ -127,6 +127,34 @@
   });
 
   // ---------- Rendu ----------
+  // ---------- CVE : badges d'exploitation, gravité, probabilité ----------
+  const sevClass = (x) => (x >= 9 ? "crit" : x >= 7 ? "high" : x >= 4 ? "med" : "low");
+  function cveBadges(ids) {
+    if (!ids.length) return "";
+    const metas = ids.map((id) => (state.data.cve || {})[id]).filter(Boolean);
+    const kev = metas.some((m) => m.kev), ransom = metas.some((m) => m.ransom);
+    const cvss = Math.max(0, ...metas.map((m) => m.cvss || 0));
+    const epss = Math.max(0, ...metas.map((m) => m.epss || 0));
+    const pills = [
+      kev && `<span class="pill kev" title="Exploitation active confirmée (catalogue CISA KEV)">Exploitée${ransom ? " · ransomware" : ""}</span>`,
+      cvss > 0 && `<span class="pill sev ${sevClass(cvss)}" title="Score CVSS de base (NVD)">CVSS ${cvss.toFixed(1)}</span>`,
+      epss >= 0.01 && `<span class="pill epss" title="Probabilité d’exploitation sous 30 jours (EPSS)">EPSS ${Math.round(epss * 100)} %</span>`,
+      `<span class="cves">${esc(ids.slice(0, 2).join(", "))}${ids.length > 2 ? ` +${ids.length - 2}` : ""}</span>`,
+    ].filter(Boolean);
+    return `<div class="badges">${pills.join("")}</div>`;
+  }
+  // Regroupe les articles d'un même sujet (champ « group » posé par la collecte)
+  function collapseGroups(items) {
+    const seen = new Map(), out = [];
+    for (const a of items) {
+      if (a.group && seen.has(a.group)) { seen.get(a.group).also.push(a); continue; }
+      const c = { ...a, also: [] };
+      if (a.group) seen.set(a.group, c);
+      out.push(c);
+    }
+    return out;
+  }
+
   const chevron = '<svg class="chev" viewBox="0 0 8 13"><path d="M1.5 1.5l5 5-5 5"/></svg>';
   function render() {
     const { categories, sources } = state.data;
@@ -148,7 +176,7 @@
       return;
     }
     const groups = new Map();
-    items.forEach((a) => { const k = dayLabel(a.published); (groups.get(k) || groups.set(k, []).get(k)).push(a); });
+    collapseGroups(items).forEach((a) => { const k = dayLabel(a.published); (groups.get(k) || groups.set(k, []).get(k)).push(a); });
 
     let i = 0, html = "";
     for (const [label, arr] of groups) {
@@ -157,7 +185,9 @@
         html += `<li class="cell" style="--i:${Math.min(i++, 14)}">
           <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span></div>
           <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${highlight(a.title, state.query)}</a></h3>
+          ${cveBadges([...new Set([a, ...a.also].flatMap((x) => x.cves || []))])}
           ${a.summary ? `<p>${highlight(a.summary, state.query)}</p>` : ""}
+          ${a.also.length ? `<div class="also">Aussi chez : ${a.also.map((o) => `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(srcName[o.source] || o.source)}</a>`).join(" · ")}</div>` : ""}
           <div class="by">${a.author ? `<span class="auth">${esc(a.author)}</span> · ` : ""}${relTime(a.published)}</div>${chevron}
         </li>`;
       }
@@ -310,7 +340,8 @@
       // un fichier JSON par catégorie, chargés en parallèle
       const parts = await Promise.all(idx.categories.filter((c) => c.count).map((c) => getJSON(`data/${c.id}.json`)));
       const articles = parts.flatMap((p) => p.articles).sort((a, b) => b.published.localeCompare(a.published));
-      return { ...idx, articles };
+      const cve = await getJSON("data/cve-meta.json").catch(() => ({}));
+      return { ...idx, articles, cve };
     })
     .then((data) => {
       state.data = data;
@@ -321,6 +352,9 @@
       $("#updated").textContent = "Dernière mise à jour : " +
         d.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) + " à " +
         d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+      getJSON("data/health.json").then((h) => {
+        if (h.problems) $("#health-link").innerHTML = `État des sources <span class="health-dot" aria-label="${h.problems} source(s) à vérifier">${h.problems}</span>`;
+      }).catch(() => {});
       refreshSourcesUI();
       refreshFiltersUI();
       buildSegments();

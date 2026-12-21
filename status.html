@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#061426" media="(prefers-color-scheme: dark)">
+  <title>État des sources · Suricatch</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/style.css?v=12">
+</head>
+<body>
+  <header class="wrap page-head">
+    <a class="back" href="./">‹ Suricatch</a>
+    <h1>État des sources</h1>
+    <p class="summary" id="summary">Chargement…</p>
+  </header>
+  <main class="wrap" id="list" aria-live="polite"></main>
+  <footer class="wrap foot"><p>Une source « inactive » n’a publié aucun article depuis plus de 14 jours (ou 30 jours pour certaines) ; « en erreur » signifie que son flux n’a pas pu être lu lors de la dernière collecte.</p></footer>
+  <script>
+  (() => {
+    const theme = localStorage.getItem("theme"); if (theme) document.documentElement.dataset.theme = theme;
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    const fmt = (iso) => iso ? new Date(iso).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "jamais";
+    const day = (iso) => iso ? new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" }) : "inconnu";
+    const LABEL = { ok: "OK", stale: "Inactive", error: "En erreur" };
+    fetch("data/health.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((h) => {
+      const n = (s) => h.sources.filter((x) => x.status === s).length;
+      document.getElementById("summary").textContent =
+        `${h.sources.length} sources · ${n("ok")} OK · ${n("stale")} inactive(s) · ${n("error")} en erreur — dernière collecte : ${fmt(h.updated)}`;
+      const order = { error: 0, stale: 1, ok: 2 };
+      const rows = [...h.sources].sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, "fr"));
+      document.getElementById("list").innerHTML = `<section class="group"><ul class="cell-list">${rows.map((s, i) => `
+        <li class="cell srow" style="--i:${Math.min(i, 14)}">
+          <div class="top"><h3>${esc(s.name)}</h3><span class="st ${s.status}">${LABEL[s.status]}</span></div>
+          <div class="det">${s.ok ? `${s.entries} entrées lues` : `Dernier succès : ${fmt(s.last_success)} · ${s.failures} échec(s) de suite`} · dernier article : ${day(s.newest)}</div>
+          ${s.error ? `<div class="err">${esc(s.error)}</div>` : ""}
+          <div class="det"><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--suricatch-electric);font-weight:600;text-decoration:none">Flux</a></div>
+        </li>`).join("")}</ul></section>`;
+    }).catch(() => { document.getElementById("summary").textContent = "Données indisponibles pour le moment."; });
+  })();
+  </script>
+</body>
+</html>
