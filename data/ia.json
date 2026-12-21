@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-21T13:45:03Z",
+ "updated": "2026-12-21T15:07:50Z",
  "articles": [
   {
    "id": "d1f31e7b4f67",
@@ -12,6 +12,17 @@
    "category": "ia",
    "published": "2026-12-21T12:59:07Z",
    "image": "https://cdn.overlord.media/alexandra_tran_4hl_Tb_LU_70_Cc_unsplash_eb89ea6dc8.jpg"
+  },
+  {
+   "id": "0bc112cdcb57",
+   "title": "Pernod Ricard passe ses agents IA à l’alambic",
+   "url": "https://www.lemagit.fr/actualites/366656099/Pernod-Ricard-passe-ses-agents-IA-a-lalambic",
+   "summary": "Quatre mois après le déploiement de Copilot, le groupe de spiritueux estime que 88 % de ses collaborateurs utilisent l’IA, et cela sans jamais avoir rendu la formation obligatoire. Aujourd’hui, Pernod Ricard constate une ruée vers les…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-21T09:22:00Z",
+   "image": ""
   },
   {
    "id": "66a028cbd326",
