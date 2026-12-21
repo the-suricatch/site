@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T15:51:03Z",
+ "updated": "2026-12-21T16:03:07Z",
  "articles": [
   {
    "id": "9f263e5cd38d",
@@ -45,6 +45,17 @@
    "category": "cyber",
    "published": "2026-12-21T08:05:01Z",
    "image": "https://cdn.overlord.media/Microsoft_df8bfe4bff.jpg"
+  },
+  {
+   "id": "4761b7df2219",
+   "title": "Menace associée aux environnements agentiques offensifs et recommandations (21 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-011/",
+   "summary": "Les membres du Centre de Coordination des Crises Cyber (C4*) ont connaissance de plusieurs incidents de sécurité liés à l’utilisation par les attaquants d’outils exploitant le potentiel de l’intelligence artificielle (IA). Le C4 observe…",
+   "author": "",
+   "source": "cert-fr-cti",
+   "category": "cyber",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
   },
   {
    "id": "b1e89de86bf5",
