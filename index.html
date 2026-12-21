@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
-  <link rel="stylesheet" href="assets/style.css?v=14">
+  <link rel="stylesheet" href="assets/style.css?v=15">
 </head>
 <body>
   <header class="bar" id="bar">
@@ -36,7 +36,7 @@
           <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème"></button>
         </div>
       </div>
-      <p class="lead">Votre veille IT en un coup d’œil : l’actualité cybersécurité, réseau, systèmes, cloud et IA, collectée toutes les heures auprès de sources de référence.</p>
+      <p class="lead">Votre veille IT en un coup d’œil : l’actualité cybersécurité, réseau, systèmes, sauvegarde, hyperviseur, cloud et IA, collectée toutes les heures auprès de sources de référence (CERT-FR, CISA, Microsoft, Veeam, VMware…). Affinez avec les <b>filtres</b> (période, langue, mots-clés, failles exploitées), choisissez vos sources avec l’<b>étoile</b>, et repérez ce que vous avez lu grâce à la <b>pastille bleue</b> de chaque article.</p>
       <p class="subtitle" id="updated">Chargement…</p>
 
       <label class="search">
@@ -52,8 +52,9 @@
   <main class="wrap" id="list" aria-live="polite"></main>
 
   <footer class="wrap foot">
-    <p><a class="health-link" id="health-link" href="status.html">État des sources</a></p>
+    <p><a class="health-link" id="health-link" href="status.html">État des sources</a> · <a class="health-link" href="mentions-legales.html">Mentions légales</a></p>
     <p>Mis à jour toutes les heures · articles conservés <span id="ret">30</span> jours</p>
+    <p>© <span id="year">2026</span> Suricatch · Tous droits réservés</p>
   </footer>
 
   <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
@@ -120,6 +121,7 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=14"></script>
+  <script src="assets/app.js?v=15"></script>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
 </body>
 </html>

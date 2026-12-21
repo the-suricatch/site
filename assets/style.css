@@ -333,3 +333,17 @@ a { color: var(--tint); }
 .cell.is-read p { opacity: .72; }
 .wide-btn { width: 100%; margin-top: 10px; padding: 11px 16px; border: 0; border-radius: 12px; background: var(--card); color: var(--tint); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: inset 0 0 0 1px var(--sep); }
 .wide-btn:active { transform: scale(.98); }
+
+/* Mentions légales */
+.legal { padding-bottom: 12px; font-size: 15px; line-height: 1.6; }
+.legal section { margin: 22px 0; }
+.legal h2 { font-size: 17px; font-weight: 700; letter-spacing: -.01em; margin: 0 0 8px; color: var(--label); }
+.legal p { margin: 0 0 10px; color: var(--label-2, var(--label)); }
+.legal ul { margin: 0 0 10px; padding-left: 20px; }
+.legal li { margin: 4px 0; }
+.legal a { color: var(--accent); }
+.legal .todo { background: color-mix(in srgb, var(--orange, #F28A24) 18%, transparent); color: var(--orange, #F28A24); font-weight: 600; padding: 0 6px; border-radius: 6px; }
+.foot p { margin: 4px 0; }
+.legal a { color: var(--suricatch-blue); }
+:root[data-theme="dark"] .legal a { color: var(--suricatch-electric); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .legal a { color: var(--suricatch-electric); } }
