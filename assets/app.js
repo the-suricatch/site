@@ -4,6 +4,13 @@
   const list = $("#list"), segs = $("#segments"), q = $("#q"), bar = $("#bar");
   const state = { data: null, cat: "all", query: "" };
 
+  // ---------- Sources favorites (enregistrées dans le navigateur) ----------
+  // On mémorise les sources MASQUÉES : une nouvelle source ajoutée plus tard apparaît donc par défaut.
+  const HIDDEN_KEY = "hidden-sources";
+  const hidden = new Set((() => { try { return JSON.parse(localStorage.getItem(HIDDEN_KEY)) || []; } catch { return []; } })());
+  const saveHidden = () => localStorage.setItem(HIDDEN_KEY, JSON.stringify([...hidden]));
+  const visibleArticles = () => state.data.articles.filter((a) => !hidden.has(a.source));
+
   // ---------- Thème (clair / sombre / auto) ----------
   const root = document.documentElement;
   const themeBtn = $("#theme");
@@ -65,7 +72,7 @@
   // ---------- Contrôle segmenté ----------
   function buildSegments() {
     const counts = {};
-    state.data.articles.forEach((a) => (counts[a.category] = (counts[a.category] || 0) + 1));
+    visibleArticles().forEach((a) => (counts[a.category] = (counts[a.category] || 0) + 1));
     const cats = [{ id: "all", label: "Tout" }, ...state.data.categories.filter((c) => counts[c.id])];
     segs.innerHTML = '<span class="thumb"></span>' + cats.map((c) =>
       `<button class="seg" role="tab" data-cat="${c.id}" aria-selected="${c.id === state.cat}">${esc(c.label)}</button>`).join("");
@@ -93,7 +100,8 @@
   // ---------- Rendu ----------
   const chevron = '<svg class="chev" viewBox="0 0 8 13"><path d="M1.5 1.5l5 5-5 5"/></svg>';
   function render() {
-    const { articles, categories, sources } = state.data;
+    const { categories, sources } = state.data;
+    const articles = visibleArticles();
     const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
     const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
     const terms = norm(state.query).split(/\s+/).filter(Boolean);
@@ -105,7 +113,9 @@
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
 
     if (!items.length) {
-      list.innerHTML = `<div class="empty"><b>Aucun article</b>${state.query ? "Essayez un autre mot-clé." : "Rien dans cette catégorie pour l’instant."}</div>`;
+      const none = hidden.size >= state.data.sources.length;
+      list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query ? "Essayez un autre mot-clé." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
@@ -126,6 +136,45 @@
     }
     list.innerHTML = html;
   }
+
+  // ---------- Feuille « Mes sources » ----------
+  const sheet = $("#sheet"), sheetList = $("#sheet-list"), badge = $("#sources-badge");
+  function refreshSourcesUI() {
+    const total = state.data.sources.length, on = total - [...hidden].filter((id) => state.data.sources.some((s) => s.id === id)).length;
+    badge.hidden = on === total;
+    badge.textContent = on;
+    $("#sources-btn").classList.toggle("on", on !== total);
+  }
+  function renderSheet() {
+    const counts = {};
+    state.data.articles.forEach((a) => (counts[a.source] = (counts[a.source] || 0) + 1));
+    const srcs = [...state.data.sources].sort((a, b) => a.name.localeCompare(b.name, "fr"));
+    sheetList.innerHTML = srcs.map((s) => `<li>
+      <label class="row"><span class="row-name">${esc(s.name)}<small>${counts[s.id] || 0} article${(counts[s.id] || 0) > 1 ? "s" : ""}</small></span>
+        <input class="switch" type="checkbox" role="switch" data-id="${esc(s.id)}" ${hidden.has(s.id) ? "" : "checked"}></label></li>`).join("");
+  }
+  function applySources() {
+    saveHidden();
+    refreshSourcesUI();
+    buildSegments();
+    if (state.cat !== "all" && !segs.querySelector(`[data-cat="${state.cat}"]`)) {
+      state.cat = "all";
+      history.replaceState(null, "", location.pathname);
+      segs.querySelector('[data-cat="all"]').setAttribute("aria-selected", "true");
+    }
+    moveThumb(false);
+    render();
+  }
+  $("#sources-btn").addEventListener("click", () => { renderSheet(); sheet.showModal(); });
+  $("#sheet-done").addEventListener("click", () => sheet.close());
+  $("#sheet-all").addEventListener("click", () => { hidden.clear(); renderSheet(); applySources(); });
+  sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); }); // clic sur le fond
+  sheetList.addEventListener("change", (e) => {
+    const id = e.target.dataset.id;
+    if (!id) return;
+    e.target.checked ? hidden.delete(id) : hidden.add(id);
+    applySources();
+  });
 
   q.addEventListener("input", () => { state.query = q.value.trim(); render(); });
   addEventListener("scroll", () => bar.classList.toggle("scrolled", scrollY > 8), { passive: true });
@@ -149,6 +198,7 @@
       $("#updated").textContent = "Dernière mise à jour : " +
         d.toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) + " à " +
         d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+      refreshSourcesUI();
       buildSegments();
       render();
     })
