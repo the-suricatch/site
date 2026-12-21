@@ -1,16 +1,16 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T20:57:50Z",
+ "updated": "2026-12-21T21:55:44Z",
  "articles": [
   {
-   "id": "9f5b980065f1",
-   "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
-   "url": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
-   "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
+   "id": "1b0d940f5065",
+   "title": "ShinyHunters : deux Français inculpés aux États-Unis",
+   "url": "https://www.zataz.com/shinyhunters-deux-francais-inculpes-aux-etats-unis/",
+   "summary": "ShinyHunters : deux Français inculpés aux États-Unis pour piratage, extorsion et exploitation de BreachForums. Cet article ShinyHunters : deux Français inculpés aux États-Unis est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
    "category": "cyber",
-   "published": "2026-12-21T20:28:07Z",
+   "published": "2026-12-21T21:46:33Z",
    "image": ""
   },
   {
