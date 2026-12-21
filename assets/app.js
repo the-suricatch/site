@@ -486,7 +486,17 @@
   });
 
   q.addEventListener("input", () => { state.query = q.value.trim(); render(); });
-  addEventListener("scroll", () => bar.classList.toggle("scrolled", scrollY > 8), { passive: true });
+  // En-tête réduit au défilement. Garde-fou : on ne le réduit que s'il reste assez de place pour défiler
+  // une fois l'en-tête rétréci ; sinon la page raccourcit, le défilement retombe à 0, l'en-tête se redéploie, etc.
+  // (l'image du logo « vibrait » en bas d'une page courte sur grand écran).
+  const COLLAPSE_ROOM = 260;
+  function syncBar() {
+    const on = bar.classList.contains("scrolled");
+    if (!on && scrollY > 24 && document.documentElement.scrollHeight - innerHeight > COLLAPSE_ROOM) bar.classList.add("scrolled");
+    else if (on && scrollY < 8) bar.classList.remove("scrolled");
+  }
+  addEventListener("scroll", syncBar, { passive: true });
+  addEventListener("resize", syncBar);
   addEventListener("resize", () => moveThumb(false));
 
   // ---------- Chargement ----------
