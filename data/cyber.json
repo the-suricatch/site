@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T19:56:49Z",
+ "updated": "2026-12-21T20:57:50Z",
  "articles": [
+  {
+   "id": "9f5b980065f1",
+   "title": "NetBird protège ses tunnels WireGuard avec un échange de clés post-quantique (ML-KEM)",
+   "url": "https://www.it-connect.fr/netbird-ml-kem-post-quantique-wireguard/",
+   "summary": "NetBird 0.85 ajoute un échange de clés post-quantique ML-KEM à ses tunnels WireGuard. Voici comment activer cette option et ses limites actuelles.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-21T20:28:07Z",
+   "image": ""
+  },
   {
    "id": "4cf432ab392f",
    "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
