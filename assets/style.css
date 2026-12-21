@@ -391,23 +391,7 @@ a { color: var(--tint); }
 
 /* ---------- Accueil ---------- */
 #home-link { display: inline-block; line-height: 0; }
-.stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin: 18px 0 4px; }
-@media (min-width: 700px) { .stats { grid-template-columns: repeat(4, 1fr); gap: 14px; } }
-.stat { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border-radius: 14px; border-top: 3px solid var(--suricatch-blue); background: var(--card); box-shadow: var(--shadow); }
-.stat b { font-size: 30px; font-weight: 700; letter-spacing: -.03em; line-height: 1.1; color: var(--label); }
-.stat b small { font-size: 16px; font-weight: 600; color: var(--label-2); }
-.stat span { font-size: 13px; color: var(--label-2); }
-.stat.kev { border-top-color: var(--suricatch-orange); }
-.stat.kev b { color: var(--suricatch-orange); }
-.stat.unread { border-top-color: var(--suricatch-electric); }
-.stat.src { border-top-color: var(--success); }
-.home-sec { margin-top: 26px; }
-.home-h { display: flex; align-items: center; gap: 8px; margin: 0 0 10px 4px; font-size: 19px; font-weight: 700; letter-spacing: -.02em; }
-.home-h small { padding: 1px 9px; border-radius: 999px; background: var(--fill); font-size: 13px; font-weight: 600; color: var(--label-2); letter-spacing: 0; }
-.home-h .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--c, var(--accent)); flex: none; }
-.home-h .dot.kev { background: var(--suricatch-orange); box-shadow: 0 0 0 4px color-mix(in srgb, var(--suricatch-orange) 25%, transparent); }
 .home-more, .back-home { border: 0; background: none; color: var(--suricatch-blue); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
-.home-more { margin-left: auto; }
 .back-home { display: block; margin: 14px 0 0 4px; padding: 0; font-size: 15px; }
 :root[data-theme="dark"] .home-more, :root[data-theme="dark"] .back-home { color: var(--suricatch-electric); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-more, :root:not([data-theme="light"]) .back-home { color: var(--suricatch-electric); } }
@@ -422,5 +406,3 @@ a { color: var(--tint); }
   .cell-list .cell + .cell::before { display: none; }
   .cell p { -webkit-line-clamp: 3; }
 }
-.home-h { white-space: nowrap; }
-.home-h .home-t { overflow: hidden; text-overflow: ellipsis; }
