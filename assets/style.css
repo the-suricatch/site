@@ -411,4 +411,43 @@ a { color: var(--tint); }
 .home-title::before { content: ""; align-self: stretch; width: 5px; border-radius: 3px; background: var(--suricatch-orange); }
 .home-title small { padding: 3px 12px; border-radius: 999px; background: color-mix(in srgb, var(--suricatch-orange) 18%, transparent); color: color-mix(in srgb, var(--suricatch-orange) 80%, var(--label)); font-size: 14px; font-weight: 700; letter-spacing: 0; }
 @media (min-width: 1000px) { .home-title { font-size: 38px; } }
-.foot { margin-top: 28px; }
+
+/* ---------- Pied de page fixe ---------- */
+body { padding-bottom: calc(78px + env(safe-area-inset-bottom)); }
+footer.foot {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; max-width: none; margin: 0;
+  display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 16px;
+  padding: 8px 16px max(env(safe-area-inset-bottom), 8px); font-size: 12px; line-height: 1.5;
+  background: var(--glass); -webkit-backdrop-filter: saturate(180%) blur(24px); backdrop-filter: saturate(180%) blur(24px);
+  border-top: .5px solid var(--sep);
+}
+footer.foot p { margin: 0; }
+@media (max-width: 699px) { .foot-info { display: none; } }
+@media (min-width: 700px) { body { padding-bottom: 56px; } footer.foot { padding-bottom: 8px; } }
+
+/* ---------- Carrousel des dernières actus ---------- */
+.carousel { position: relative; margin: 18px 0 8px; border-radius: 16px; overflow: hidden; box-shadow: var(--shadow); background: var(--suricatch-navy); }
+.car-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-slide {
+  position: relative; flex: 0 0 100%; scroll-snap-align: start; min-height: 190px; padding: 20px 22px 44px;
+  display: flex; flex-direction: column; gap: 8px; color: var(--suricatch-white);
+  background: linear-gradient(135deg, var(--suricatch-navy) 0%, #12447A 55%, var(--suricatch-blue) 100%);
+}
+.car-slide::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--suricatch-orange); }
+.car-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; font-size: 13px; color: rgba(255, 255, 255, .78); }
+.car-meta .tag { color: var(--suricatch-white); background: rgba(255, 255, 255, .16); }
+.car-meta .src { color: var(--suricatch-electric); font-weight: 600; }
+.car-slide h3 { margin: 0; font-size: 21px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
+.car-slide h3 a { color: inherit; text-decoration: none; }
+.car-slide h3 a::after { content: ""; position: absolute; inset: 0; }
+.car-slide h3 a:focus-visible { outline: 2px solid var(--suricatch-electric); outline-offset: 4px; }
+.car-slide p { margin: 0; font-size: 15px; line-height: 1.4; color: rgba(255, 255, 255, .85); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.car-dots { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 8px; pointer-events: none; }
+.car-dots button { pointer-events: auto; width: 9px; height: 9px; padding: 0; border: 0; border-radius: 5px; background: rgba(255, 255, 255, .4); cursor: pointer; transition: width .3s var(--ease), background .3s; }
+.car-dots button[aria-current="true"] { width: 24px; background: var(--suricatch-orange); }
+.car-nav { display: none; position: absolute; top: 50%; z-index: 2; width: 38px; height: 38px; margin-top: -19px; padding: 0 0 3px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .18); color: var(--suricatch-white); font-size: 24px; line-height: 1; cursor: pointer; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.car-nav:hover { background: rgba(255, 255, 255, .3); }
+.car-nav.prev { left: 12px; } .car-nav.next { right: 12px; }
+@media (min-width: 700px) { .car-nav { display: block; } .car-slide { padding: 26px 70px 48px 70px; min-height: 210px; } .car-slide h3 { font-size: 26px; } .car-slide p { font-size: 16px; } }
+@media (min-width: 1000px) { .car-slide { min-height: 230px; padding: 30px 84px 52px 84px; } .car-slide h3 { font-size: 32px; max-width: 28em; } .car-slide p { max-width: 60em; } }
