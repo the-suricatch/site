@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
-  <link rel="stylesheet" href="assets/style.css?v=12">
+  <link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 <body>
   <header class="bar" id="bar">
@@ -36,7 +36,7 @@
           <button class="icon-btn" id="theme" type="button" aria-label="Changer de thème"></button>
         </div>
       </div>
-      <p class="lead">Votre veille IT en un coup d’œil : l’actualité cybersécurité, réseau, systèmes, cloud et IA, collectée chaque matin auprès de sources de référence.</p>
+      <p class="lead">Votre veille IT en un coup d’œil : l’actualité cybersécurité, réseau, systèmes, cloud et IA, collectée toutes les heures auprès de sources de référence.</p>
       <p class="subtitle" id="updated">Chargement…</p>
 
       <label class="search">
@@ -53,7 +53,7 @@
 
   <footer class="wrap foot">
     <p><a class="health-link" id="health-link" href="status.html">État des sources</a></p>
-    <p>Mis à jour chaque matin à 8 h · articles conservés <span id="ret">30</span> jours</p>
+    <p>Mis à jour toutes les heures · articles conservés <span id="ret">30</span> jours</p>
   </footer>
 
   <dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
@@ -86,6 +86,12 @@
         <label>Au <input type="date" id="date-to"></label>
       </div>
 
+      <h3 class="fsheet-label">Gravité</h3>
+      <label class="switch-row">
+        <span>Exploitée uniquement<small>Failles confirmées exploitées (catalogue CISA KEV)</small></span>
+        <input class="switch" type="checkbox" role="switch" id="f-exploited">
+      </label>
+
       <h3 class="fsheet-label">Mots-clés</h3>
       <form class="kw-form" id="kw-form" autocomplete="off">
         <input id="kw-input" type="text" placeholder="Ex. ransomware, Fortinet, M365" enterkeyhint="done" aria-label="Ajouter un mot-clé">
@@ -100,6 +106,6 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=12"></script>
+  <script src="assets/app.js?v=13"></script>
 </body>
 </html>

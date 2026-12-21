@@ -1,6 +1,6 @@
 # Suricatch — consignes pour Claude
 
-Site statique (GitHub Pages) d'agrégation de veille IT. Collecte via `scripts/fetch.py`, sources dans `sources.json`, workflow quotidien `.github/workflows/update.yml`.
+Site statique (GitHub Pages) d'agrégation de veille IT. Collecte via `scripts/fetch.py`, sources dans `sources.json`, workflow horaire `.github/workflows/update.yml`.
 
 ## Workflow de contribution
 

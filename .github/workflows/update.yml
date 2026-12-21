@@ -2,12 +2,8 @@ name: "Suricatch : mise à jour des articles"
 
 on:
   schedule:
-    # Cron en UTC. Trois déclenchements rapprochés : GitHub retarde parfois les exécutions
-    # planifiées. L'étape « garde » ne laisse passer que la première exécution du jour
-    # tombant entre 8 h et 12 h (heure de Paris, été/hiver gérés).
-    - cron: "0 6 * * *"
-    - cron: "0 7 * * *"
-    - cron: "0 8 * * *"
+    # Toutes les heures (UTC). Minute 17 : évite l'heure pile, très chargée chez GitHub.
+    - cron: "17 * * * *"
   workflow_dispatch: # lancement manuel depuis l'onglet Actions
 
 permissions:
@@ -22,40 +18,18 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 30
-
-      - name: Garde (8 h à 12 h Paris, une collecte par jour)
-        id: guard
-        run: |
-          hour=$((10#$(TZ=Europe/Paris date +%H)))
-          today=$(TZ=Europe/Paris date +%F)
-          run=true
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            if [ "$hour" -lt 8 ] || [ "$hour" -ge 12 ]; then
-              echo "Il est ${hour} h à Paris, hors de la plage 8 h-12 h : on saute."
-              run=false
-            elif git log --grep="Mise à jour des articles ${today}" --format=%h | grep -q .; then
-              echo "Collecte du ${today} déjà faite : on saute."
-              run=false
-            fi
-          fi
-          echo "run=${run}" >> "$GITHUB_OUTPUT"
 
       - uses: actions/setup-python@v5
-        if: steps.guard.outputs.run == 'true'
         with:
           python-version: "3.12"
 
       - name: Collecte des flux
-        if: steps.guard.outputs.run == 'true'
         run: python scripts/fetch.py
 
       - name: Commit si changement
-        if: steps.guard.outputs.run == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data
-          git diff --staged --quiet || git commit -m "Mise à jour des articles $(TZ=Europe/Paris date +%F)"
+          git diff --staged --quiet || git commit -m "Mise à jour des articles $(TZ=Europe/Paris date '+%F %Hh')"
           git push

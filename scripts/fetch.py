@@ -146,8 +146,27 @@ def fetch(url: str) -> bytes:
         return resp.read()
 
 
+VOLATILE = {"updated", "checked", "last_success"}  # horodatages qui changent à chaque passage
+
+
+def _stable(obj):
+    if isinstance(obj, dict):
+        return {k: _stable(v) for k, v in obj.items() if k not in VOLATILE}
+    if isinstance(obj, list):
+        return [_stable(v) for v in obj]
+    return obj
+
+
 def write_json(path: Path, obj) -> None:
+    """Écrit le JSON, sauf si seul un horodatage change : évite un commit à chaque collecte horaire."""
+    if path.exists():
+        try:
+            if _stable(json.loads(path.read_text(encoding="utf-8"))) == _stable(obj):
+                return
+        except (OSError, json.JSONDecodeError):
+            pass
     path.write_text(json.dumps(obj, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
 
 
 def main() -> int:

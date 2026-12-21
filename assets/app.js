@@ -12,7 +12,7 @@
 
   // ---------- Filtres : période et mots-clés (enregistrés dans le navigateur) ----------
   const FILTERS_KEY = "filters";
-  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any" },
+  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false },
     (() => { try { return JSON.parse(localStorage.getItem(FILTERS_KEY)) || {}; } catch { return {}; } })());
   if (!Array.isArray(filters.keywords)) filters.keywords = [];
   const saveFilters = () => localStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
@@ -38,7 +38,9 @@
     return filters.mode === "all" ? filters.keywords.every(test) : filters.keywords.some(test);
   }
   const srcNameOf = (id) => (state.data.sources.find((s) => s.id === id) || {}).name || id;
-  const visibleArticles = () => state.data.articles.filter((a) => !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a));
+  const isExploited = (a) => (a.cves || []).some((id) => ((state.data.cve || {})[id] || {}).kev);
+  const visibleArticles = () => state.data.articles.filter((a) =>
+    !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.exploited || isExploited(a)));
 
   // ---------- Thème (clair / sombre / auto) ----------
   const root = document.documentElement;
@@ -172,7 +174,7 @@
     if (!items.length) {
       const none = hidden.size >= state.data.sources.length;
       list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
@@ -250,12 +252,13 @@
   }
   function refreshFiltersUI() {
     const label = periodLabel();
-    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0);
+    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0) + (filters.exploited ? 1 : 0);
     badgeF.hidden = !n; badgeF.textContent = n;
     $("#filters-btn").classList.toggle("on", !!n);
     strip.hidden = !n;
     strip.innerHTML = n ? [
       label && `<span class="af">${esc(label)}</span>`,
+      filters.exploited && `<span class="af af-kev">Exploitée uniquement</span>`,
       ...filters.keywords.map((k) => `<span class="af">${esc(k)}</span>`),
       filters.keywords.length > 1 ? `<span class="af-mode">${filters.mode === "all" ? "tous" : "au moins un"}</span>` : "",
       `<button type="button" class="af-clear" id="af-clear">Effacer</button>`,
@@ -264,6 +267,7 @@
   function renderFilterSheet() {
     fsheet.querySelectorAll("#period-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.period === filters.period));
     fsheet.querySelectorAll("#kw-mode .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.mode === filters.mode));
+    $("#f-exploited").checked = !!filters.exploited;
     $("#kw-mode").hidden = filters.keywords.length < 2;
     $("#date-range").hidden = filters.period !== "custom";
     $("#date-from").value = filters.from; $("#date-to").value = filters.to;
@@ -296,7 +300,7 @@
   $("#fsheet-done").addEventListener("click", () => fsheet.close());
   fsheet.addEventListener("click", (e) => { if (e.target === fsheet) fsheet.close(); });
   $("#fsheet-reset").addEventListener("click", () => {
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any" });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false });
     renderFilterSheet(); applyFilters();
   });
   $("#period-chips").addEventListener("click", (e) => {
@@ -304,6 +308,7 @@
     filters.period = c.dataset.period;
     renderFilterSheet(); applyFilters();
   });
+  $("#f-exploited").addEventListener("change", (e) => { filters.exploited = e.target.checked; applyFilters(); });
   $("#kw-mode").addEventListener("click", (e) => {
     const c = e.target.closest(".chip"); if (!c) return;
     filters.mode = c.dataset.mode; renderFilterSheet(); applyFilters();
@@ -325,7 +330,7 @@
   });
   strip.addEventListener("click", (e) => {
     if (!e.target.closest("#af-clear")) return;
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any" });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false });
     applyFilters();
   });
 

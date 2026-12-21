@@ -317,3 +317,8 @@ a { color: var(--tint); }
 .st.ok { background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success); }
 .st.stale { background: color-mix(in srgb, var(--suricatch-orange) 20%, transparent); color: color-mix(in srgb, var(--suricatch-orange) 75%, var(--label)); }
 .st.error { background: color-mix(in srgb, var(--danger) 16%, transparent); color: var(--danger); }
+
+.switch-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 16px; border-radius: 12px; background: var(--card); cursor: pointer; }
+.switch-row span { display: flex; flex-direction: column; font-size: 17px; }
+.switch-row small { font-size: 13px; color: var(--label-2); }
+.af.af-kev { background: var(--danger); color: var(--suricatch-white); }
