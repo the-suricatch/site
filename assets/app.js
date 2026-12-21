@@ -113,29 +113,36 @@
   function buildSegments() {
     const counts = {};
     visibleArticles().forEach((a) => (counts[a.category] = (counts[a.category] || 0) + 1));
-    const cats = [{ id: "all", label: "Aujourd’hui" }, ...state.data.categories.filter((c) => counts[c.id])];
+    const cats = state.data.categories.filter((c) => counts[c.id]);
     segs.innerHTML = '<span class="thumb"></span>' + cats.map((c) =>
       `<button class="seg" role="tab" data-cat="${c.id}" aria-selected="${c.id === state.cat}">${esc(c.label)}</button>`).join("");
     moveThumb(false);
   }
   function moveThumb(animate = true) {
     const thumb = segs.querySelector(".thumb"), sel = segs.querySelector('[aria-selected="true"]');
-    if (!thumb || !sel) return;
+    if (!thumb) return;
+    thumb.style.opacity = sel ? "" : "0"; // accueil : aucun onglet sélectionné
+    if (!sel) return;
     if (!animate) thumb.style.transition = "none";
     thumb.style.width = sel.offsetWidth + "px";
     thumb.style.transform = `translateX(${sel.offsetLeft - 2}px)`;
     if (!animate) { thumb.offsetWidth; thumb.style.transition = ""; }
     sel.scrollIntoView({ inline: "center", block: "nearest", behavior: animate ? "smooth" : "auto" });
   }
-  segs.addEventListener("click", (e) => {
-    const b = e.target.closest(".seg");
-    if (!b || b.dataset.cat === state.cat) return;
-    segs.querySelectorAll(".seg").forEach((s) => s.setAttribute("aria-selected", s === b));
-    state.cat = b.dataset.cat;
-    history.replaceState(null, "", state.cat === "all" ? location.pathname : "#" + state.cat);
+  function goTo(cat) {
+    state.cat = cat;
+    history.replaceState(null, "", cat === "all" ? location.pathname : "#" + cat);
+    segs.querySelectorAll(".seg").forEach((x) => x.setAttribute("aria-selected", x.dataset.cat === cat));
     moveThumb();
     render();
+    scrollTo({ top: 0 });
+  }
+  segs.addEventListener("click", (e) => {
+    const b = e.target.closest(".seg");
+    if (b) goTo(b.dataset.cat === state.cat ? "all" : b.dataset.cat); // re-cliquer l'onglet actif revient à l'accueil
   });
+  $("#home-link").addEventListener("click", (e) => { e.preventDefault(); q.value = ""; state.query = ""; goTo("all"); });
+  list.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"); if (g) goTo(g.dataset.go); });
 
   // ---------- Rendu ----------
   // ---------- CVE : badges d'exploitation, gravité, probabilité ----------
@@ -174,33 +181,16 @@
     const terms = norm(state.query).split(/\s+/).filter(Boolean);
     // Sources marquées « hide_in_all » : absentes de l'onglet « Tout », visibles dans leur catégorie
     const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
+    // Accueil : articles du jour ; avec une recherche, toutes les catégories
     return visibleArticles().filter((a) =>
-      (state.cat === "all" ? !hiddenInAll.has(a.source) && isToday(a.published) : a.category === state.cat) &&
+      (state.cat === "all" ? (terms.length || (!hiddenInAll.has(a.source) && isToday(a.published))) : a.category === state.cat) &&
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
   }
 
-  function render() {
-    const { categories, sources } = state.data;
-    const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
-    const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
-
-    const items = currentItems();
-
-    if (!items.length) {
-      const none = hidden.size >= state.data.sources.length;
-      list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : state.cat === "all" ? "Rien de publié aujourd’hui pour l’instant : les autres onglets gardent les 30 derniers jours." : "Rien dans cette catégorie pour l’instant."}</div>`;
-      return;
-    }
-    const groups = new Map();
-    collapseGroups(items).forEach((a) => { const k = dayLabel(a.published); (groups.get(k) || groups.set(k, []).get(k)).push(a); });
-
-    let i = 0, html = "";
-    for (const [label, arr] of groups) {
-      html += `<section class="group"><h2 class="group-title">${esc(label)}</h2><ul class="cell-list">`;
-      for (const a of arr) {
-        const rd = isRead(a);
-        html += `<li class="cell${rd ? " is-read" : ""}" data-ids="${esc(idsOf(a).join(" "))}" style="--i:${Math.min(i++, 14)}">
+  const kevOf = (a) => [a, ...(a.also || [])].some(isExploited);
+  function cellHTML(a, i, srcName, catName) {
+    const rd = isRead(a);
+    return `<li class="cell${rd ? " is-read" : ""}" data-ids="${esc(idsOf(a).join(" "))}" style="--i:${Math.min(i, 14)}">
           <button type="button" class="rd" aria-pressed="${rd}" aria-label="${rd ? "Marquer comme non lu" : "Marquer comme lu"}" title="${rd ? "Marquer comme non lu" : "Marquer comme lu"}"></button>
           <div class="meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span></div>
           <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${highlight(a.title, state.query)}</a></h3>
@@ -209,7 +199,63 @@
           ${a.also.length ? `<div class="also">Aussi chez : ${a.also.map((o) => `<a href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${esc(srcName[o.source] || o.source)}</a>`).join(" · ")}</div>` : ""}
           <div class="by">${a.author ? `<span class="auth">${esc(a.author)}</span> · ` : ""}${relTime(a.published)}</div>${chevron}
         </li>`;
+  }
+
+  // ---------- Page d'accueil : le point sur la journée ----------
+  function renderHome(srcName, catName) {
+    const { categories, sources } = state.data;
+    const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
+    const today = collapseGroups(currentItems());
+    const week = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source) && isExploited(a) && Date.now() - new Date(a.published) < 7 * 864e5));
+    const activeSrc = new Set(today.flatMap((a) => [a, ...a.also].map((x) => x.source))).size;
+    const totalSrc = sources.filter((x) => !hidden.has(x.id)).length;
+    let i = 0;
+    const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
+    let html = `<div class="stats">
+      <div class="stat"><b>${today.length}</b><span>article${today.length > 1 ? "s" : ""} aujourd’hui</span></div>
+      <div class="stat kev"><b>${today.filter(kevOf).length}</b><span>faille${today.filter(kevOf).length > 1 ? "s" : ""} exploitée${today.filter(kevOf).length > 1 ? "s" : ""}</span></div>
+      <div class="stat unread"><b>${today.filter((a) => !isRead(a)).length}</b><span>non lu${today.filter((a) => !isRead(a)).length > 1 ? "s" : ""}</span></div>
+      <div class="stat src"><b>${activeSrc}<small> / ${totalSrc}</small></b><span>sources actives</span></div>
+    </div>`;
+    if (week.length) {
+      html += `<section class="home-sec"><h2 class="home-h"><span class="dot kev"></span><span class="home-t">À surveiller</span><small>7 jours</small><button class="home-more" data-go="cve" type="button">Voir les CVE ›</button></h2>${cards(week.slice(0, 4))}</section>`;
+    }
+    if (!today.length) {
+      const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 6);
+      html += `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>`;
+      if (latest.length) html += `<section class="home-sec"><h2 class="home-h">Derniers articles</h2>${cards(latest)}</section>`;
+    } else {
+      for (const c of categories) {
+        const arr = today.filter((a) => a.category === c.id);
+        if (!arr.length) continue;
+        html += `<section class="home-sec"><h2 class="home-h"><span class="dot" data-cat="${c.id}"></span>${esc(c.label)}<small>${arr.length}</small><button class="home-more" data-go="${c.id}" type="button">Voir tout ›</button></h2>${cards(arr.slice(0, 4))}</section>`;
       }
+    }
+    list.innerHTML = html;
+  }
+
+  function render() {
+    const { categories, sources } = state.data;
+    const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
+    const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
+    const none = hidden.size >= state.data.sources.length;
+    if (state.cat === "all" && !state.query && !none) return renderHome(srcName, catName);
+
+    const items = currentItems();
+    const back = state.cat === "all" ? "" : '<button class="back-home" data-go="all" type="button">‹ Accueil</button>';
+
+    if (!items.length) {
+      list.innerHTML = `${back}<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
+      return;
+    }
+    const groups = new Map();
+    collapseGroups(items).forEach((a) => { const k = dayLabel(a.published); (groups.get(k) || groups.set(k, []).get(k)).push(a); });
+
+    let i = 0, html = back;
+    for (const [label, arr] of groups) {
+      html += `<section class="group"><h2 class="group-title">${esc(label)}</h2><ul class="cell-list">`;
+      for (const a of arr) html += cellHTML(a, i++, srcName, catName);
       html += "</ul></section>";
     }
     list.innerHTML = html;
@@ -261,7 +307,6 @@
     if (state.cat !== "all" && !segs.querySelector(`[data-cat="${state.cat}"]`)) {
       state.cat = "all";
       history.replaceState(null, "", location.pathname);
-      segs.querySelector('[data-cat="all"]').setAttribute("aria-selected", "true");
     }
     moveThumb(false);
     render();
@@ -327,7 +372,6 @@
     if (state.cat !== "all" && !segs.querySelector(`[data-cat="${state.cat}"]`)) {
       state.cat = "all";
       history.replaceState(null, "", location.pathname);
-      segs.querySelector('[data-cat="all"]').setAttribute("aria-selected", "true");
     }
     moveThumb(false);
     render();
