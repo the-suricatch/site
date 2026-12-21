@@ -209,12 +209,12 @@
     let i = 0;
     const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
     if (today.length) {
-      list.innerHTML = `<section class="group"><h2 class="group-title">Aujourd’hui · ${today.length} article${today.length > 1 ? "s" : ""}</h2>${cards(today)}</section>`;
+      list.innerHTML = `<section class="group"><h2 class="home-title">Aujourd’hui<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
       return;
     }
     const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 10);
     list.innerHTML = `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` +
-      (latest.length ? `<section class="group"><h2 class="group-title">Derniers articles</h2>${cards(latest)}</section>` : "");
+      (latest.length ? `<section class="group"><h2 class="home-title">Derniers articles</h2>${cards(latest)}</section>` : "");
   }
 
   function render() {
