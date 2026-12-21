@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:52:06Z",
+ "updated": "2026-12-20T07:45:49Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 69
+   "count": 70
   },
   {
    "id": "reseau",
@@ -25,7 +25,7 @@
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 43
+   "count": 48
   },
   {
    "id": "ia",
