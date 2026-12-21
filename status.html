@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#061426" media="(prefers-color-scheme: dark)">
   <title>État des sources · Suricatch</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="assets/style.css?v=12">
+  <link rel="stylesheet" href="assets/style.css?v=13">
 </head>
 <body>
   <header class="wrap page-head">
@@ -28,7 +28,7 @@
     fetch("data/health.json", { cache: "no-cache" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); }).then((h) => {
       const n = (s) => h.sources.filter((x) => x.status === s).length;
       document.getElementById("summary").textContent =
-        `${h.sources.length} sources · ${n("ok")} OK · ${n("stale")} inactive(s) · ${n("error")} en erreur — dernière collecte : ${fmt(h.updated)}`;
+        `${h.sources.length} sources · ${n("ok")} OK · ${n("stale")} inactive(s) · ${n("error")} en erreur — dernière mise à jour des données : ${fmt(h.updated)}`;
       const order = { error: 0, stale: 1, ok: 2 };
       const rows = [...h.sources].sort((a, b) => order[a.status] - order[b.status] || a.name.localeCompare(b.name, "fr"));
       document.getElementById("list").innerHTML = `<section class="group"><ul class="cell-list">${rows.map((s, i) => `

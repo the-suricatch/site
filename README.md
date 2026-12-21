@@ -6,7 +6,7 @@ Le suricate guette, *catch* attrape la news. Agrégateur d'articles par catégor
 
 - `sources.json` : sources RSS, catégories et mots-clés de classement, durée de rétention.
 - `scripts/fetch.py` : lit les flux, classe les articles, dédoublonne, purge au-delà de 30 jours, écrit `data/<catégorie>.json` + `data/index.json`.
-- `.github/workflows/update.yml` : exécution quotidienne à 8 h (Paris, heure d'été/hiver gérée), commit automatique du JSON.
+- `.github/workflows/update.yml` : exécution toutes les heures, commit automatique du JSON seulement si le contenu a changé.
 - `index.html` + `assets/` : l'affichage.
 
 ## Enrichissement CVE, doublons et état des sources
