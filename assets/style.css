@@ -73,8 +73,8 @@ body {
 .bar.scrolled { border-bottom-color: var(--sep); }
 .title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
 h1 { margin: 0; line-height: 0; }
-.brand { display: block; height: clamp(72px, 24vw, 104px); width: auto; max-width: 100%; transition: height .4s var(--ease); }
-.bar.scrolled .brand { height: 44px; }
+.brand { display: block; height: auto; width: clamp(170px, 52vw, 240px); max-width: 100%; transition: height .4s var(--ease); }
+.bar.scrolled .brand { height: 44px; width: auto; }
 /* Thème sombre : le logo (texte marine) est posé sur une pastille claire */
 .lead { margin: 6px 0 0; max-width: 40em; font-size: 14px; line-height: 1.4; color: var(--label-2); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 8em; }
 .subtitle { margin: 4px 0 10px; font-size: 13px; font-weight: 600; color: var(--suricatch-orange); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 3em; }
@@ -180,7 +180,7 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 
 @media (min-width: 700px) {
   .wrap { padding: 0 24px; }
-  .brand { height: 112px; }
+  .brand { height: 112px; width: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
@@ -472,3 +472,6 @@ footer.foot p { margin: 0; }
 .back-home:focus-visible { outline: 3px solid var(--suricatch-orange); outline-offset: 2px; }
 :root[data-theme="dark"] .back-home { background: var(--suricatch-electric); color: var(--suricatch-navy); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-home { background: var(--suricatch-electric); color: var(--suricatch-navy); } }
+/* Logo sombre : même largeur que la version claire (proportions différentes) */
+.bar.scrolled .brand-dark { height: 38px; width: auto; }
+@media (min-width: 700px) { .brand-dark { height: 95px; width: auto; } }
