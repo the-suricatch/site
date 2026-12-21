@@ -337,7 +337,6 @@ a { color: var(--tint); }
 :root[data-theme="dark"] .cell:not(.is-read)::after { background: var(--suricatch-electric); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cell:not(.is-read)::after { background: var(--suricatch-electric); } }
 .cell:not(.is-read) h3 a { font-weight: 700; }
-.cell:not(.is-read) .meta::after { content: "Non lu"; padding: 1px 8px; border-radius: 999px; background: var(--suricatch-orange); color: var(--suricatch-navy); font-size: 11px; font-weight: 700; letter-spacing: .02em; text-transform: uppercase; }
 .cell.is-read .rd::before { width: 12px; height: 12px; background: transparent; box-shadow: inset 0 0 0 1.5px var(--label-3); }
 .cell.is-read .rd::after { content: ""; position: absolute; left: 8px; top: 13px; width: 4px; height: 7px; border: solid var(--label-3); border-width: 0 1.5px 1.5px 0; transform: rotate(40deg); }
 .cell.is-read .meta, .cell.is-read .by, .cell.is-read .also, .cell.is-read .pill { opacity: .6; }
