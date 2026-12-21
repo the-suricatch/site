@@ -182,7 +182,6 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 
 @media (min-width: 700px) {
   .wrap { padding: 0 24px; }
-  .segments { display: inline-flex; max-width: 100%; }
   .brand { height: 112px; }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -406,3 +405,10 @@ a { color: var(--tint); }
   .cell-list .cell + .cell::before { display: none; }
   .cell p { -webkit-line-clamp: 3; }
 }
+
+/* Titre de l'accueil et espacement du pied de page */
+.home-title { display: flex; align-items: baseline; gap: 12px; margin: 6px 0 14px 4px; font-size: 32px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--label); }
+.home-title::before { content: ""; align-self: stretch; width: 5px; border-radius: 3px; background: var(--suricatch-orange); }
+.home-title small { padding: 3px 12px; border-radius: 999px; background: color-mix(in srgb, var(--suricatch-orange) 18%, transparent); color: color-mix(in srgb, var(--suricatch-orange) 80%, var(--label)); font-size: 14px; font-weight: 700; letter-spacing: 0; }
+@media (min-width: 1000px) { .home-title { font-size: 38px; } }
+.foot { margin-top: 28px; }
