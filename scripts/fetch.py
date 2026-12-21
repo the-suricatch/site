@@ -225,6 +225,31 @@ def main() -> int:
         prev_health = {}
     health = []
 
+    # Alertes « en cours » : l'état (en cours / clôturée) n'est pas dans le flux RSS, on lit la page du CERT-FR.
+    # Une alerte non clôturée échappe à la rétention : elle est conservée (ou ajoutée) même si elle dépasse le délai.
+    alert_status = {}
+    for src in cfg["sources"]:
+        if not src.get("alert_status_url"):
+            continue
+        try:
+            alert_status[src["id"]] = open_alerts(src["alert_status_url"])
+            if not alert_status[src["id"]]:
+                raise ValueError("aucune alerte reconnue dans la page")
+            n_open = sum(alert_status[src["id"]].values())
+            print(f"✅ État des alertes {src['name']} : {n_open} en cours sur {len(alert_status[src['id']])} listées")
+        except Exception as exc:  # noqa: BLE001 : on garde l'état précédent (champ alert_open déjà stocké)
+            alert_status.pop(src["id"], None)
+            print(f"❌ État des alertes {src['name']} : {str(exc)[:120]}", file=sys.stderr)
+    for a in existing.values():
+        status = alert_status.get(a["source"])
+        m = ALERT_REF.search(a["url"]) if status is not None else None
+        if m:
+            a["alert_open"] = status.get(m.group(0), False)
+
+    def is_open_alert(src_id, link):
+        m = ALERT_REF.search(link or "")
+        return bool(m and alert_status.get(src_id, {}).get(m.group(0)))
+
     errors, added = [], 0
     for src in cfg["sources"]:
         prev = prev_health.get(src["id"], {})
@@ -244,7 +269,9 @@ def main() -> int:
                        "last_success": stamp,
                        "newest": max(dates).strftime("%Y-%m-%dT%H:%M:%SZ") if dates else prev.get("newest")})
         for it in raw_items:
-            if not it["link"] or not it["title"] or not it["date"] or it["date"] < cutoff:
+            if not it["link"] or not it["title"] or not it["date"]:
+                continue
+            if it["date"] < cutoff and not is_open_alert(src["id"], it["link"]):
                 continue
             art_id = hashlib.sha1(it["link"].encode()).hexdigest()[:12]
             if art_id in existing:
@@ -263,34 +290,17 @@ def main() -> int:
                 "published": it["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "image": it["image"],
             }
+            if src["id"] in alert_status and ALERT_REF.search(it["link"]):
+                existing[art_id]["alert_open"] = is_open_alert(src["id"], it["link"])
             cves = enrich.extract_cves(it["title"], it["summary"])
             if cves:
                 existing[art_id]["cves"] = cves
             added += 1
         print(f"✅ {src['name']} : {len(raw_items)} entrées lues")
 
-    kept = [a for a in existing.values() if parse_date(a["published"]) >= cutoff]
+    kept = [a for a in existing.values() if parse_date(a["published"]) >= cutoff or a.get("alert_open") is True]
     kept.sort(key=lambda a: a["published"], reverse=True)
     dropped = len(existing) - len(kept)
-
-    # Alertes « en cours » : l'état (en cours / clôturée) n'est pas dans le flux RSS, on lit la page du CERT-FR
-    for src in cfg["sources"]:
-        if not src.get("alert_status_url"):
-            continue
-        try:
-            status = open_alerts(src["alert_status_url"])
-            if not status:
-                raise ValueError("aucune alerte reconnue dans la page")
-        except Exception as exc:  # noqa: BLE001 : on garde l'état précédent
-            print(f"❌ État des alertes {src['name']} : {str(exc)[:120]}", file=sys.stderr)
-            continue
-        for a in kept:
-            if a["source"] != src["id"]:
-                continue
-            m = ALERT_REF.search(a["url"])
-            if m:
-                a["alert_open"] = status.get(m.group(0), False)
-        print(f"✅ État des alertes {src['name']} : {sum(status.values())} en cours sur {len(status)} listées")
 
     DATA.mkdir(parents=True, exist_ok=True)
 
