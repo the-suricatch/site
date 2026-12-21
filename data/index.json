@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:12:22Z",
+ "updated": "2026-12-21T08:53:20Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 74
+   "count": 76
   },
   {
    "id": "reseau",
@@ -20,7 +20,7 @@
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 8
+   "count": 10
   },
   {
    "id": "cloud",
@@ -30,12 +30,12 @@
   {
    "id": "ia",
    "label": "IA",
-   "count": 22
+   "count": 31
   },
   {
    "id": "autre",
    "label": "Autres",
-   "count": 0
+   "count": 7
   }
  ],
  "sources": [
@@ -85,8 +85,8 @@
    "hide_in_all": true
   },
   {
-   "id": "lemagit-securite",
-   "name": "LeMagIT · Sécurité"
+   "id": "lemagit",
+   "name": "LeMagIT"
   },
   {
    "id": "lmi-securite",

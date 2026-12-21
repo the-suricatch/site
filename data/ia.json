@@ -1,7 +1,40 @@
 {
  "category": "ia",
- "updated": "2026-12-21T08:12:22Z",
+ "updated": "2026-12-21T08:53:20Z",
  "articles": [
+  {
+   "id": "66a028cbd326",
+   "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
+   "url": "https://www.lemagit.fr/actualites/366656095/Le-laboratoire-dIA-de-Salesforce-parie-sur-lamelioration-auto-recursive",
+   "summary": "Alors qu’Anthropic et OpenAI ont joué la carte du marketing de la peur concernant cette technique d’amélioration des IA par les IA, Salesforce AI Research considère pouvoir la maîtriser en 2027 après des expérimentations fructueuses qui a…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-18T14:55:00Z",
+   "image": ""
+  },
+  {
+   "id": "dc8f42ba31dc",
+   "title": "Avec Mistral 5 Flash et Nano, Mistral AI s’affiche en expert de l’optimisation des LLM",
+   "url": "https://www.lemagit.fr/actualites/366656112/Avec-Mistral-5-Flash-et-Nano-Mistral-AI-saffiche-en-expert-de-loptimisation-des-LLM",
+   "summary": "Mistral AI avait annoncé son retour sur le devant de la scène avec Mistral Large 4. Ce semi-échec était en réalité un prélude à la collection Mistral 5. Avec l’aide de Nvidia, la startup optimise son architecture pour l’inférer sur un à…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-18T10:55:00Z",
+   "image": ""
+  },
+  {
+   "id": "3ebec68c9ba0",
+   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+   "url": "https://www.lemagit.fr/dessin/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-seniors",
+   "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-18T04:25:00Z",
+   "image": ""
+  },
   {
    "id": "1ec0c2518699",
    "title": "I-Tracing mise sur l'IA agentique pour accélérer la qualification des vulnérabilités critiques",
@@ -58,6 +91,61 @@
    "image": ""
   },
   {
+   "id": "60a4e5a51b59",
+   "title": "Puces IA : Vsora en bonne voie pour devenir le Nvidia français",
+   "url": "https://www.lemagit.fr/actualites/366656016/Puces-IA-Vsora-en-bonne-voie-pour-devenir-le-Nvidia-francais",
+   "summary": "La startup parisienne commercialisera en 2027 le Jotunn8, une puce d’inférence conçue pour rivaliser avec les GPU B300 de Nvidia et MI355X d’AMD. Destinée aux hébergeurs de services d’IA, dont OVHcloud, elle permettrait de produire plus de…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-16T14:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "e207c2c4a73d",
+   "title": "Data Marketplace : Huwise organise la cohabitation des humains et des agents IA",
+   "url": "https://www.lemagit.fr/actualites/366655997/Data-Marketplace-Huwise-organise-la-cohabitation-des-humains-et-des-agents-IA",
+   "summary": "L’éditeur français voit les usages agentiques décoller sur sa place de marché de données. Il cherche à les accompagner en anticipant les enjeux de gouvernance, de sécurité et de monétisation.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-16T13:29:00Z",
+   "image": ""
+  },
+  {
+   "id": "9116715980b8",
+   "title": "SOC : si l’IA prend le boulot des L1, qui forme les futurs analystes seniors ?",
+   "url": "https://www.lemagit.fr/actualites/366656012/SOC-si-lIA-prend-le-boulot-des-L1-qui-forme-les-futurs-analystes-senior",
+   "summary": "Des experts en cybersécurité alertent : éliminer les postes d’analyste junior dans les centres opérationnels de sécurité risque de conduire à un déficit de compétences.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-16T12:28:00Z",
+   "image": ""
+  },
+  {
+   "id": "cb4bb7f10221",
+   "title": "Agents IA, comment les déployer sans casser son entreprise",
+   "url": "https://www.lemagit.fr/conseil/Agents-IA-comment-les-deployer-sans-casser-son-entreprise",
+   "summary": "Tout automatiser et réduire les effectifs est tentant, mais c’est un mauvais calcul. Pour Jean-Baptiste Bouzige, d’Ekimetrics, et l’essayiste Éric Hazan, les entreprises doivent d’abord repenser leurs modes de prises de décisions, leurs…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-16T12:27:00Z",
+   "image": ""
+  },
+  {
+   "id": "de680c9bb304",
+   "title": "IA : la communauté fait ses adieux à TensorFlow",
+   "url": "https://www.lemagit.fr/actualites/366655994/IA-la-communaute-fait-ses-adieux-a-TensorFlow",
+   "summary": "The Register a mis en lumière une information publique depuis le mois de mars 2026 : la fin du développement actif de TensorFlow. Si l’outil ne disparaît pas dans l’immédiat, les professionnels estiment que l’entrée en mode maintenance…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-16T07:11:00Z",
+   "image": ""
+  },
+  {
    "id": "ad479af52c11",
    "title": "Lyria 4 : Google veut faire de son IA un vrai producteur de musique",
    "url": "https://www.it-connect.fr/lyria-4-google-ia-musique/",
@@ -66,6 +154,17 @@
    "source": "it-connect",
    "category": "ia",
    "published": "2026-12-16T06:29:00Z",
+   "image": ""
+  },
+  {
+   "id": "bdcbdf1b9021",
+   "title": "Relate : Neo4j mise sur une base de données graphes à destination des agents IA",
+   "url": "https://www.lemagit.fr/actualites/366655807/Relate-Neo4j-mise-sur-une-base-de-donnees-graphes-a-destination-des-agents-IA",
+   "summary": "Avec Relate, Neo4j propose à la fois une alternative à SQLite, Memgraph ou DuckDB, mais aussi un moyen pour les agents IA d’exécuter rapidement les requêtes Cypher et des analyses graphes les plus simples.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-15T12:55:00Z",
    "image": ""
   },
   {

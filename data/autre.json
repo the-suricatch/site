@@ -1,5 +1,83 @@
 {
  "category": "autre",
- "updated": "2026-12-21T08:12:22Z",
- "articles": []
+ "updated": "2026-12-21T08:53:20Z",
+ "articles": [
+  {
+   "id": "486d0efe4765",
+   "title": "IAM : 6 tendances à surveiller en 2027",
+   "url": "https://www.lemagit.fr/actualites/366655947/IAM-6-tendances-a-surveiller-en-2027",
+   "summary": "La gestion des identités et des accès, composante historique de la sécurité d’entreprise, est plus critique que jamais à l’heure de l’IA et de la multiplication des identités non humaines.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-18T11:59:00Z",
+   "image": ""
+  },
+  {
+   "id": "69b00ae56f19",
+   "title": "Cyberhebdo du 18 décembre 2026 : le secteur de l’énergie polonais dans la tourmente",
+   "url": "https://www.lemagit.fr/actualites/366656093/Cyberhebdo-du-18-decembre-2026",
+   "summary": "Chaque semaine, dans le Cyberhebdo, nous vous présentons une liste aussi exhaustive que possible des cyberattaques évoquées par la presse dans le monde entier.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-18T11:15:00Z",
+   "image": ""
+  },
+  {
+   "id": "038a62889888",
+   "title": "Face aux cyberattaques agentiques, pré-autoriser l’isolation",
+   "url": "https://www.lemagit.fr/actualites/366655908/Face-aux-cyberattaques-agentiques-pre-autoriser-lisolation",
+   "summary": "Les attaques agentiques vont vite et varient d’une exécution à l’autre. Les analyses disponibles convergent vers un même socle : exposition réduite, détection comportementale, arrêt pré-autorisé.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-17T11:40:00Z",
+   "image": ""
+  },
+  {
+   "id": "4471cea396f4",
+   "title": "GIPHAR ou les surprises d’un déploiement S/4",
+   "url": "https://www.lemagit.fr/etude/GIPHAR-ou-les-surprises-dun-deploiement-S-4",
+   "summary": "La coopérative pharmaceutique a basculé sur S/4HANA sans heurt et dans son budget. Mais entre un OMS à remplacer, une BI à déménager et des licences à optimiser, le projet s’est révélé plus « costaud » que prévu. Retour d’expérience…",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-17T11:33:00Z",
+   "image": ""
+  },
+  {
+   "id": "05889a937186",
+   "title": "Databricks lève 4 milliards de dollars et libère son ontologie",
+   "url": "https://www.lemagit.fr/actualites/366656037/Databricks-leve-4-milliards-de-dollars-et-libere-son-ontologie",
+   "summary": "Le 16 décembre, l’éditeur californien a dévoilé une énième collecte de fonds et repousse à nouveau son introduction en bourse. La somme récoltée doit financer la recherche et le développement consacrés à Unity Ontology, ex-Genie Ontology…",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-17T11:09:00Z",
+   "image": ""
+  },
+  {
+   "id": "87a05fd740b5",
+   "title": "Artex : quand l’intrusion devient une chaîne d’assemblage",
+   "url": "https://www.lemagit.fr/actualites/366655823/Artex-quand-lintrusion-devient-une-chaine-dassemblage",
+   "summary": "Plusieurs rapports décrivent moins une nouvelle arme qu’un changement de cadence. Les attaques menées par Artex restent techniquement familières, mais s’exécutent vite. Quoiqu’avec des… pauses.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-15T13:16:00Z",
+   "image": ""
+  },
+  {
+   "id": "2b2e96478fc9",
+   "title": "NemesIIS : après les rançongiciels, place au ver",
+   "url": "https://www.lemagit.fr/actualites/366655822/NemesIIS-apres-les-rancongiciels-place-au-ver",
+   "summary": "La vulnérabilité CVE-2026-142748 continue de faire parler d’elle, avec notamment non pas un, mais deux ransomwares déployés dans le sillage de son exploitation, ainsi qu’un ver.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-15T12:26:00Z",
+   "image": ""
+  }
+ ]
 }

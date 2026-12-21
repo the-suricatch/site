@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T08:12:22Z",
+ "updated": "2026-12-21T08:53:20Z",
  "articles": [
   {
    "id": "1f6d28b23da7",
@@ -267,6 +267,17 @@
    "image": "https://www.zataz.com/wp-content/uploads/Vestiaire_alerte.jpg"
   },
   {
+   "id": "5c3ce1a81cfa",
+   "title": "Gemini Titanium : un modèle de cybersécurité frontière sous accès restreint",
+   "url": "https://www.lemagit.fr/actualites/366655831/Gemini-Titanium-un-modele-de-cybersecurite-frontiere-sous-acces-restreint",
+   "summary": "Google DeepMind lance Gemini Titanium, modèle frontière de cybersécurité réservé à des partenaires approuvés. Avec Wiz, les progrès annoncés sont nets en test d’intrusion autonome.",
+   "author": "",
+   "source": "lemagit",
+   "category": "cyber",
+   "published": "2026-12-17T12:39:00Z",
+   "image": ""
+  },
+  {
    "id": "d5e13d5782d6",
    "title": "Une faille critique dans les pare-feux Cisco activement exploitée",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/une-faille-critique-dans-les-pare-feux-cisco-activement-exploitee",
@@ -374,6 +385,17 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-16T05:53:40Z",
+   "image": ""
+  },
+  {
+   "id": "056af69d75ea",
+   "title": "NemesIIS : la vulnérabilité de Microsoft IIS sème le chaos",
+   "url": "https://www.lemagit.fr/dessin/NemesIIS-la-vulnerabilite-de-Microsoft-IIS-seme-le-chaos",
+   "summary": "Alors qu’elle fait l’objet d’une exploitation active, la vulnérabilité CVE-2026-142748 mobilise de nombreuses équipes de réponse à incident et suscite des arrêts de services préventifs partout dans le monde.",
+   "author": "",
+   "source": "lemagit",
+   "category": "cyber",
+   "published": "2026-12-16T03:42:00Z",
    "image": ""
   },
   {
