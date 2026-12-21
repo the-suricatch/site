@@ -183,95 +183,110 @@
       "id": "it-connect",
       "name": "IT-Connect",
       "url": "https://www.it-connect.fr/feed/",
-      "default_category": "systemes"
+      "default_category": "systemes",
+      "lang": "fr"
     },
     {
       "id": "cert-fr-avis",
       "name": "CERT-FR · Avis de sécurité",
       "url": "https://cert.cyber.gouv.fr/avis/feed/",
-      "force_category": "cve"
+      "force_category": "cve",
+      "lang": "fr"
     },
     {
       "id": "cert-fr-alertes",
       "name": "CERT-FR · Alertes",
       "url": "https://cert.cyber.gouv.fr/alerte/feed/",
-      "force_category": "cve"
+      "force_category": "cve",
+      "lang": "fr"
     },
     {
       "id": "cert-fr-cti",
       "name": "CERT-FR · Menaces et incidents",
       "url": "https://cert.cyber.gouv.fr/cti/feed/",
       "default_category": "cyber",
-      "stale_days": 60
+      "stale_days": 60,
+      "lang": "fr"
     },
     {
       "id": "cert-fr-actualites",
       "name": "CERT-FR · Actualités",
       "url": "https://cert.cyber.gouv.fr/actualite/feed/",
-      "default_category": "cyber"
+      "default_category": "cyber",
+      "lang": "fr"
     },
     {
       "id": "cisa-advisories",
       "name": "CISA · Avis et alertes (CVE)",
       "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
-      "force_category": "cve"
+      "force_category": "cve",
+      "lang": "en"
     },
     {
       "id": "ms-security-blog",
       "name": "Microsoft Security Blog",
       "url": "https://www.microsoft.com/en-us/security/blog/feed/",
-      "default_category": "cyber"
+      "default_category": "cyber",
+      "lang": "en"
     },
     {
       "id": "azure-updates",
       "name": "Azure Updates",
       "url": "https://www.microsoft.com/releasecommunications/api/v2/azure/rss",
-      "default_category": "cloud"
+      "default_category": "cloud",
+      "lang": "en"
     },
     {
       "id": "cisco-psirt",
       "name": "Cisco Security Advisories",
       "url": "https://sec.cloudapps.cisco.com/security/center/psirtrss20/CiscoSecurityAdvisory.xml",
-      "default_category": "reseau"
+      "default_category": "reseau",
+      "lang": "en"
     },
     {
       "id": "fortiguard-psirt",
       "name": "Fortinet PSIRT",
       "url": "https://www.fortiguard.com/rss/ir.xml",
-      "default_category": "reseau"
+      "default_category": "reseau",
+      "lang": "en"
     },
     {
       "id": "zataz",
       "name": "ZATAZ",
       "url": "https://www.zataz.com/feed/",
       "default_category": "cyber",
-      "hide_in_all": true
+      "hide_in_all": true,
+      "lang": "fr"
     },
     {
       "id": "lemagit",
       "name": "LeMagIT",
       "url": "https://www.lemagit.fr/rss/ContentSyndication.xml",
-      "default_category": "autre"
+      "default_category": "autre",
+      "lang": "fr"
     },
     {
       "id": "lmi-securite",
       "name": "Le Monde Informatique · Sécurité",
       "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
-      "default_category": "cyber"
+      "default_category": "cyber",
+      "lang": "fr"
     },
     {
       "id": "synology-security",
       "name": "Synology · Avis de sécurité",
       "url": "https://www.synology.com/api/rssfeed/security/en-global",
       "default_category": "sauvegarde",
-      "stale_days": 45
+      "stale_days": 45,
+      "lang": "en"
     },
     {
       "id": "veeam-blog",
       "name": "Veeam · Blog",
       "url": "https://www.veeam.com/blog/feed",
       "default_category": "sauvegarde",
-      "force_category": "sauvegarde"
+      "force_category": "sauvegarde",
+      "lang": "en"
     },
     {
       "id": "proxmox-annonces",
@@ -279,21 +294,24 @@
       "url": "https://forum.proxmox.com/forums/proxmox-announcements.7/index.rss",
       "default_category": "hyperviseur",
       "force_category": "hyperviseur",
-      "stale_days": 60
+      "stale_days": 60,
+      "lang": "en"
     },
     {
       "id": "vmware-cloud-foundation",
       "name": "VMware (Broadcom) · Cloud Foundation",
       "url": "https://blogs.vmware.com/cloud-foundation/feed/",
       "default_category": "hyperviseur",
-      "force_category": "hyperviseur"
+      "force_category": "hyperviseur",
+      "lang": "en"
     },
     {
       "id": "vmware-security",
       "name": "VMware (Broadcom) · Sécurité",
       "url": "https://blogs.vmware.com/security/feed",
       "default_category": "hyperviseur",
-      "stale_days": 45
+      "stale_days": 45,
+      "lang": "en"
     }
   ]
 }

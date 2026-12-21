@@ -322,3 +322,14 @@ a { color: var(--tint); }
 .switch-row span { display: flex; flex-direction: column; font-size: 17px; }
 .switch-row small { font-size: 13px; color: var(--label-2); }
 .af.af-kev { background: var(--danger); color: var(--suricatch-white); }
+
+/* ---------- Lu / non lu ---------- */
+.rd { position: absolute; z-index: 2; left: 0; top: 10px; width: 22px; height: 34px; padding: 0; border: 0; background: none; cursor: pointer; }
+.rd::before { content: ""; position: absolute; left: 7px; top: 12px; width: 8px; height: 8px; border-radius: 50%; background: var(--tint); transition: background .2s, box-shadow .2s, transform .3s var(--spring); }
+.rd:hover::before { transform: scale(1.35); }
+.rd:focus-visible { outline: 2px solid var(--tint); border-radius: 6px; }
+.cell.is-read .rd::before { background: transparent; box-shadow: inset 0 0 0 1.5px var(--label-3); }
+.cell.is-read h3 a { color: var(--label-2); font-weight: 500; }
+.cell.is-read p { opacity: .72; }
+.wide-btn { width: 100%; margin-top: 10px; padding: 11px 16px; border: 0; border-radius: 12px; background: var(--card); color: var(--tint); font: inherit; font-size: 16px; font-weight: 600; cursor: pointer; box-shadow: inset 0 0 0 1px var(--sep); }
+.wide-btn:active { transform: scale(.98); }

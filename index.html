@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
-  <link rel="stylesheet" href="assets/style.css?v=13">
+  <link rel="stylesheet" href="assets/style.css?v=14">
 </head>
 <body>
   <header class="bar" id="bar">
@@ -86,6 +86,20 @@
         <label>Au <input type="date" id="date-to"></label>
       </div>
 
+      <h3 class="fsheet-label">Langue</h3>
+      <div class="chips" id="lang-chips" role="radiogroup" aria-label="Langue">
+        <button type="button" class="chip" role="radio" data-lang="all">Toutes</button>
+        <button type="button" class="chip" role="radio" data-lang="fr">Français</button>
+        <button type="button" class="chip" role="radio" data-lang="en">Anglais</button>
+      </div>
+
+      <h3 class="fsheet-label">Lecture</h3>
+      <label class="switch-row">
+        <span>Non lus uniquement<small id="unread-count">Articles que vous n’avez pas encore ouverts</small></span>
+        <input class="switch" type="checkbox" role="switch" id="f-unread">
+      </label>
+      <button type="button" class="wide-btn" id="mark-all-read">Tout marquer comme lu</button>
+
       <h3 class="fsheet-label">Gravité</h3>
       <label class="switch-row">
         <span>Exploitée uniquement<small>Failles confirmées exploitées (catalogue CISA KEV)</small></span>
@@ -106,6 +120,6 @@
     </div>
   </dialog>
 
-  <script src="assets/app.js?v=13"></script>
+  <script src="assets/app.js?v=14"></script>
 </body>
 </html>
