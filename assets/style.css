@@ -494,3 +494,7 @@ footer.foot p { margin: 0; }
   .rd { left: 106px; }
   .src-ico img { padding: 26px 20px; }
 }
+
+/* Défilement stable : pas d'ancrage automatique (il rejouait la réduction de l'en-tête) ni de rebond élastique en bas de page */
+html { overflow-anchor: none; overscroll-behavior-y: none; }
+body, .bar, main { overflow-anchor: none; }

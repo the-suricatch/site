@@ -486,13 +486,15 @@
   });
 
   q.addEventListener("input", () => { state.query = q.value.trim(); render(); });
-  // En-tête réduit au défilement. Garde-fou : on ne le réduit que s'il reste assez de place pour défiler
-  // une fois l'en-tête rétréci ; sinon la page raccourcit, le défilement retombe à 0, l'en-tête se redéploie, etc.
-  // (l'image du logo « vibrait » en bas d'une page courte sur grand écran).
+  // En-tête réduit au défilement. Pour ne jamais créer de boucle (la réduction change la hauteur de la page) :
+  // - seuils différents pour réduire (80 px) et redéployer (8 px) ;
+  // - on ne réduit que s'il reste assez de place pour défiler ensuite (sinon la page raccourcit, le défilement
+  //   retombe à 0, l'en-tête se redéploie, etc.) ;
+  // - l'ancrage de défilement du navigateur est désactivé dans la feuille de style (overflow-anchor).
   const COLLAPSE_ROOM = 260;
   function syncBar() {
     const on = bar.classList.contains("scrolled");
-    if (!on && scrollY > 24 && document.documentElement.scrollHeight - innerHeight > COLLAPSE_ROOM) bar.classList.add("scrolled");
+    if (!on && scrollY > 80 && document.documentElement.scrollHeight - innerHeight > COLLAPSE_ROOM) bar.classList.add("scrolled");
     else if (on && scrollY < 8) bar.classList.remove("scrolled");
   }
   addEventListener("scroll", syncBar, { passive: true });
