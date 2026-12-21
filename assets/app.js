@@ -202,19 +202,55 @@
   }
 
   // ---------- Page d'accueil : le point sur la journée ----------
+  // ---------- Carrousel des dernières actus (5 maximum) ----------
+  let carTimer = null;
+  function carouselHTML(arr, srcName, catName) {
+    if (!arr.length) return "";
+    const slides = arr.map((a, n) => `<article class="car-slide" aria-label="${n + 1} sur ${arr.length}">
+        <div class="car-meta"><span class="tag" data-cat="${a.category}">${esc(catName[a.category] || a.category)}</span><span class="src">${esc(srcName[a.source] || a.source)}</span><span class="car-time">${relTime(a.published)}</span></div>
+        <h3><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h3>
+        ${a.summary ? `<p>${esc(a.summary)}</p>` : ""}
+      </article>`).join("");
+    const dots = arr.length > 1 ? `<div class="car-dots">${arr.map((_, n) => `<button type="button" data-slide="${n}" aria-label="Actualité ${n + 1}" aria-current="${n === 0}"></button>`).join("")}</div>` : "";
+    const nav = arr.length > 1 ? '<button type="button" class="car-nav prev" data-step="-1" aria-label="Actualité précédente">‹</button><button type="button" class="car-nav next" data-step="1" aria-label="Actualité suivante">›</button>' : "";
+    return `<section class="carousel" aria-roledescription="carrousel" aria-label="Dernières actualités"><div class="car-track" id="car-track">${slides}</div>${nav}${dots}</section>`;
+  }
+  function initCarousel() {
+    clearInterval(carTimer);
+    const track = $("#car-track");
+    if (!track) return;
+    const n = track.children.length;
+    const idx = () => Math.round(track.scrollLeft / track.clientWidth);
+    const go = (i) => track.scrollTo({ left: ((i % n) + n) % n * track.clientWidth, behavior: "smooth" });
+    const dots = track.parentElement.querySelectorAll(".car-dots button");
+    track.addEventListener("scroll", () => { const k = idx(); dots.forEach((d, j) => d.setAttribute("aria-current", j === k)); }, { passive: true });
+    track.parentElement.addEventListener("click", (e) => {
+      const st = e.target.closest("[data-step]"), dt = e.target.closest("[data-slide]");
+      if (st) go(idx() + Number(st.dataset.step)); else if (dt) go(Number(dt.dataset.slide));
+    });
+    if (n < 2 || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    let paused = false;
+    ["pointerenter", "focusin", "touchstart"].forEach((ev) => track.parentElement.addEventListener(ev, () => (paused = true), { passive: true }));
+    ["pointerleave", "focusout"].forEach((ev) => track.parentElement.addEventListener(ev, () => (paused = false)));
+    carTimer = setInterval(() => { if (!paused && !document.hidden && document.body.contains(track)) go(idx() + 1); }, 7000);
+  }
+
   function renderHome(srcName, catName) {
     const { sources } = state.data;
     const hiddenInAll = new Set(sources.filter((x) => x.hide_in_all).map((x) => x.id));
     const today = collapseGroups(currentItems());
     let i = 0;
     const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
+    const car = carouselHTML(collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 5), srcName, catName);
     if (today.length) {
-      list.innerHTML = `<section class="group"><h2 class="home-title">Aujourd’hui<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
+      list.innerHTML = car + `<section class="group"><h2 class="home-title">Aujourd’hui<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
+      initCarousel();
       return;
     }
     const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 10);
-    list.innerHTML = `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` +
+    list.innerHTML = car + `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` +
       (latest.length ? `<section class="group"><h2 class="home-title">Derniers articles</h2>${cards(latest)}</section>` : "");
+    initCarousel();
   }
 
   function render() {
@@ -222,6 +258,7 @@
     const catName = Object.fromEntries(categories.map((c) => [c.id, c.label]));
     const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
     const none = hidden.size >= state.data.sources.length;
+    clearInterval(carTimer);
     if (state.cat === "all" && !state.query && !none) return renderHome(srcName, catName);
 
     const items = currentItems();
