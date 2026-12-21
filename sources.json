@@ -201,7 +201,8 @@
       "id": "cert-fr-cti",
       "name": "CERT-FR · Menaces et incidents",
       "url": "https://cert.cyber.gouv.fr/cti/feed/",
-      "default_category": "cyber"
+      "default_category": "cyber",
+      "stale_days": 60
     },
     {
       "id": "cert-fr-actualites",
