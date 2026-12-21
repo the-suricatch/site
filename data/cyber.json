@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T17:02:40Z",
+ "updated": "2026-12-21T17:56:44Z",
  "articles": [
+  {
+   "id": "4cf432ab392f",
+   "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",
+   "url": "https://www.it-connect.fr/keycloak-cve-2026-127227-faille-exploitee/",
+   "summary": "La faille critique CVE-2026-127227 permet de prendre le contrôle de comptes Keycloak, admins compris, sans mot de passe ni MFA. Voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-21T17:30:53Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-127227"
+   ]
+  },
   {
    "id": "3c7afcbaeff3",
    "title": "Neuf mises en examen dans le piratage du Crédit Mutuel Arkéa",

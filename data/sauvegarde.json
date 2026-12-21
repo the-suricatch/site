@@ -1,7 +1,18 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-21T17:02:40Z",
+ "updated": "2026-12-21T17:56:44Z",
  "articles": [
+  {
+   "id": "7c08c8a79cf3",
+   "title": "The NSA’s post-quantum advisory applies to your cloud data, too (here’s how Veeam protects it)",
+   "url": "https://www.veeam.com/blog/veeam-data-cloud-post-quantum.html",
+   "summary": "On Dec. 2, the NSA urged organizations to move to post-quantum cryptography as soon as possible. My colleague Brad Linch explained what the advisory means for the backups you run yourself with Veeam Backup & Replication and laid out a…",
+   "author": "Brian Tobin",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-21T17:25:03Z",
+   "image": ""
+  },
   {
    "id": "846335fed849",
    "title": "NAS Synology : comment le connecter à un réseau NetBird avec Docker ?",
