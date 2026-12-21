@@ -1,6 +1,6 @@
 {
  "category": "autre",
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "articles": [
   {
    "id": "486d0efe4765",
@@ -77,7 +77,11 @@
    "source": "lemagit",
    "category": "autre",
    "published": "2026-12-15T12:26:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
   }
  ]
 }

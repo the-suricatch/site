@@ -1,0 +1,120 @@
+{
+ "category": "sauvegarde",
+ "updated": "2026-12-21T09:59:19Z",
+ "articles": [
+  {
+   "id": "21cbbe3a4a68",
+   "title": "Moving to V13.2: Your Veeam Software Appliance questions, answered",
+   "url": "https://www.veeam.com/blog/migrate-to-veeam-software-appliance.html",
+   "summary": "Since the Veeam Software Appliance was first launched in 2025, one of the most common questions has been, “When can I migrate my Windows server to it?”",
+   "author": "Matt Crape",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-19T02:58:25Z",
+   "image": ""
+  },
+  {
+   "id": "266d9208d004",
+   "title": "Announcing Microsoft Teams Chat Protection for Veeam Data Cloud",
+   "url": "https://www.veeam.com/blog/microsoft-teams-chat-backup.html",
+   "summary": "The workday has moved into Teams. It is where projects are discussed and managed, teams collaborate day to day, and decisions get made. These conversations hold valuable business information that keeps your organization running.",
+   "author": "Edward Watson",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-18T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "b2f4a0986cf2",
+   "title": "Can ChatGPT leak your company’s data? What every employee should know",
+   "url": "https://www.veeam.com/blog/can-chatgpt-leak-company-data.html",
+   "summary": "Key takeaways ChatGPT doesn’t show your chats to other users. Company data leaks through four ordinary paths: the wrong account, a stolen sign-in, a platform or vendor flaw, and connected apps. “Used for training” isn’t the same as…",
+   "author": "Ozair Malik",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-17T15:49:44Z",
+   "image": ""
+  },
+  {
+   "id": "8d4360c5e18a",
+   "title": "Comment une architecture cloud native gère le stockage persistant",
+   "url": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
+   "summary": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture cloud native.",
+   "author": "",
+   "source": "lemagit",
+   "category": "sauvegarde",
+   "published": "2026-12-17T10:25:00Z",
+   "image": ""
+  },
+  {
+   "id": "317ee2131fc5",
+   "title": "Shadow AI is a data leakage problem",
+   "url": "https://www.veeam.com/blog/shadow-ai-data-leaks-and-how-to-prevent-them.html",
+   "summary": "Open by naming the behavior directly: employees are already pasting notes, uploading files, and asking questions of consumer AI tools using company data, often with no malicious intent and no awareness that IT or security ever needs to…",
+   "author": "Ozair Malik",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-16T20:26:18Z",
+   "image": ""
+  },
+  {
+   "id": "00b1f19388c1",
+   "title": "A “Bug Bounty” demand after an ARTEX-enabled attack is extortion",
+   "url": "https://www.veeam.com/blog/artex-bug-bounty-extortion.html",
+   "summary": "In recent weeks, the cybersecurity industry has witnessed a significant surge in cyberattacks involving agentic AI frameworks such as ARTEX (CISA advisory). Coveware by Veeam has been actively involved in responding to these types of…",
+   "author": "Bill Siegel",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-15T18:39:33Z",
+   "image": ""
+  },
+  {
+   "id": "2e1d572b4888",
+   "title": "Synology-SA-26:24 Central Management System",
+   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_24",
+   "summary": "Synology has released a security update for the Central Management System package in DSM to address multiple vulnerabilities : CVE-2026-18919, CVE-2026-19214, CVE-2026-19215, and CVE-2026-19216 allow remote authenticated users to read or…",
+   "author": "security@synology.com (Synology Security Team)",
+   "source": "synology-security",
+   "category": "sauvegarde",
+   "published": "2026-12-03T06:57:55Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-13660",
+    "CVE-2026-16549",
+    "CVE-2026-18919",
+    "CVE-2026-19214",
+    "CVE-2026-19215",
+    "CVE-2026-19216",
+    "CVE-2026-19689",
+    "CVE-2026-19690"
+   ]
+  },
+  {
+   "id": "dbff0254ec6b",
+   "title": "Synology-SA-26:23 Secure SignIn Service",
+   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_23",
+   "summary": "Synology has released a security update for the Secure SignIn Service package in DSM to address multiple vulnerabilities : CVE-2026-13637 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service…",
+   "author": "security@synology.com (Synology Security Team)",
+   "source": "synology-security",
+   "category": "sauvegarde",
+   "published": "2026-12-02T14:49:26Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-13615",
+    "CVE-2026-13637",
+    "CVE-2026-141947"
+   ]
+  },
+  {
+   "id": "31c26a865179",
+   "title": "Synology-SA-26:22 PHP",
+   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_22",
+   "summary": "Multiple vulnerabilities allow remote attackers to execute arbitrary code via susceptible versions of the following packages in DSM and DSM Enterprise: Glacier Backup Hyper Backup Mail Station PHP 8.2 PHP 8.3 PHP 8.4",
+   "author": "security@synology.com (Synology Security Team)",
+   "source": "synology-security",
+   "category": "sauvegarde",
+   "published": "2026-11-24T02:49:08Z",
+   "image": ""
+  }
+ ]
+}

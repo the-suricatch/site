@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "articles": [
   {
    "id": "1f6d28b23da7",
@@ -242,7 +242,10 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-17T15:08:21Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142383"
+   ]
   },
   {
    "id": "d7e5f9e72ae7",
@@ -308,7 +311,10 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-17T08:10:28Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-127507"
+   ]
   },
   {
    "id": "568b32081cbc",
@@ -374,7 +380,11 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-16T06:58:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "bd3eaee87a7e",
@@ -385,7 +395,11 @@
    "source": "it-connect",
    "category": "cyber",
    "published": "2026-12-16T05:53:40Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142119"
+   ],
+   "group": "bd3eaee87a7e"
   },
   {
    "id": "056af69d75ea",
@@ -396,7 +410,26 @@
    "source": "lemagit",
    "category": "cyber",
    "published": "2026-12-16T03:42:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
+  },
+  {
+   "id": "7121b057d0f0",
+   "title": "Deconstructing NemesIIS (CVE-2026-142748): How the Exploit Works and How to Stop It with Avi WAF and vDefend",
+   "url": "https://blogs.vmware.com/security/2026/12/deconstructing-nemesiis-cve-2026-142748-how-the-exploit-works-and-how-to-stop-it-with-avi-waf-and-vdefend.html",
+   "summary": "Microsoft released the December 8 .NET Framework update, and a public proof of concept appeared the same day. Exploitation in the wild was seen on December 9, and CISA added CVE-2026-142748 (NemesIIS) to the KEV catalog that day with a…",
+   "author": "Stijn Vanveerdeghem",
+   "source": "vmware-security",
+   "category": "cyber",
+   "published": "2026-12-15T22:37:40Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "84dc40921549",
@@ -484,7 +517,11 @@
    "source": "lmi-securite",
    "category": "cyber",
    "published": "2026-12-14T14:44:55Z",
-   "image": "https://cdn.overlord.media/1784620871075_246b445089.jpeg"
+   "image": "https://cdn.overlord.media/1784620871075_246b445089.jpeg",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "7609a80630e7",
@@ -539,7 +576,12 @@
    "source": "ms-security-blog",
    "category": "cyber",
    "published": "2026-12-11T21:40:18Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-105519",
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "374d4439d3e6",
@@ -671,7 +713,11 @@
    "source": "lmi-securite",
    "category": "cyber",
    "published": "2026-12-07T09:12:29Z",
-   "image": "https://cdn.overlord.media/microsoft_exchange_logo_faille_zero_day_owa_cve_2026_145693_efb7c0c86a.png"
+   "image": "https://cdn.overlord.media/microsoft_exchange_logo_faille_zero_day_owa_cve_2026_145693_efb7c0c86a.png",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "group": "47a640ae6b8d"
   },
   {
    "id": "4a2a9a66590b",

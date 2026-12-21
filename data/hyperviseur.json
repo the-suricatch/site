@@ -1,0 +1,182 @@
+{
+ "category": "hyperviseur",
+ "updated": "2026-12-21T09:59:19Z",
+ "articles": [
+  {
+   "id": "af93effe8f53",
+   "title": "VCF 9.1 VPC Networking, Part 6: The VPC North-South Firewall and Its Coverage",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/vcf-9-1-vpc-networking-part-6-the-vpc-north-south-firewall-and-its-coverage/",
+   "summary": "The last part of the series: the VPC north-south firewall and its two switches, what changes on a Distributed Transit Gateway, a worked example where each of five flows is decided by a different gate, the paths outside VPC firewall…",
+   "author": "Syed Qamar and Abhilash Pillai",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-18T13:07:50Z",
+   "image": ""
+  },
+  {
+   "id": "df566a3b0651",
+   "title": "A Brief Look at VCF Agentic AI Hub (Technology Preview Edition) with vSAN",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/18/a-brief-look-at-vcf-agentic-ai-hub-technology-preview-edition-with-vsan/",
+   "summary": "AI coding assistants seem to be a perfect fit at helping with this complexity of modern data centers. Yet, if you ask a general-purpose LLM in a generic chat window to write a script for your environment powered by VMware Cloud Foundation…",
+   "author": "Pete Koehler and Sravanti Akella",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-18T13:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "86f43628a64b",
+   "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
+   "url": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
+   "summary": "Encore à l’état de projet personnel, CetraFS est un système de fichiers partagé Open source. Il permet à des clusters Proxmox ou KVM d’utiliser une baie SAN comme le faisait VMFS sous VMware, sans réseau de coordination. Il se pose en…",
+   "author": "",
+   "source": "lemagit",
+   "category": "hyperviseur",
+   "published": "2026-12-18T12:24:00Z",
+   "image": ""
+  },
+  {
+   "id": "0c542dbb1cda",
+   "title": "Defend Your Infrastructure at the Speed of AI-Accelerated Threats",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/defend-your-infrastructure-at-the-speed-of-ai-accelerated-threats/",
+   "summary": "AI has fundamentally changed the threat landscape. The volume, velocity, and variety of cyberattacks have each climbed exponentially. The volume of published Common Vulnerabilities and Exposures (CVEs) has increased dramatically since the…",
+   "author": "Yoomi Hong",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-18T03:57:40Z",
+   "image": ""
+  },
+  {
+   "id": "d2664907453c",
+   "title": "Hands-On with VMware HyperArmor: New Lab Now Available!",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/17/hands-on-vmware-hyperarmor-new-lab-now-available/",
+   "summary": "Are you ready to lock down your ESX hosts with proactive, hypervisor-layer security? The new VMware HyperArmor Hands-on Lab (HOL-2751-01-VCF-L) is now live, giving you guided practice with “known-good” guardrails, SSH multi-factor…",
+   "author": "Doug Baer",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-17T22:40:40Z",
+   "image": ""
+  },
+  {
+   "id": "1a15d96babf3",
+   "title": "Getting Started with AI infrastructure quickstart in VCF",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/ai-infrastructure-quickstart-getting-started/",
+   "summary": "Part 1 of the AI infrastructure quickstart series: what is AI infrastructure quickstart and how to deploy its VMware vCenter plug-in. Every enterprise AI project eventually reaches the same practical question: how do we turn a collection…",
+   "author": "Nikhil M Kulkarni",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-16T17:02:42Z",
+   "image": ""
+  },
+  {
+   "id": "addf28a48f69",
+   "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
+   "url": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
+   "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "hyperviseur",
+   "published": "2026-12-16T16:57:00Z",
+   "image": ""
+  },
+  {
+   "id": "6a0712c5e468",
+   "title": "Stretched Clusters on VMware Cloud on AWS Now Run vSAN ESA",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/stretched-clusters-on-vmware-cloud-on-aws-now-run-vsan-esa/",
+   "summary": "With the latest VMware Cloud on AWS release, the vSAN Express Storage Architecture (ESA) is now supported on stretched clusters. vSAN ESA is available on i4i.metal and i7i.metal-24xl instance types for newly deployed stretched cluster…",
+   "author": "Jahnavi Patel, James Kilby and Norm O'Neil",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-16T10:35:19Z",
+   "image": ""
+  },
+  {
+   "id": "8575d1eb3cf6",
+   "title": "Kerberos Integrated Authentication for vCenter Server Using VCF PowerCLI",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/16/kerberos-integrated-authentication-for-vcenter-server-using-vcf-powercli/",
+   "summary": "VMware Cloud Foundation (VCF) Single Sign-On (SSO) supports multiple identity providers, giving organizations the flexibility to choose an authentication mechanism that aligns with their enterprise identity and security requirements. For…",
+   "author": "Jatin Purohit",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-16T09:58:23Z",
+   "image": ""
+  },
+  {
+   "id": "87cd2ac5352c",
+   "title": "Event-Driven Security Automation: Enhancing Workload Security in the AI Era",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/event-driven-security-automation-enhancing-workload-security-in-the-ai-era/",
+   "summary": "Attackers now run reconnaissance in seconds, exploit in minutes, and move laterally before anyone detects them. Meanwhile, a security configuration on your workload slips out of place. SSH gets switched on, a sudoers file is edited, or an…",
+   "author": "Yoomi Hong",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-15T20:59:55Z",
+   "image": ""
+  },
+  {
+   "id": "e4f0095cabb2",
+   "title": "Double Your Host Memory Without Buying Another DIMM",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/double-host-memory-without-buying-dimm/",
+   "summary": "Cut Hardware Costs with VMware Cloud Foundation 9.1 Memory Tiering (and the Lab to Prove It) At a Glance As a virtual infrastructure admin or platform engineer, you know the frustration of looking at a cluster that is out of memory while…",
+   "author": "Kelly Smith",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-15T18:36:25Z",
+   "image": ""
+  },
+  {
+   "id": "820897cba749",
+   "title": "Secure Cloud-Native Kubernetes Supply Chain and Application Delivery on VCF",
+   "url": "https://blogs.vmware.com/cloud-foundation/2026/12/15/secure-cloud-native-kubernetes-supply-chain-and-application-delivery-on-vcf/",
+   "summary": "Standardize enterprise application delivery on VMware Cloud Foundation using vSphere Kubernetes Service and CNCF tools like Tekton, Syft, Buildkit, Buildpacks, Harbor, and Argo CD. This architecture provides an automated Code-to-URL…",
+   "author": "Hugo Phan, Rahul Kumar and Skand Purohit",
+   "source": "vmware-cloud-foundation",
+   "category": "hyperviseur",
+   "published": "2026-12-15T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "fcd4a9e92054",
+   "title": "Navigating the Urgency of Post-Quantum Cryptography (PQC) with vDefend and Avi",
+   "url": "https://blogs.vmware.com/security/2026/12/navigating-the-urgency-of-post-quantum-cryptography-pqc-with-vdefend-and-avi.html",
+   "summary": "A. Cryptography Inventory with Avi and vDefend Datacenters have decades of legacy applications. The first step to take action is to identify traffic that is PQC non-compliant traffic. Avi Load Balancer: Front-Door Cryptographic Visibility…",
+   "author": "Ranga Rajagopalan",
+   "source": "vmware-security",
+   "category": "hyperviseur",
+   "published": "2026-12-04T22:42:00Z",
+   "image": ""
+  },
+  {
+   "id": "0bbbe2404cad",
+   "title": "Proxmox Datacenter Manager 1.2 released!",
+   "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
+   "summary": "We are happy to announce the release of Proxmox Datacenter Manager 1.2! With this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version…",
+   "author": "t.lamprecht",
+   "source": "proxmox-annonces",
+   "category": "hyperviseur",
+   "published": "2026-12-02T14:03:53Z",
+   "image": ""
+  },
+  {
+   "id": "28488177ec7d",
+   "title": "VMware vDefend Is Now Available with VMware vSphere Foundation",
+   "url": "https://blogs.vmware.com/security/2026/11/vmware-vdefend-is-now-available-with-vmware-vsphere-foundation.html",
+   "summary": "VMware vDefend is now available with VMware vSphere Foundation (VVF). Until now, VMware vDefend security capabilities, such as lateral segmentation and Advanced Threat Prevention (ATP), were available only on VMware Cloud Foundation (VCF)…",
+   "author": "Soumen Chatterjee",
+   "source": "vmware-security",
+   "category": "hyperviseur",
+   "published": "2026-11-25T20:22:44Z",
+   "image": ""
+  },
+  {
+   "id": "a4d3c2050d92",
+   "title": "Proxmox Virtual Environment 9.3 released!",
+   "url": "https://forum.proxmox.com/threads/proxmox-virtual-environment-9-3-released.187799/",
+   "summary": "We are excited to announce the release of Proxmox Virtual Environment 9.3! This release focuses on simplifying SAN and multipath setups across clusters, enabling reliable guest tracking across migrations and backups via unique guest…",
+   "author": "t.lamprecht",
+   "source": "proxmox-annonces",
+   "category": "hyperviseur",
+   "published": "2026-11-25T14:42:22Z",
+   "image": ""
+  }
+ ]
+}

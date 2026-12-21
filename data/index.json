@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 76
+   "count": 77
   },
   {
    "id": "reseau",
@@ -20,7 +20,17 @@
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 10
+   "count": 7
+  },
+  {
+   "id": "sauvegarde",
+   "label": "Sauvegarde",
+   "count": 9
+  },
+  {
+   "id": "hyperviseur",
+   "label": "Hyperviseur",
+   "count": 16
   },
   {
    "id": "cloud",
@@ -91,6 +101,26 @@
   {
    "id": "lmi-securite",
    "name": "Le Monde Informatique · Sécurité"
+  },
+  {
+   "id": "synology-security",
+   "name": "Synology · Avis de sécurité"
+  },
+  {
+   "id": "veeam-blog",
+   "name": "Veeam · Blog"
+  },
+  {
+   "id": "proxmox-annonces",
+   "name": "Proxmox · Annonces officielles"
+  },
+  {
+   "id": "vmware-cloud-foundation",
+   "name": "VMware (Broadcom) · Cloud Foundation"
+  },
+  {
+   "id": "vmware-security",
+   "name": "VMware (Broadcom) · Sécurité"
   }
  ]
 }

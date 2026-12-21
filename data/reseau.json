@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "articles": [
   {
    "id": "85d68f359844",
@@ -55,7 +55,10 @@
    "source": "cisco-psirt",
    "category": "reseau",
    "published": "2026-12-16T16:44:54Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-114938"
+   ]
   },
   {
    "id": "9978b73a2f3b",
@@ -330,7 +333,10 @@
    "source": "cisco-psirt",
    "category": "reseau",
    "published": "2026-12-01T16:11:16Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-126714"
+   ]
   },
   {
    "id": "dbfa8c6bacbf",

@@ -1,6 +1,6 @@
 {
  "category": "cve",
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "articles": [
   {
    "id": "a9ddf10af16b",
@@ -11,7 +11,11 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-18T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-146857",
+    "CVE-2026-146859"
+   ]
   },
   {
    "id": "9573f03c5725",
@@ -22,7 +26,10 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-18T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-152654"
+   ]
   },
   {
    "id": "f1e1b1ed1067",
@@ -88,7 +95,10 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-17T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-147536"
+   ]
   },
   {
    "id": "1dee270ca712",
@@ -110,7 +120,10 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-17T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-133146"
+   ]
   },
   {
    "id": "2953cf3dbc33",
@@ -231,7 +244,10 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-17T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-131524"
+   ]
   },
   {
    "id": "5699739de272",
@@ -242,7 +258,11 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-16T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2022-0342",
+    "CVE-2022-26771"
+   ]
   },
   {
    "id": "cf18618854ed",
@@ -319,7 +339,12 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-15T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-123903",
+    "CVE-2026-142119"
+   ],
+   "group": "bd3eaee87a7e"
   },
   {
    "id": "409c5507b523",
@@ -429,7 +454,10 @@
    "source": "cisa-advisories",
    "category": "cve",
    "published": "2026-12-15T12:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-127148"
+   ]
   },
   {
    "id": "7c0546592b7a",
@@ -473,7 +501,10 @@
    "source": "fortiguard-psirt",
    "category": "cve",
    "published": "2026-12-14T07:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-123158"
+   ]
   },
   {
    "id": "6dfb061eb4fc",
@@ -528,7 +559,11 @@
    "source": "cert-fr-avis",
    "category": "cve",
    "published": "2026-12-11T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "f99fb39c3a21",
@@ -726,7 +761,11 @@
    "source": "cert-fr-avis",
    "category": "cve",
    "published": "2026-12-10T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "group": "0314b7d97e8a"
   },
   {
    "id": "694d9c565f2c",
@@ -759,7 +798,11 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-10T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "group": "0314b7d97e8a"
   },
   {
    "id": "0e490394aacf",
@@ -781,7 +824,11 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-09T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "group": "056af69d75ea"
   },
   {
    "id": "3b3ba4c36b87",
@@ -847,7 +894,10 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-09T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-147577"
+   ]
   },
   {
    "id": "47a640ae6b8d",
@@ -858,7 +908,11 @@
    "source": "cert-fr-alertes",
    "category": "cve",
    "published": "2026-12-07T00:00:00Z",
-   "image": ""
+   "image": "",
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "group": "47a640ae6b8d"
   },
   {
    "id": "bfd50a168a40",

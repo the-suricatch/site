@@ -1,29 +1,7 @@
 {
  "category": "systemes",
- "updated": "2026-12-21T08:53:20Z",
+ "updated": "2026-12-21T09:59:19Z",
  "articles": [
-  {
-   "id": "86f43628a64b",
-   "title": "CetraFS, un stockage pour Proxmox équivalant à VMFS pour VMware",
-   "url": "https://www.lemagit.fr/actualites/366655948/CetraFS-un-stockage-pour-Proxmox-equivalant-a-VMFS-pour-VMware",
-   "summary": "Encore à l’état de projet personnel, CetraFS est un système de fichiers partagé Open source. Il permet à des clusters Proxmox ou KVM d’utiliser une baie SAN comme le faisait VMFS sous VMware, sans réseau de coordination. Il se pose en…",
-   "author": "",
-   "source": "lemagit",
-   "category": "systemes",
-   "published": "2026-12-18T12:24:00Z",
-   "image": ""
-  },
-  {
-   "id": "8d4360c5e18a",
-   "title": "Comment une architecture cloud native gère le stockage persistant",
-   "url": "https://www.lemagit.fr/conseil/Comment-une-architecture-cloud-native-gere-le-stockage-persistant",
-   "summary": "Une compréhension approfondie du fonctionnement des applications containerisées en matière de stockage des données est nécessaire pour faire évoluer l’infrastructure informatique d’une entreprise vers une architecture cloud native.",
-   "author": "",
-   "source": "lemagit",
-   "category": "systemes",
-   "published": "2026-12-17T10:25:00Z",
-   "image": ""
-  },
   {
    "id": "e6c352ec5961",
    "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
@@ -44,17 +22,6 @@
    "source": "it-connect",
    "category": "systemes",
    "published": "2026-12-16T17:49:00Z",
-   "image": ""
-  },
-  {
-   "id": "addf28a48f69",
-   "title": "VirtualBox : le développement presque à l’arrêt, Oracle a-t-il abandonné son hyperviseur ?",
-   "url": "https://www.it-connect.fr/virtualbox-oracle-developpement-ralenti/",
-   "summary": "Depuis octobre 2026, un seul développeur intègre du code dans VirtualBox et deux anciens de l'équipe auraient quitté Oracle. Voici ce que l'on sait.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "systemes",
-   "published": "2026-12-16T16:57:00Z",
    "image": ""
   },
   {
