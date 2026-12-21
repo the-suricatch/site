@@ -12,7 +12,7 @@
 
   // ---------- Filtres : période et mots-clés (enregistrés dans le navigateur) ----------
   const FILTERS_KEY = "filters";
-  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false },
+  const filters = Object.assign({ period: "all", from: "", to: "", keywords: [], mode: "any", alerts: false, lang: "all", unread: false },
     (() => { try { return JSON.parse(localStorage.getItem(FILTERS_KEY)) || {}; } catch { return {}; } })());
   if (!Array.isArray(filters.keywords)) filters.keywords = [];
   const saveFilters = () => localStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
@@ -45,10 +45,14 @@
   const idsOf = (a) => [a.id, ...(a.also || []).map((o) => o.id)];
   const isRead = (a) => idsOf(a).every((id) => read.has(id));
   const langOf = (id) => ((state.data.sources.find((s) => s.id === id)) || {}).lang || "";
+  // Alerte « en cours » : article d'une source marquée « alert » (CERT-FR · Alertes) publié il y a moins de 7 jours
+  const ALERT_DAYS = 7;
+  const alertSources = () => new Set(state.data.sources.filter((x) => x.alert).map((x) => x.id));
+  const isAlert = (a, set = alertSources()) => set.has(a.source) && Date.now() - new Date(a.published) < ALERT_DAYS * 864e5;
   const isExploited = (a) => (a.cves || []).some((id) => ((state.data.cve || {})[id] || {}).kev);
-  const visibleArticles = () => state.data.articles.filter((a) =>
-    !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.exploited || isExploited(a))
-    && (filters.lang === "all" || langOf(a.source) === filters.lang) && (!filters.unread || !read.has(a.id)));
+  const visibleArticles = () => { const alertSet = alertSources(); return state.data.articles.filter((a) =>
+    !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.alerts || isAlert(a, alertSet))
+    && (filters.lang === "all" || langOf(a.source) === filters.lang) && (!filters.unread || !read.has(a.id))); };
 
   // ---------- Thème (clair / sombre / auto) ----------
   const root = document.documentElement;
@@ -183,7 +187,7 @@
     const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
     // Accueil : articles du jour ; avec une recherche, toutes les catégories
     return visibleArticles().filter((a) =>
-      (state.cat === "all" ? (terms.length || (!hiddenInAll.has(a.source) && isToday(a.published))) : a.category === state.cat) &&
+      (state.cat === "all" ? (terms.length || filters.alerts || (!hiddenInAll.has(a.source) && isToday(a.published))) : a.category === state.cat) &&
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
   }
 
@@ -241,9 +245,9 @@
     const today = collapseGroups(currentItems());
     let i = 0;
     const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
-    const car = carouselHTML(collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 5), srcName, catName);
+    const car = filters.alerts ? "" : carouselHTML(collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 5), srcName, catName);
     if (today.length) {
-      list.innerHTML = car + `<section class="group"><h2 class="home-title">Aujourd’hui<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
+      list.innerHTML = car + `<section class="group"><h2 class="home-title">${filters.alerts ? "Alertes en cours" : "Aujourd’hui"}<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
       initCarousel();
       return;
     }
@@ -265,8 +269,12 @@
     const back = state.cat === "all" ? "" : '<button class="back-home" data-go="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5L12 4l9 7.5M5.5 10v9.5h13V10"/></svg>Accueil</button>';
 
     if (!items.length) {
+      if (filters.alerts && !none) {
+        list.innerHTML = `${back}<div class="empty"><b>Aucune alerte de sécurité en cours</b>Aucune alerte du CERT-FR n’a été publiée ces ${ALERT_DAYS} derniers jours. Touchez le bouclier pour revenir à tous les articles.</div>`;
+        return;
+      }
       list.innerHTML = `${back}<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.alerts || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
@@ -365,7 +373,7 @@
       label && `<span class="af">${esc(label)}</span>`,
       filters.lang !== "all" && `<span class="af">${filters.lang === "fr" ? "Français" : "Anglais"}</span>`,
       filters.unread && `<span class="af">Non lus</span>`,
-      filters.exploited && `<span class="af af-kev">Exploitée uniquement</span>`,
+      filters.alerts && `<span class="af af-kev">Alertes en cours</span>`,
       ...filters.keywords.map((k) => `<span class="af">${esc(k)}</span>`),
       filters.keywords.length > 1 ? `<span class="af-mode">${filters.mode === "all" ? "tous" : "au moins un"}</span>` : "",
       `<button type="button" class="af-clear" id="af-clear">Effacer</button>`,
@@ -410,7 +418,7 @@
   $("#fsheet-done").addEventListener("click", () => fsheet.close());
   fsheet.addEventListener("click", (e) => { if (e.target === fsheet) fsheet.close(); });
   $("#fsheet-reset").addEventListener("click", () => {
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", alerts: false, lang: "all", unread: false });
     renderFilterSheet(); applyFilters();
   });
   $("#period-chips").addEventListener("click", (e) => {
@@ -429,8 +437,8 @@
     collapseGroups(currentItems()).forEach((a) => idsOf(a).forEach((id) => read.add(id)));
     saveRead(); renderFilterSheet(); applyFilters(); fsheet.close();
   });
-  function syncKev() { const b = $("#kev-btn"); b.classList.toggle("on", !!filters.exploited); b.setAttribute("aria-pressed", String(!!filters.exploited)); }
-  $("#kev-btn").addEventListener("click", () => { filters.exploited = !filters.exploited; syncKev(); applyFilters(); });
+  function syncKev() { const b = $("#kev-btn"); b.classList.toggle("on", !!filters.alerts); b.setAttribute("aria-pressed", String(!!filters.alerts)); }
+  $("#kev-btn").addEventListener("click", () => { filters.alerts = !filters.alerts; syncKev(); applyFilters(); });
   const hsheet = $("#hsheet");
   $("#help-btn").addEventListener("click", () => (typeof hsheet.showModal === "function" ? hsheet.showModal() : hsheet.setAttribute("open", "")));
   $("#hsheet-done").addEventListener("click", () => hsheet.close());
@@ -456,7 +464,7 @@
   });
   strip.addEventListener("click", (e) => {
     if (!e.target.closest("#af-clear")) return;
-    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", exploited: false, lang: "all", unread: false });
+    Object.assign(filters, { period: "all", from: "", to: "", keywords: [], mode: "any", alerts: false, lang: "all", unread: false });
     applyFilters();
   });
 

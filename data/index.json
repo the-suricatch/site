@@ -1,144 +1,145 @@
 {
- "updated": "2026-12-21T13:25:10Z",
- "retention_days": 30,
- "categories": [
-  {
-   "id": "cve",
-   "label": "CVE",
-   "count": 80
-  },
-  {
-   "id": "cyber",
-   "label": "Cybersécurité",
-   "count": 79
-  },
-  {
-   "id": "reseau",
-   "label": "Réseau",
-   "count": 34
-  },
-  {
-   "id": "systemes",
-   "label": "Systèmes",
-   "count": 7
-  },
-  {
-   "id": "sauvegarde",
-   "label": "Sauvegarde",
-   "count": 9
-  },
-  {
-   "id": "hyperviseur",
-   "label": "Hyperviseur",
-   "count": 17
-  },
-  {
-   "id": "cloud",
-   "label": "Cloud & M365",
-   "count": 43
-  },
-  {
-   "id": "ia",
-   "label": "IA",
-   "count": 31
-  },
-  {
-   "id": "autre",
-   "label": "Autres",
-   "count": 7
-  }
- ],
- "sources": [
-  {
-   "id": "it-connect",
-   "name": "IT-Connect",
-   "lang": "fr"
-  },
-  {
-   "id": "cert-fr-avis",
-   "name": "CERT-FR · Avis de sécurité",
-   "lang": "fr"
-  },
-  {
-   "id": "cert-fr-alertes",
-   "name": "CERT-FR · Alertes",
-   "lang": "fr"
-  },
-  {
-   "id": "cert-fr-cti",
-   "name": "CERT-FR · Menaces et incidents",
-   "lang": "fr"
-  },
-  {
-   "id": "cert-fr-actualites",
-   "name": "CERT-FR · Actualités",
-   "lang": "fr"
-  },
-  {
-   "id": "cisa-advisories",
-   "name": "CISA · Avis et alertes (CVE)",
-   "lang": "en"
-  },
-  {
-   "id": "ms-security-blog",
-   "name": "Microsoft Security Blog",
-   "lang": "en"
-  },
-  {
-   "id": "azure-updates",
-   "name": "Azure Updates",
-   "lang": "en"
-  },
-  {
-   "id": "cisco-psirt",
-   "name": "Cisco Security Advisories",
-   "lang": "en"
-  },
-  {
-   "id": "fortiguard-psirt",
-   "name": "Fortinet PSIRT",
-   "lang": "en"
-  },
-  {
-   "id": "zataz",
-   "name": "ZATAZ",
-   "hide_in_all": true,
-   "lang": "fr"
-  },
-  {
-   "id": "lemagit",
-   "name": "LeMagIT",
-   "lang": "fr"
-  },
-  {
-   "id": "lmi-securite",
-   "name": "Le Monde Informatique · Sécurité",
-   "lang": "fr"
-  },
-  {
-   "id": "synology-security",
-   "name": "Synology · Avis de sécurité",
-   "lang": "en"
-  },
-  {
-   "id": "veeam-blog",
-   "name": "Veeam · Blog",
-   "lang": "en"
-  },
-  {
-   "id": "proxmox-annonces",
-   "name": "Proxmox · Annonces officielles",
-   "lang": "en"
-  },
-  {
-   "id": "vmware-cloud-foundation",
-   "name": "VMware (Broadcom) · Cloud Foundation",
-   "lang": "en"
-  },
-  {
-   "id": "vmware-security",
-   "name": "VMware (Broadcom) · Sécurité",
-   "lang": "en"
-  }
- ]
+  "updated": "2026-12-21T13:25:10Z",
+  "retention_days": 30,
+  "categories": [
+    {
+      "id": "cve",
+      "label": "CVE",
+      "count": 80
+    },
+    {
+      "id": "cyber",
+      "label": "Cybersécurité",
+      "count": 79
+    },
+    {
+      "id": "reseau",
+      "label": "Réseau",
+      "count": 34
+    },
+    {
+      "id": "systemes",
+      "label": "Systèmes",
+      "count": 7
+    },
+    {
+      "id": "sauvegarde",
+      "label": "Sauvegarde",
+      "count": 9
+    },
+    {
+      "id": "hyperviseur",
+      "label": "Hyperviseur",
+      "count": 17
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud & M365",
+      "count": 43
+    },
+    {
+      "id": "ia",
+      "label": "IA",
+      "count": 31
+    },
+    {
+      "id": "autre",
+      "label": "Autres",
+      "count": 7
+    }
+  ],
+  "sources": [
+    {
+      "id": "it-connect",
+      "name": "IT-Connect",
+      "lang": "fr"
+    },
+    {
+      "id": "cert-fr-avis",
+      "name": "CERT-FR · Avis de sécurité",
+      "lang": "fr"
+    },
+    {
+      "id": "cert-fr-alertes",
+      "name": "CERT-FR · Alertes",
+      "lang": "fr",
+      "alert": true
+    },
+    {
+      "id": "cert-fr-cti",
+      "name": "CERT-FR · Menaces et incidents",
+      "lang": "fr"
+    },
+    {
+      "id": "cert-fr-actualites",
+      "name": "CERT-FR · Actualités",
+      "lang": "fr"
+    },
+    {
+      "id": "cisa-advisories",
+      "name": "CISA · Avis et alertes (CVE)",
+      "lang": "en"
+    },
+    {
+      "id": "ms-security-blog",
+      "name": "Microsoft Security Blog",
+      "lang": "en"
+    },
+    {
+      "id": "azure-updates",
+      "name": "Azure Updates",
+      "lang": "en"
+    },
+    {
+      "id": "cisco-psirt",
+      "name": "Cisco Security Advisories",
+      "lang": "en"
+    },
+    {
+      "id": "fortiguard-psirt",
+      "name": "Fortinet PSIRT",
+      "lang": "en"
+    },
+    {
+      "id": "zataz",
+      "name": "ZATAZ",
+      "hide_in_all": true,
+      "lang": "fr"
+    },
+    {
+      "id": "lemagit",
+      "name": "LeMagIT",
+      "lang": "fr"
+    },
+    {
+      "id": "lmi-securite",
+      "name": "Le Monde Informatique · Sécurité",
+      "lang": "fr"
+    },
+    {
+      "id": "synology-security",
+      "name": "Synology · Avis de sécurité",
+      "lang": "en"
+    },
+    {
+      "id": "veeam-blog",
+      "name": "Veeam · Blog",
+      "lang": "en"
+    },
+    {
+      "id": "proxmox-annonces",
+      "name": "Proxmox · Annonces officielles",
+      "lang": "en"
+    },
+    {
+      "id": "vmware-cloud-foundation",
+      "name": "VMware (Broadcom) · Cloud Foundation",
+      "lang": "en"
+    },
+    {
+      "id": "vmware-security",
+      "name": "VMware (Broadcom) · Sécurité",
+      "lang": "en"
+    }
+  ]
 }

@@ -198,7 +198,8 @@
       "name": "CERT-FR · Alertes",
       "url": "https://cert.cyber.gouv.fr/alerte/feed/",
       "force_category": "cve",
-      "lang": "fr"
+      "lang": "fr",
+      "alert": true
     },
     {
       "id": "cert-fr-cti",
