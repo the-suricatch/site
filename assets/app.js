@@ -45,10 +45,12 @@
   const idsOf = (a) => [a.id, ...(a.also || []).map((o) => o.id)];
   const isRead = (a) => idsOf(a).every((id) => read.has(id));
   const langOf = (id) => ((state.data.sources.find((s) => s.id === id)) || {}).lang || "";
-  // Alerte « en cours » : article d'une source marquée « alert » (CERT-FR · Alertes) publié il y a moins de 7 jours
-  const ALERT_DAYS = 7;
+  // Alerte « en cours » : article d'une source marquée « alert » (CERT-FR · Alertes) que le CERT-FR n'a pas encore clôturée
+  // (champ alert_open posé par la collecte ; à défaut, publié il y a moins de 7 jours)
+  const ALERT_FALLBACK_DAYS = 7;
   const alertSources = () => new Set(state.data.sources.filter((x) => x.alert).map((x) => x.id));
-  const isAlert = (a, set = alertSources()) => set.has(a.source) && Date.now() - new Date(a.published) < ALERT_DAYS * 864e5;
+  const isAlert = (a, set = alertSources()) => set.has(a.source) &&
+    (a.alert_open !== undefined ? a.alert_open : Date.now() - new Date(a.published) < ALERT_FALLBACK_DAYS * 864e5);
   const isExploited = (a) => (a.cves || []).some((id) => ((state.data.cve || {})[id] || {}).kev);
   const visibleArticles = () => { const alertSet = alertSources(); return state.data.articles.filter((a) =>
     !hidden.has(a.source) && inPeriod(a.published) && matchesKeywords(a) && (!filters.alerts || isAlert(a, alertSet))
@@ -270,7 +272,7 @@
 
     if (!items.length) {
       if (filters.alerts && !none) {
-        list.innerHTML = `${back}<div class="empty"><b>Aucune alerte de sécurité en cours</b>Aucune alerte du CERT-FR n’a été publiée ces ${ALERT_DAYS} derniers jours. Touchez le bouclier pour revenir à tous les articles.</div>`;
+        list.innerHTML = `${back}<div class="empty"><b>Aucune alerte de sécurité en cours</b>Le CERT-FR n’a aucune alerte « en cours » pour le moment. Touchez le bouclier pour revenir à tous les articles.</div>`;
         return;
       }
       list.innerHTML = `${back}<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${

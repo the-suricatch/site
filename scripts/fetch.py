@@ -146,6 +146,23 @@ def fetch(url: str) -> bytes:
         return resp.read()
 
 
+ALERT_REF = re.compile(r"CERTFR-\d{4}-ALE-\d+")
+
+
+def open_alerts(url: str) -> dict:
+    """Lit la page des alertes du CERT-FR et renvoie {référence: True si « Alerte en cours »}."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        page = resp.read().decode("utf-8", "replace")
+    status = {}
+    for block in page.split('<div class="alert-item">')[1:]:
+        ref = ALERT_REF.search(block)
+        badge = re.search(r'alert-item__badge[^>]*>(.*?)</p>', block, re.S)
+        if ref and badge:
+            status[ref.group(0)] = "en cours" in re.sub(r"<[^>]+>", "", badge.group(1)).lower()
+    return status
+
+
 VOLATILE = {"updated", "checked", "last_success"}  # horodatages qui changent à chaque passage
 
 
@@ -254,6 +271,25 @@ def main() -> int:
     kept = [a for a in existing.values() if parse_date(a["published"]) >= cutoff]
     kept.sort(key=lambda a: a["published"], reverse=True)
     dropped = len(existing) - len(kept)
+
+    # Alertes « en cours » : l'état (en cours / clôturée) n'est pas dans le flux RSS, on lit la page du CERT-FR
+    for src in cfg["sources"]:
+        if not src.get("alert_status_url"):
+            continue
+        try:
+            status = open_alerts(src["alert_status_url"])
+            if not status:
+                raise ValueError("aucune alerte reconnue dans la page")
+        except Exception as exc:  # noqa: BLE001 : on garde l'état précédent
+            print(f"❌ État des alertes {src['name']} : {str(exc)[:120]}", file=sys.stderr)
+            continue
+        for a in kept:
+            if a["source"] != src["id"]:
+                continue
+            m = ALERT_REF.search(a["url"])
+            if m:
+                a["alert_open"] = status.get(m.group(0), False)
+        print(f"✅ État des alertes {src['name']} : {sum(status.values())} en cours sur {len(status)} listées")
 
     DATA.mkdir(parents=True, exist_ok=True)
 
