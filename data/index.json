@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:45:03Z",
+ "updated": "2026-12-21T13:58:40Z",
  "retention_days": 30,
  "categories": [
   {
@@ -52,43 +52,51 @@
   {
    "id": "it-connect",
    "name": "IT-Connect",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/it-connect.png"
   },
   {
    "id": "cert-fr-avis",
    "name": "CERT-FR · Avis de sécurité",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/cert-fr-avis.png"
   },
   {
    "id": "cert-fr-alertes",
    "name": "CERT-FR · Alertes",
    "alert": true,
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/cert-fr-alertes.png"
   },
   {
    "id": "cert-fr-cti",
    "name": "CERT-FR · Menaces et incidents",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/cert-fr-cti.png"
   },
   {
    "id": "cert-fr-actualites",
    "name": "CERT-FR · Actualités",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/cert-fr-actualites.png"
   },
   {
    "id": "cisa-advisories",
    "name": "CISA · Avis et alertes (CVE)",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/cisa-advisories.png"
   },
   {
    "id": "ms-security-blog",
    "name": "Microsoft Security Blog",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/ms-security-blog.ico"
   },
   {
    "id": "azure-updates",
    "name": "Azure Updates",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/azure-updates.ico"
   },
   {
    "id": "cisco-psirt",
@@ -98,28 +106,33 @@
   {
    "id": "fortiguard-psirt",
    "name": "Fortinet PSIRT",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/fortiguard-psirt.ico"
   },
   {
    "id": "zataz",
    "name": "ZATAZ",
    "hide_in_all": true,
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/zataz.png"
   },
   {
    "id": "lemagit",
    "name": "LeMagIT",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/lemagit.ico"
   },
   {
    "id": "lmi-securite",
    "name": "Le Monde Informatique · Sécurité",
-   "lang": "fr"
+   "lang": "fr",
+   "icon": "assets/sources/lmi-securite.png"
   },
   {
    "id": "synology-security",
    "name": "Synology · Avis de sécurité",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/synology-security.png"
   },
   {
    "id": "veeam-blog",
@@ -129,17 +142,20 @@
   {
    "id": "proxmox-annonces",
    "name": "Proxmox · Annonces officielles",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/proxmox-annonces.png"
   },
   {
    "id": "vmware-cloud-foundation",
    "name": "VMware (Broadcom) · Cloud Foundation",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/vmware-cloud-foundation.ico"
   },
   {
    "id": "vmware-security",
    "name": "VMware (Broadcom) · Sécurité",
-   "lang": "en"
+   "lang": "en",
+   "icon": "assets/sources/vmware-security.ico"
   }
  ]
 }
