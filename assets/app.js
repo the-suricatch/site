@@ -98,8 +98,10 @@
     const srcName = Object.fromEntries(sources.map((s) => [s.id, s.name]));
     const terms = norm(state.query).split(/\s+/).filter(Boolean);
 
+    // Sources marquées « hide_in_all » : absentes de l'onglet « Tout », visibles dans leur catégorie
+    const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
     const items = articles.filter((a) =>
-      (state.cat === "all" || a.category === state.cat) &&
+      (state.cat === "all" ? !hiddenInAll.has(a.source) : a.category === state.cat) &&
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
 
     if (!items.length) {

@@ -81,7 +81,8 @@
   },
   {
    "id": "zataz",
-   "name": "ZATAZ"
+   "name": "ZATAZ",
+   "hide_in_all": true
   },
   {
    "id": "lemagit-securite",
