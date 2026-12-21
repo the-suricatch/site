@@ -451,3 +451,9 @@ footer.foot p { margin: 0; }
 .car-nav.prev { left: 12px; } .car-nav.next { right: 12px; }
 @media (min-width: 700px) { .car-nav { display: block; } .car-slide { padding: 26px 70px 48px 70px; min-height: 210px; } .car-slide h3 { font-size: 26px; } .car-slide p { font-size: 16px; } }
 @media (min-width: 1000px) { .car-slide { min-height: 230px; padding: 30px 84px 52px 84px; } .car-slide h3 { font-size: 32px; max-width: 28em; } .car-slide p { max-width: 60em; } }
+
+/* Jours précédents : même style, un peu plus discret */
+.home-title.past { font-size: 24px; font-weight: 700; }
+.home-title.past::before { background: var(--label-3); }
+.home-title.past small { background: var(--fill); color: var(--label-2); }
+@media (min-width: 1000px) { .home-title.past { font-size: 28px; } }

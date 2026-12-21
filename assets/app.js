@@ -274,7 +274,7 @@
 
     let i = 0, html = back;
     for (const [label, arr] of groups) {
-      html += `<section class="group"><h2 class="group-title">${esc(label)}</h2><ul class="cell-list">`;
+      html += `<section class="group"><h2 class="home-title${label === "Aujourd’hui" ? "" : " past"}">${esc(label)}<small>${arr.length} article${arr.length > 1 ? "s" : ""}</small></h2><ul class="cell-list">`;
       for (const a of arr) html += cellHTML(a, i++, srcName, catName);
       html += "</ul></section>";
     }
