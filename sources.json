@@ -218,10 +218,10 @@
       "hide_in_all": true
     },
     {
-      "id": "lemagit-securite",
-      "name": "LeMagIT · Sécurité",
-      "url": "https://www.lemagit.fr/rss/Securite.xml",
-      "default_category": "cyber"
+      "id": "lemagit",
+      "name": "LeMagIT",
+      "url": "https://www.lemagit.fr/rss/ContentSyndication.xml",
+      "default_category": "autre"
     },
     {
       "id": "lmi-securite",
