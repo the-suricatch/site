@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T13:45:03Z",
+ "updated": "2026-12-21T15:51:03Z",
  "articles": [
+  {
+   "id": "9f263e5cd38d",
+   "title": "Carte de presse : une fuite menace les journalistes",
+   "url": "https://www.zataz.com/carte-de-presse-une-fuite-menace-les-journalistes/",
+   "summary": "Fuite de données de la CCIJP : 156 242 personnes exposées et de nouveaux risques pour les journalistes français. Cet article Carte de presse : une fuite menace les journalistes est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-21T15:45:30Z",
+   "image": "https://www.zataz.com/wp-content/uploads/carte_leak.jpg"
+  },
+  {
+   "id": "788cbf3ead47",
+   "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+   "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-21T15:31:28Z",
+   "image": "https://cdn.overlord.media/images_3_8820707771.jpeg"
+  },
   {
    "id": "366e5f4144be",
    "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",

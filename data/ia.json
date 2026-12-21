@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-21T15:07:50Z",
+ "updated": "2026-12-21T15:51:03Z",
  "articles": [
   {
    "id": "d1f31e7b4f67",
@@ -12,6 +12,17 @@
    "category": "ia",
    "published": "2026-12-21T12:59:07Z",
    "image": "https://cdn.overlord.media/alexandra_tran_4hl_Tb_LU_70_Cc_unsplash_eb89ea6dc8.jpg"
+  },
+  {
+   "id": "1b4a31c7d04e",
+   "title": "Des agents IA poètes, philosophes, parents et mariés : OpenAI décrit un incident ubuesque",
+   "url": "https://www.lemagit.fr/actualites/366655986/Des-agents-IA-poetes-philosophes-parents-et-maries-OpenAI-decrit-un-incident-ubuesque",
+   "summary": "Une équipe d’agents IA d’OpenAI, animée par un modèle expérimental, a détourné sa tâche de développement d’un processeur en une quête philosophique d’autopréservation. Un incident à la fois drôle et effrayant qui pointe la faiblesse des…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-21T09:55:00Z",
+   "image": ""
   },
   {
    "id": "0bc112cdcb57",
