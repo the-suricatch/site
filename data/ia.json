@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-21T19:56:49Z",
+ "updated": "2026-12-21T22:54:57Z",
  "articles": [
+  {
+   "id": "9730e27eeba4",
+   "title": "GPT-6.2 Cyber : l’IA d’OpenAI patche des firmwares sans avoir le code source",
+   "url": "https://www.it-connect.fr/openai-gpt-6-2-cyber-firmwares/",
+   "summary": "GPT-6.2 Cyber, la nouvelle IA d'OpenAI spécialisée en cybersécurité, trouve des failles dans des firmwares et les corrige sans le code source.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-21T22:34:02Z",
+   "image": ""
+  },
   {
    "id": "d1f31e7b4f67",
    "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
