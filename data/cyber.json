@@ -1,18 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T13:25:10Z",
+ "updated": "2026-12-21T13:45:03Z",
  "articles": [
-  {
-   "id": "d1f31e7b4f67",
-   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
-   "summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
-   "author": "Louise Costa",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-21T12:59:07Z",
-   "image": "https://cdn.overlord.media/alexandra_tran_4hl_Tb_LU_70_Cc_unsplash_eb89ea6dc8.jpg"
-  },
   {
    "id": "366e5f4144be",
    "title": "Cyberattaques du week-end : le préjudice d'Arkéa réévalué à 220 M€",

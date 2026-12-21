@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T13:45:03Z",
  "articles": [
+  {
+   "id": "d1f31e7b4f67",
+   "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/puces-ia-le-senat-americain-renforce-les-controles-a-l-export-apres-l-affaire-nvidia",
+   "summary": "Le texte prévoit notamment une meilleure traçabilité des puces IA et davantage de restrictions sur les équipements de fabrication. Les fournisseurs européens, dont le néerlandais ASML, pourraient également être concernés.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-21T12:59:07Z",
+   "image": "https://cdn.overlord.media/alexandra_tran_4hl_Tb_LU_70_Cc_unsplash_eb89ea6dc8.jpg"
+  },
   {
    "id": "66a028cbd326",
    "title": "Le laboratoire d’IA de Salesforce parie sur l’amélioration auto-récursive",
