@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#061426" media="(prefers-color-scheme: dark)">
   <title>État des sources · Suricatch</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="assets/style.css?v=13">
+  <link rel="stylesheet" href="assets/style.css?v=15">
 </head>
 <body>
   <header class="wrap page-head">
@@ -17,9 +17,12 @@
     <p class="summary" id="summary">Chargement…</p>
   </header>
   <main class="wrap" id="list" aria-live="polite"></main>
-  <footer class="wrap foot"><p>Une source « inactive » n’a publié aucun article depuis plus de 14 jours (ou 30 jours pour certaines) ; « en erreur » signifie que son flux n’a pas pu être lu lors de la dernière collecte.</p></footer>
+  <footer class="wrap foot"><p>Une source « inactive » n’a publié aucun article depuis plus de 14 jours (ou 30 jours pour certaines) ; « en erreur » signifie que son flux n’a pas pu être lu lors de la dernière collecte.</p>
+    <p><a class="health-link" href="mentions-legales.html">Mentions légales</a></p>
+    <p>© <span id="year">2026</span> Suricatch · Tous droits réservés</p></footer>
   <script>
   (() => {
+    document.getElementById("year").textContent = new Date().getFullYear();
     const theme = localStorage.getItem("theme"); if (theme) document.documentElement.dataset.theme = theme;
     const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const fmt = (iso) => iso ? new Date(iso).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }) : "jamais";
