@@ -16,6 +16,9 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import enrich  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "sources.json"
 DATA = ROOT / "data"
@@ -158,7 +161,7 @@ def main() -> int:
 
     existing = {}
     for f in DATA.glob("*.json"):
-        if f.name == "index.json":
+        if f.name in ("index.json", "cve-meta.json", "health.json"):
             continue
         try:
             for a in json.loads(f.read_text(encoding="utf-8")).get("articles", []):
@@ -177,14 +180,32 @@ def main() -> int:
         cat = forced.get(a["source"]) or categorize({"title": a["title"], "tags": []}, matchers, defaults.get(a["source"], "autre"))
         a["category"] = cat if cat in valid_cats else "autre"
 
+    # Santé des sources : on reprend l'historique du passage précédent
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        prev_health = {h["id"]: h for h in json.loads((DATA / "health.json").read_text(encoding="utf-8")).get("sources", [])}
+    except (OSError, json.JSONDecodeError, KeyError):
+        prev_health = {}
+    health = []
+
     errors, added = [], 0
     for src in cfg["sources"]:
+        prev = prev_health.get(src["id"], {})
+        h = {"id": src["id"], "name": src["name"], "url": src["url"], "checked": stamp,
+             "stale_days": src.get("stale_days", 14)}
         try:
             raw_items = parse_feed(fetch(src["url"]))
         except Exception as exc:  # noqa: BLE001 - une source KO ne doit pas tout bloquer
             errors.append(f"{src['name']}: {exc}")
             print(f"❌ {src['name']} : {exc}", file=sys.stderr)
+            health.append({**h, "ok": False, "entries": 0, "error": str(exc)[:200],
+                           "failures": prev.get("failures", 0) + 1,
+                           "last_success": prev.get("last_success"), "newest": prev.get("newest")})
             continue
+        dates = [it["date"] for it in raw_items if it["date"]]
+        health.append({**h, "ok": True, "entries": len(raw_items), "error": None, "failures": 0,
+                       "last_success": stamp,
+                       "newest": max(dates).strftime("%Y-%m-%dT%H:%M:%SZ") if dates else prev.get("newest")})
         for it in raw_items:
             if not it["link"] or not it["title"] or not it["date"] or it["date"] < cutoff:
                 continue
@@ -205,6 +226,9 @@ def main() -> int:
                 "published": it["date"].strftime("%Y-%m-%dT%H:%M:%SZ"),
                 "image": it["image"],
             }
+            cves = enrich.extract_cves(it["title"], it["summary"])
+            if cves:
+                existing[art_id]["cves"] = cves
             added += 1
         print(f"✅ {src['name']} : {len(raw_items)} entrées lues")
 
@@ -212,8 +236,31 @@ def main() -> int:
     kept.sort(key=lambda a: a["published"], reverse=True)
     dropped = len(existing) - len(kept)
 
-    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     DATA.mkdir(parents=True, exist_ok=True)
+
+    # CVE : repérage dans les articles, enrichissement (KEV / EPSS / CVSS) et regroupement des doublons
+    for a in kept:
+        found = sorted(set(a.get("cves", [])) | set(enrich.extract_cves(a["title"], a["summary"])))
+        if found:
+            a["cves"] = found
+        else:
+            a.pop("cves", None)
+    try:
+        old_meta = json.loads((DATA / "cve-meta.json").read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        old_meta = {}
+    all_cves = sorted({c for a in kept for c in a.get("cves", [])})
+    meta = enrich.enrich(all_cves, old_meta, now)
+    write_json(DATA / "cve-meta.json", meta)
+    enrich.group_articles(kept)
+
+    # État des sources (page status.html)
+    for h in health:
+        age = (now - parse_date(h["newest"])).days if h.get("newest") else None
+        h["status"] = "error" if not h["ok"] else ("stale" if age is None or age > h["stale_days"] else "ok")
+    write_json(DATA / "health.json", {"updated": stamp, "problems": sum(1 for h in health if h["status"] != "ok"),
+                                      "sources": health})
+
     counts = {}
     for cat in cfg["categories"]:
         arts = [a for a in kept if a["category"] == cat["id"]]

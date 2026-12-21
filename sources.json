@@ -68,8 +68,7 @@
         "ubiquiti",
         "unifi",
         "pfsense",
-        "opnsense",
-        "proxmox"
+        "opnsense"
       ]
     },
     {
@@ -83,20 +82,50 @@
         "debian",
         "active directory",
         "powershell",
-        "hyper-v",
-        "vmware",
-        "esxi",
         "serveur",
-        "sauvegarde",
-        "backup",
         "docker",
         "kubernetes",
         "macos",
-        "gpo",
+        "gpo"
+      ]
+    },
+    {
+      "id": "sauvegarde",
+      "label": "Sauvegarde",
+      "keywords": [
+        "sauvegarde",
+        "sauvegardes",
+        "backup",
+        "backups",
         "veeam",
-        "nas",
         "synology",
-        "stockage"
+        "nas",
+        "dsm",
+        "restauration",
+        "réplication",
+        "stockage",
+        "immuable"
+      ]
+    },
+    {
+      "id": "hyperviseur",
+      "label": "Hyperviseur",
+      "keywords": [
+        "hyperviseur",
+        "hyperviseurs",
+        "hypervisor",
+        "vmware",
+        "esxi",
+        "vsphere",
+        "vcenter",
+        "vcf",
+        "broadcom",
+        "proxmox",
+        "hyper-v",
+        "kvm",
+        "virtualisation",
+        "machine virtuelle",
+        "machines virtuelles"
       ]
     },
     {
@@ -228,6 +257,42 @@
       "name": "Le Monde Informatique · Sécurité",
       "url": "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml",
       "default_category": "cyber"
+    },
+    {
+      "id": "synology-security",
+      "name": "Synology · Avis de sécurité",
+      "url": "https://www.synology.com/api/rssfeed/security/en-global",
+      "default_category": "sauvegarde",
+      "stale_days": 45
+    },
+    {
+      "id": "veeam-blog",
+      "name": "Veeam · Blog",
+      "url": "https://www.veeam.com/blog/feed",
+      "default_category": "sauvegarde",
+      "force_category": "sauvegarde"
+    },
+    {
+      "id": "proxmox-annonces",
+      "name": "Proxmox · Annonces officielles",
+      "url": "https://forum.proxmox.com/forums/proxmox-announcements.7/index.rss",
+      "default_category": "hyperviseur",
+      "force_category": "hyperviseur",
+      "stale_days": 60
+    },
+    {
+      "id": "vmware-cloud-foundation",
+      "name": "VMware (Broadcom) · Cloud Foundation",
+      "url": "https://blogs.vmware.com/cloud-foundation/feed/",
+      "default_category": "hyperviseur",
+      "force_category": "hyperviseur"
+    },
+    {
+      "id": "vmware-security",
+      "name": "VMware (Broadcom) · Sécurité",
+      "url": "https://blogs.vmware.com/security/feed",
+      "default_category": "hyperviseur",
+      "stale_days": 45
     }
   ]
 }

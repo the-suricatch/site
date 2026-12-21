@@ -168,6 +168,8 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 [data-cat="systemes"] { --c: var(--success); }
 [data-cat="cloud"] { --c: var(--suricatch-blue); }
 [data-cat="ia"] { --c: var(--suricatch-navy); }
+[data-cat="sauvegarde"] { --c: color-mix(in srgb, var(--success) 55%, var(--suricatch-electric)); }
+[data-cat="hyperviseur"] { --c: color-mix(in srgb, var(--suricatch-orange) 55%, var(--danger)); }
 [data-cat="autre"] { --c: var(--text-secondary); }
 :root[data-theme="dark"] [data-cat="cloud"] { --c: var(--suricatch-electric); }
 :root[data-theme="dark"] [data-cat="reseau"] { --c: var(--suricatch-cream); }
@@ -283,3 +285,35 @@ a { color: var(--tint); }
 .af { padding: 2px 10px; border-radius: 999px; background: color-mix(in srgb, var(--tint) 14%, transparent); color: var(--tint); font-weight: 600; }
 .af-mode { color: var(--label-2); font-style: italic; }
 .af-clear { margin-left: auto; border: 0; background: none; color: var(--accent); font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; }
+
+/* ---------- CVE : badges, regroupement ---------- */
+.badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 2px 0 6px; padding-right: 18px; }
+.pill { padding: 1px 8px; border-radius: 6px; font-size: 12px; font-weight: 700; letter-spacing: .01em; background: var(--fill); color: var(--label); }
+.pill.kev { background: var(--danger); color: var(--suricatch-white); }
+.pill.sev { color: var(--suricatch-white); }
+.pill.sev.crit { background: var(--danger); }
+.pill.sev.high { background: var(--suricatch-orange); color: var(--suricatch-navy); }
+.pill.sev.med { background: var(--suricatch-electric); color: var(--suricatch-navy); }
+.pill.sev.low { background: var(--success); }
+.pill.epss { background: color-mix(in srgb, var(--suricatch-blue) 16%, transparent); color: color-mix(in srgb, var(--suricatch-blue) 70%, var(--label)); }
+.cves { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--label-2); }
+.also { position: relative; z-index: 1; margin-top: 6px; font-size: 13px; color: var(--label-2); }
+.also a { color: var(--suricatch-electric); font-weight: 600; text-decoration: none; }
+.also a:hover { text-decoration: underline; }
+
+/* ---------- État des sources ---------- */
+.health-link { color: inherit; text-decoration: underline; text-decoration-color: var(--sep); text-underline-offset: 3px; }
+.health-dot { display: inline-block; min-width: 18px; height: 18px; margin-left: 4px; padding: 0 5px; border-radius: 9px; background: var(--accent); color: var(--suricatch-navy); font-size: 11px; font-weight: 700; line-height: 18px; text-align: center; }
+.page-head { padding-top: max(env(safe-area-inset-top), 14px); padding-bottom: 6px; }
+.back { display: inline-block; margin-bottom: 8px; color: var(--tint); text-decoration: none; font-size: 15px; }
+.page-head h1 { font-size: 30px; font-weight: 700; letter-spacing: -.03em; line-height: 1.15; margin: 0; }
+.summary { margin: 6px 0 0; font-size: 14px; color: var(--label-2); }
+.srow { display: grid; gap: 2px; }
+.srow .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.srow h3 { margin: 0; font-size: 16px; font-weight: 600; }
+.srow .det { font-size: 13px; color: var(--label-2); }
+.srow .err { font-size: 13px; color: var(--danger); word-break: break-word; }
+.st { padding: 1px 9px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.st.ok { background: color-mix(in srgb, var(--success) 18%, transparent); color: var(--success); }
+.st.stale { background: color-mix(in srgb, var(--suricatch-orange) 20%, transparent); color: color-mix(in srgb, var(--suricatch-orange) 75%, var(--label)); }
+.st.error { background: color-mix(in srgb, var(--danger) 16%, transparent); color: var(--danger); }

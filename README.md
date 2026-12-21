@@ -9,6 +9,12 @@ Le suricate guette, *catch* attrape la news. Agrégateur d'articles par catégor
 - `.github/workflows/update.yml` : exécution quotidienne à 8 h (Paris, heure d'été/hiver gérée), commit automatique du JSON.
 - `index.html` + `assets/` : l'affichage.
 
+## Enrichissement CVE, doublons et état des sources
+
+- `scripts/enrich.py` repère les identifiants `CVE-AAAA-NNNN` dans les articles et ajoute, dans `data/cve-meta.json` : exploitation active confirmée ([CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog)), probabilité d'exploitation ([EPSS](https://www.first.org/epss/)) et score CVSS ([NVD](https://nvd.nist.gov/developers/vulnerabilities)). Le quota NVD sans clé est faible : 60 CVE sont interrogées par passage, le reste suit les jours suivants (résultats mis en cache). Une clé facultative `NVD_API_KEY` (secret du dépôt) accélère le processus.
+- Les articles qui parlent du même sujet (même CVE, ou titres quasi identiques) reçoivent un champ `group` et sont regroupés à l'affichage (« Aussi chez… »).
+- `data/health.json` (état de chaque flux à chaque collecte) alimente la page `status.html`, liée en bas du site. Option par source : `stale_days` (nombre de jours sans article avant d'être déclarée « inactive », 14 par défaut).
+
 ## Ajouter une source
 
 Ajouter un bloc dans `sources.json` :
