@@ -81,6 +81,7 @@
     if (Math.abs(mins) < 1440) return rtf.format(Math.round(mins / 60), "hour");
     return rtf.format(Math.round(mins / 1440), "day");
   }
+  const isToday = (iso) => new Date(iso).toDateString() === new Date().toDateString();
   function dayLabel(iso) {
     const d = new Date(iso), today = new Date();
     const diff = Math.round((new Date(today.toDateString()) - new Date(d.toDateString())) / 864e5);
@@ -112,7 +113,7 @@
   function buildSegments() {
     const counts = {};
     visibleArticles().forEach((a) => (counts[a.category] = (counts[a.category] || 0) + 1));
-    const cats = [{ id: "all", label: "Tout" }, ...state.data.categories.filter((c) => counts[c.id])];
+    const cats = [{ id: "all", label: "Aujourd’hui" }, ...state.data.categories.filter((c) => counts[c.id])];
     segs.innerHTML = '<span class="thumb"></span>' + cats.map((c) =>
       `<button class="seg" role="tab" data-cat="${c.id}" aria-selected="${c.id === state.cat}">${esc(c.label)}</button>`).join("");
     moveThumb(false);
@@ -174,7 +175,7 @@
     // Sources marquées « hide_in_all » : absentes de l'onglet « Tout », visibles dans leur catégorie
     const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
     return visibleArticles().filter((a) =>
-      (state.cat === "all" ? !hiddenInAll.has(a.source) : a.category === state.cat) &&
+      (state.cat === "all" ? !hiddenInAll.has(a.source) && isToday(a.published) : a.category === state.cat) &&
       terms.every((t) => norm(`${a.title} ${a.summary} ${a.author} ${srcName[a.source] || ""}`).includes(t)));
   }
 
@@ -188,7 +189,7 @@
     if (!items.length) {
       const none = hidden.size >= state.data.sources.length;
       list.innerHTML = `<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
-        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : "Rien dans cette catégorie pour l’instant."}</div>`;
+        none ? "Ouvrez « Mes sources » (étoile en haut) pour en choisir." : state.query || filters.keywords.length || filters.exploited || filters.unread || filters.lang !== "all" || filters.period !== "all" ? "Essayez d’élargir la recherche ou les filtres." : state.cat === "all" ? "Rien de publié aujourd’hui pour l’instant : les autres onglets gardent les 30 derniers jours." : "Rien dans cette catégorie pour l’instant."}</div>`;
       return;
     }
     const groups = new Map();
