@@ -76,8 +76,6 @@ h1 { margin: 0; line-height: 0; }
 .brand { display: block; height: clamp(72px, 24vw, 104px); width: auto; max-width: 100%; transition: height .4s var(--ease); }
 .bar.scrolled .brand { height: 44px; }
 /* Thème sombre : le logo (texte marine) est posé sur une pastille claire */
-:root[data-theme="dark"] .brand { padding: 5px 12px; border-radius: 14px; background: var(--suricatch-white); }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand { padding: 5px 12px; border-radius: 14px; background: var(--suricatch-white); } }
 .lead { margin: 6px 0 0; max-width: 40em; font-size: 14px; line-height: 1.4; color: var(--label-2); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 8em; }
 .subtitle { margin: 4px 0 10px; font-size: 13px; font-weight: 600; color: var(--suricatch-orange); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 3em; }
 .bar.scrolled .lead, .bar.scrolled .subtitle { max-height: 0; margin-top: 0; opacity: 0; }
@@ -457,3 +455,21 @@ footer.foot p { margin: 0; }
 .home-title.past::before { background: var(--label-3); }
 .home-title.past small { background: var(--fill); color: var(--label-2); }
 @media (min-width: 1000px) { .home-title.past { font-size: 28px; } }
+
+/* Logo : variante claire en thème sombre, sans fond blanc */
+.brand-dark { display: none; }
+:root[data-theme="dark"] .brand-light { display: none; }
+:root[data-theme="dark"] .brand-dark { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-light { display: none; }
+  :root:not([data-theme="light"]) .brand-dark { display: block; }
+}
+
+/* Bouton Accueil plus voyant */
+.back-home { display: inline-flex; align-items: center; gap: 8px; margin: 16px 0 0 4px; padding: 10px 20px 10px 16px; border-radius: 999px; background: var(--suricatch-blue); color: var(--suricatch-white); font-size: 15px; font-weight: 700; box-shadow: 0 4px 12px color-mix(in srgb, var(--suricatch-blue) 40%, transparent); transition: transform .2s var(--spring), box-shadow .2s; }
+.back-home svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.back-home:hover { transform: translateY(-1px); box-shadow: 0 6px 16px color-mix(in srgb, var(--suricatch-blue) 50%, transparent); }
+.back-home:active { transform: scale(.96); }
+.back-home:focus-visible { outline: 3px solid var(--suricatch-orange); outline-offset: 2px; }
+:root[data-theme="dark"] .back-home { background: var(--suricatch-electric); color: var(--suricatch-navy); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .back-home { background: var(--suricatch-electric); color: var(--suricatch-navy); } }
