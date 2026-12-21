@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T11:05:10Z",
+ "updated": "2026-12-21T11:16:58Z",
  "retention_days": 30,
  "categories": [
   {
@@ -51,76 +51,94 @@
  "sources": [
   {
    "id": "it-connect",
-   "name": "IT-Connect"
+   "name": "IT-Connect",
+   "lang": "fr"
   },
   {
    "id": "cert-fr-avis",
-   "name": "CERT-FR · Avis de sécurité"
+   "name": "CERT-FR · Avis de sécurité",
+   "lang": "fr"
   },
   {
    "id": "cert-fr-alertes",
-   "name": "CERT-FR · Alertes"
+   "name": "CERT-FR · Alertes",
+   "lang": "fr"
   },
   {
    "id": "cert-fr-cti",
-   "name": "CERT-FR · Menaces et incidents"
+   "name": "CERT-FR · Menaces et incidents",
+   "lang": "fr"
   },
   {
    "id": "cert-fr-actualites",
-   "name": "CERT-FR · Actualités"
+   "name": "CERT-FR · Actualités",
+   "lang": "fr"
   },
   {
    "id": "cisa-advisories",
-   "name": "CISA · Avis et alertes (CVE)"
+   "name": "CISA · Avis et alertes (CVE)",
+   "lang": "en"
   },
   {
    "id": "ms-security-blog",
-   "name": "Microsoft Security Blog"
+   "name": "Microsoft Security Blog",
+   "lang": "en"
   },
   {
    "id": "azure-updates",
-   "name": "Azure Updates"
+   "name": "Azure Updates",
+   "lang": "en"
   },
   {
    "id": "cisco-psirt",
-   "name": "Cisco Security Advisories"
+   "name": "Cisco Security Advisories",
+   "lang": "en"
   },
   {
    "id": "fortiguard-psirt",
-   "name": "Fortinet PSIRT"
+   "name": "Fortinet PSIRT",
+   "lang": "en"
   },
   {
    "id": "zataz",
    "name": "ZATAZ",
-   "hide_in_all": true
+   "hide_in_all": true,
+   "lang": "fr"
   },
   {
    "id": "lemagit",
-   "name": "LeMagIT"
+   "name": "LeMagIT",
+   "lang": "fr"
   },
   {
    "id": "lmi-securite",
-   "name": "Le Monde Informatique · Sécurité"
+   "name": "Le Monde Informatique · Sécurité",
+   "lang": "fr"
   },
   {
    "id": "synology-security",
-   "name": "Synology · Avis de sécurité"
+   "name": "Synology · Avis de sécurité",
+   "lang": "en"
   },
   {
    "id": "veeam-blog",
-   "name": "Veeam · Blog"
+   "name": "Veeam · Blog",
+   "lang": "en"
   },
   {
    "id": "proxmox-annonces",
-   "name": "Proxmox · Annonces officielles"
+   "name": "Proxmox · Annonces officielles",
+   "lang": "en"
   },
   {
    "id": "vmware-cloud-foundation",
-   "name": "VMware (Broadcom) · Cloud Foundation"
+   "name": "VMware (Broadcom) · Cloud Foundation",
+   "lang": "en"
   },
   {
    "id": "vmware-security",
-   "name": "VMware (Broadcom) · Sécurité"
+   "name": "VMware (Broadcom) · Sécurité",
+   "lang": "en"
   }
  ]
 }
