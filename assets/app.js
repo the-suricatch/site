@@ -262,7 +262,7 @@
     if (state.cat === "all" && !state.query && !none) return renderHome(srcName, catName);
 
     const items = currentItems();
-    const back = state.cat === "all" ? "" : '<button class="back-home" data-go="all" type="button">‹ Accueil</button>';
+    const back = state.cat === "all" ? "" : '<button class="back-home" data-go="all" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11.5L12 4l9 7.5M5.5 10v9.5h13V10"/></svg>Accueil</button>';
 
     if (!items.length) {
       list.innerHTML = `${back}<div class="empty"><b>${none ? "Aucune source sélectionnée" : "Aucun article"}</b>${
