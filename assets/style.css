@@ -347,3 +347,11 @@ a { color: var(--tint); }
 .legal a { color: var(--suricatch-blue); }
 :root[data-theme="dark"] .legal a { color: var(--suricatch-electric); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .legal a { color: var(--suricatch-electric); } }
+
+/* Bouton « exploitées » et aide */
+#kev-btn svg { fill: none; }
+#kev-btn.on { background: var(--suricatch-orange); color: var(--suricatch-navy); }
+.help-btn { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; margin-left: 2px; padding: 0; border: 1px solid var(--sep); border-radius: 50%; background: var(--card); color: var(--suricatch-blue); font: inherit; font-size: 12px; font-weight: 700; line-height: 1; cursor: pointer; vertical-align: 1px; }
+:root[data-theme="dark"] .help-btn { color: var(--suricatch-electric); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .help-btn { color: var(--suricatch-electric); } }
+.help p { margin: 0 4px 10px; font-size: 14px; line-height: 1.5; color: var(--label); }
