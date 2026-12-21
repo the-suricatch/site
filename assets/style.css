@@ -1,37 +1,55 @@
 /* Design inspiré d'iOS : fonds groupés, verre dépoli, coins continus, ressorts. */
 :root {
-  --bg: #f2f2f7;
-  --card: #ffffff;
-  --label: #000000;
-  --label-2: rgba(60, 60, 67, .62);
-  --label-3: rgba(60, 60, 67, .3);
-  --sep: rgba(60, 60, 67, .12);
-  --fill: rgba(118, 118, 128, .12);
-  --tint: #007aff;
-  --glass: rgba(242, 242, 247, .72);
-  --shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 8px 24px rgba(0, 0, 0, .04);
+  /* Identité Suricatch */
+  --suricatch-navy: #0B2340;
+  --suricatch-blue: #1769B5;
+  --suricatch-electric: #59B8FF;
+  --suricatch-orange: #F28A24;
+  /* Couleurs complémentaires */
+  --suricatch-cream: #FFF0D8;
+  --suricatch-background: #F5F7FA;
+  --suricatch-white: #FFFFFF;
+  /* Interface */
+  --text-primary: #0B2340;
+  --text-secondary: #64748B;
+  --border-color: #E2E8F0;
+  --success: #16A36A;
+  --danger: #DC4545;
+
+  /* Variables du thème (clair par défaut) */
+  --bg: var(--suricatch-background);
+  --card: var(--suricatch-white);
+  --label: var(--text-primary);
+  --label-2: var(--text-secondary);
+  --label-3: #94A3B8;
+  --sep: var(--border-color);
+  --fill: rgba(100, 116, 139, .12);
+  --tint: var(--suricatch-blue);
+  --accent: var(--suricatch-orange);
+  --glass: rgba(245, 247, 250, .78);
+  --shadow: 0 1px 2px rgba(11, 35, 64, .05), 0 8px 24px rgba(11, 35, 64, .06);
   --ease: cubic-bezier(.32, .72, 0, 1);      /* courbe « sheet » d'iOS */
   --spring: cubic-bezier(.34, 1.56, .64, 1);  /* léger rebond */
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, sans-serif;
 }
 :root[data-theme="dark"] {
-  --bg: #000000;
-  --card: #1c1c1e;
-  --label: #ffffff;
-  --label-2: rgba(235, 235, 245, .6);
-  --label-3: rgba(235, 235, 245, .3);
-  --sep: rgba(84, 84, 88, .55);
-  --fill: rgba(118, 118, 128, .24);
-  --tint: #0a84ff;
-  --glass: rgba(0, 0, 0, .66);
+  --bg: #061426;
+  --card: var(--suricatch-navy);
+  --label: #F5F7FA;
+  --label-2: #9FB0C7;
+  --label-3: rgba(159, 176, 199, .55);
+  --sep: rgba(226, 232, 240, .12);
+  --fill: rgba(148, 163, 184, .16);
+  --tint: var(--suricatch-electric);
+  --glass: rgba(6, 20, 38, .72);
   --shadow: none;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #000000; --card: #1c1c1e; --label: #ffffff;
-    --label-2: rgba(235, 235, 245, .6); --label-3: rgba(235, 235, 245, .3);
-    --sep: rgba(84, 84, 88, .55); --fill: rgba(118, 118, 128, .24);
-    --tint: #0a84ff; --glass: rgba(0, 0, 0, .66); --shadow: none;
+    --bg: #061426; --card: var(--suricatch-navy); --label: #F5F7FA;
+    --label-2: #9FB0C7; --label-3: rgba(159, 176, 199, .55);
+    --sep: rgba(226, 232, 240, .12); --fill: rgba(148, 163, 184, .16);
+    --tint: var(--suricatch-electric); --glass: rgba(6, 20, 38, .72); --shadow: none;
   }
 }
 
@@ -88,8 +106,10 @@ h1 { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 34px; 
   background: var(--card); box-shadow: 0 3px 8px rgba(0, 0, 0, .12), 0 3px 1px rgba(0, 0, 0, .04);
   transition: transform .5s var(--ease), width .5s var(--ease);
 }
-:root[data-theme="dark"] .thumb { background: #636366; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .thumb { background: #636366; } }
+:root[data-theme="dark"] .thumb { background: var(--suricatch-blue); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .thumb { background: var(--suricatch-blue); } }
+:root[data-theme="dark"] .seg[aria-selected="true"] { color: #fff; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .seg[aria-selected="true"] { color: #fff; } }
 .seg {
   position: relative; flex: 1 0 auto; padding: 6px 14px; border: 0; background: none; color: var(--label);
   font: inherit; font-size: 14px; font-weight: 500; border-radius: 7px; cursor: pointer; white-space: nowrap;
@@ -126,20 +146,20 @@ main { padding-top: 8px; padding-bottom: 24px; }
 .chev { position: absolute; right: 14px; top: 16px; width: 8px; height: 13px; fill: none; stroke: var(--label-3); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .cell h3 { padding-right: 18px; }
 
-mark { background: color-mix(in srgb, var(--tint) 25%, transparent); color: inherit; border-radius: 3px; }
+mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: inherit; border-radius: 3px; }
 
 .empty { margin: 64px 0; text-align: center; color: var(--label-2); animation: rise .6s var(--ease) both; }
 .empty b { display: block; margin-bottom: 4px; font-size: 20px; color: var(--label); }
 
 .foot { padding-bottom: max(env(safe-area-inset-bottom), 28px); text-align: center; font-size: 13px; color: var(--label-3); }
 
-/* Couleurs de catégorie (palette système iOS) */
-[data-cat="cyber"] { --c: #ff3b30; }
-[data-cat="reseau"] { --c: #ff9500; }
-[data-cat="systemes"] { --c: #34c759; }
-[data-cat="cloud"] { --c: #007aff; }
-[data-cat="ia"] { --c: #af52de; }
-[data-cat="autre"] { --c: #8e8e93; }
+/* Couleurs de catégorie (palette Suricatch) */
+[data-cat="cyber"] { --c: var(--danger); }
+[data-cat="reseau"] { --c: #0891B2; }
+[data-cat="systemes"] { --c: var(--success); }
+[data-cat="cloud"] { --c: var(--tint); }
+[data-cat="ia"] { --c: #7C5CFF; }
+[data-cat="autre"] { --c: var(--text-secondary); }
 
 @media (min-width: 700px) {
   .wrap { padding: 0 24px; }
@@ -154,15 +174,17 @@ mark { background: color-mix(in srgb, var(--tint) 25%, transparent); color: inhe
 .logo { width: 34px; height: 34px; border-radius: 8px; flex: none; }
 
 /* ---------- Mes sources (favoris) ---------- */
-[data-cat="cve"] { --c: #5856d6; }
+[data-cat="cve"] { --c: var(--accent); }
 .actions { display: flex; gap: 8px; }
 .icon-btn { position: relative; }
 #sources-btn svg { fill: none; }
-#sources-btn.on { background: var(--tint); color: #fff; }
+#sources-btn.on { background: var(--tint); color: var(--suricatch-white); }
+:root[data-theme="dark"] #sources-btn.on { color: var(--suricatch-navy); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) #sources-btn.on { color: var(--suricatch-navy); } }
 #sources-btn.on svg { fill: currentColor; }
 .badge {
   position: absolute; top: -4px; right: -4px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px;
-  background: #ff3b30; color: #fff; font-size: 11px; font-weight: 700; line-height: 18px; text-align: center;
+  background: var(--accent); color: var(--suricatch-navy); font-size: 11px; font-weight: 700; line-height: 18px; text-align: center;
 }
 .badge[hidden] { display: none; }
 
@@ -194,6 +216,16 @@ mark { background: color-mix(in srgb, var(--tint) 25%, transparent); color: inhe
   content: ""; position: absolute; top: 2px; left: 2px; width: 27px; height: 27px; border-radius: 50%;
   background: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, .25); transition: transform .3s var(--spring);
 }
-.switch:checked { background: #34c759; }
+.switch:checked { background: var(--success); }
 .switch:checked::after { transform: translateX(20px); }
 .switch:focus-visible { outline: 3px solid color-mix(in srgb, var(--tint) 55%, transparent); outline-offset: 2px; }
+
+/* ---------- Identité : logotype « suri » + « catch » ---------- */
+.wordmark { font-weight: 800; letter-spacing: -.035em; }
+.w-suri { color: var(--suricatch-navy); }
+.w-catch { color: var(--suricatch-orange); }
+:root[data-theme="dark"] .w-suri { color: var(--label); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .w-suri { color: var(--label); } }
+.visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.foot .tagline { margin: 0 0 6px; font-size: 11px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--label-2); }
+.foot .tagline i { font-style: normal; color: var(--suricatch-orange); margin: 0 4px; }
