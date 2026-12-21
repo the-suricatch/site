@@ -71,14 +71,16 @@ body {
   border-bottom: .5px solid transparent; transition: border-color .3s var(--ease);
 }
 .bar.scrolled { border-bottom-color: var(--sep); }
-.title-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
-h1 { margin: 0; line-height: 0; transform-origin: left bottom; transition: transform .4s var(--ease); }
-.bar.scrolled h1 { transform: scale(.75); }
-.brand { display: block; height: 66px; width: auto; max-width: 100%; }
+.title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 4px; }
+h1 { margin: 0; line-height: 0; }
+.brand { display: block; height: clamp(72px, 24vw, 104px); width: auto; max-width: 100%; transition: height .4s var(--ease); }
+.bar.scrolled .brand { height: 44px; }
 /* Thème sombre : le logo (texte marine) est posé sur une pastille claire */
 :root[data-theme="dark"] .brand { padding: 5px 12px; border-radius: 14px; background: var(--suricatch-white); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .brand { padding: 5px 12px; border-radius: 14px; background: var(--suricatch-white); } }
-.subtitle { margin: 2px 0 0; font-size: 13px; color: var(--label-2); }
+.lead { margin: 6px 0 0; max-width: 40em; font-size: 14px; line-height: 1.4; color: var(--label-2); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 8em; }
+.subtitle { margin: 4px 0 10px; font-size: 13px; font-weight: 600; color: var(--suricatch-orange); overflow: hidden; transition: max-height .4s var(--ease), opacity .3s, margin .4s var(--ease); max-height: 3em; }
+.bar.scrolled .lead, .bar.scrolled .subtitle { max-height: 0; margin-top: 0; opacity: 0; }
 
 .icon-btn {
   width: 36px; height: 36px; border: 0; border-radius: 50%; background: var(--fill); color: var(--tint);
@@ -140,7 +142,7 @@ main { padding-top: 8px; padding-bottom: 24px; }
 @media (hover: hover) and (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .cell:hover { background: color-mix(in srgb, var(--fill) 55%, transparent); } }
 @keyframes rise { to { opacity: 1; transform: none; } }
 
-.meta { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; font-size: 13px; color: var(--label-2); }
+.meta { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 8px; padding-right: 18px; margin-bottom: 4px; font-size: 13px; color: var(--label-2); }
 .tag { padding: 1px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; color: color-mix(in srgb, var(--c) 62%, var(--label)); background: color-mix(in srgb, var(--c) 14%, transparent); }
 .cell h3 { margin: 0 0 4px; font-size: 17px; font-weight: 600; line-height: 1.28; }
 .cell h3 a { color: inherit; text-decoration: none; }
@@ -179,7 +181,7 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 @media (min-width: 700px) {
   .wrap { padding: 0 24px; }
   .segments { display: inline-flex; max-width: 100%; }
-  .brand { height: 80px; }
+  .brand { height: 112px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; }
@@ -236,3 +238,6 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 
 ::selection { background: var(--suricatch-cream); color: var(--suricatch-navy); }
 a { color: var(--tint); }
+
+/* Source et auteur : bleu électrique */
+.meta .src, .by .auth { color: var(--suricatch-electric); font-weight: 600; }
