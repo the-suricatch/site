@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/logo-192.png">
-  <link rel="stylesheet" href="assets/style.css?v=10">
+  <link rel="stylesheet" href="assets/style.css?v=11">
 </head>
 <body>
   <header class="bar" id="bar">
@@ -25,6 +25,10 @@
           <h1><img class="brand" src="assets/logo-full.png" alt="Suricatch : veille IT, détection, alertes" width="900" height="332"></h1>
         </div>
         <div class="actions">
+          <button class="icon-btn" id="filters-btn" type="button" aria-label="Filtrer par date et mots-clés" aria-haspopup="dialog">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+            <span class="badge" id="filters-badge" hidden></span>
+          </button>
           <button class="icon-btn" id="sources-btn" type="button" aria-label="Choisir mes sources" aria-haspopup="dialog">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.8-5.2 2.8 1-5.8-4.3-4.1 5.9-.9z"/></svg>
             <span class="badge" id="sources-badge" hidden></span>
@@ -41,6 +45,7 @@
       </label>
 
       <nav class="segments" id="segments" aria-label="Catégories"></nav>
+      <div class="active-filters" id="active-filters" hidden></div>
     </div>
   </header>
 
@@ -60,6 +65,40 @@
     <ul class="sheet-list" id="sheet-list"></ul>
   </dialog>
 
-  <script src="assets/app.js?v=10"></script>
+  <dialog class="sheet" id="fsheet" aria-labelledby="fsheet-title">
+    <div class="sheet-head">
+      <button class="link" id="fsheet-reset" type="button">Réinitialiser</button>
+      <h2 id="fsheet-title">Filtres</h2>
+      <button class="link strong" id="fsheet-done" type="button">OK</button>
+    </div>
+    <div class="fsheet-body">
+      <h3 class="fsheet-label">Période</h3>
+      <div class="chips" id="period-chips" role="radiogroup" aria-label="Période">
+        <button type="button" class="chip" role="radio" data-period="all">Toutes</button>
+        <button type="button" class="chip" role="radio" data-period="today">Aujourd’hui</button>
+        <button type="button" class="chip" role="radio" data-period="7">7 jours</button>
+        <button type="button" class="chip" role="radio" data-period="30">30 jours</button>
+        <button type="button" class="chip" role="radio" data-period="custom">Personnalisée</button>
+      </div>
+      <div class="date-range" id="date-range" hidden>
+        <label>Du <input type="date" id="date-from"></label>
+        <label>Au <input type="date" id="date-to"></label>
+      </div>
+
+      <h3 class="fsheet-label">Mots-clés</h3>
+      <form class="kw-form" id="kw-form" autocomplete="off">
+        <input id="kw-input" type="text" placeholder="Ex. ransomware, Fortinet, M365" enterkeyhint="done" aria-label="Ajouter un mot-clé">
+        <button type="submit" class="kw-add">Ajouter</button>
+      </form>
+      <div class="chips" id="kw-chips"></div>
+      <div class="chips mode" id="kw-mode" role="radiogroup" aria-label="Correspondance">
+        <button type="button" class="chip" role="radio" data-mode="any">Au moins un mot-clé</button>
+        <button type="button" class="chip" role="radio" data-mode="all">Tous les mots-clés</button>
+      </div>
+      <p class="sheet-hint left">La recherche porte sur le titre, le résumé, l’auteur et la source. Vos filtres sont enregistrés sur cet appareil.</p>
+    </div>
+  </dialog>
+
+  <script src="assets/app.js?v=11"></script>
 </body>
 </html>
