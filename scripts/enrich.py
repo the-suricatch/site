@@ -119,7 +119,7 @@ def enrich(cves, meta, now, nvd_budget=60, log=print):
     todo.sort(reverse=True)  # CVE les plus récentes d'abord
     todo.sort(key=lambda c: not meta[c].get("kev"))  # puis celles exploitées (tri stable)
     todo = todo[:budget]
-    done = 0
+    done = fails = 0
     for i, c in enumerate(todo):
         if i:
             time.sleep(pause)
@@ -134,9 +134,14 @@ def enrich(cves, meta, now, nvd_budget=60, log=print):
                 log(f"⚠️  NVD : quota atteint ({exc.code}), on reprend à la prochaine collecte")
                 break
             meta[c]["nvd_tried"] = now.strftime("%Y-%m-%d")
-        except Exception as exc:  # noqa: BLE001
+        except Exception as exc:  # noqa: BLE001 - délai dépassé, réseau... : on réessaie la CVE suivante
             log(f"❌ NVD {c} : {exc}")
-            break
+            fails += 1
+            if fails >= 3:
+                log("⚠️  NVD : 3 échecs de suite, on reprend à la prochaine collecte")
+                break
+            continue
+        fails = 0
     if todo:
         log(f"✅ NVD : {done} score(s) CVSS obtenus ({len(todo)} CVE interrogées)")
     return meta
