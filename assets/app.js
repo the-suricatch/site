@@ -292,7 +292,7 @@
   }
   function refreshFiltersUI() {
     const label = periodLabel();
-    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0) + (filters.exploited ? 1 : 0) + (filters.lang !== "all" ? 1 : 0) + (filters.unread ? 1 : 0);
+    const n = (label ? 1 : 0) + (filters.keywords.length ? 1 : 0) + (filters.lang !== "all" ? 1 : 0) + (filters.unread ? 1 : 0);
     badgeF.hidden = !n; badgeF.textContent = n;
     $("#filters-btn").classList.toggle("on", !!n);
     strip.hidden = !n;
@@ -309,7 +309,7 @@
   function renderFilterSheet() {
     fsheet.querySelectorAll("#period-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.period === filters.period));
     fsheet.querySelectorAll("#kw-mode .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.mode === filters.mode));
-    $("#f-exploited").checked = !!filters.exploited;
+    syncKev();
     $("#f-unread").checked = !!filters.unread;
     fsheet.querySelectorAll("#lang-chips .chip").forEach((c) => c.setAttribute("aria-checked", c.dataset.lang === filters.lang));
     const nu = state.data.articles.filter((a) => !hidden.has(a.source) && !read.has(a.id)).length;
@@ -365,7 +365,12 @@
     collapseGroups(currentItems()).forEach((a) => idsOf(a).forEach((id) => read.add(id)));
     saveRead(); renderFilterSheet(); applyFilters(); fsheet.close();
   });
-  $("#f-exploited").addEventListener("change", (e) => { filters.exploited = e.target.checked; applyFilters(); });
+  function syncKev() { const b = $("#kev-btn"); b.classList.toggle("on", !!filters.exploited); b.setAttribute("aria-pressed", String(!!filters.exploited)); }
+  $("#kev-btn").addEventListener("click", () => { filters.exploited = !filters.exploited; syncKev(); applyFilters(); });
+  const hsheet = $("#hsheet");
+  $("#help-btn").addEventListener("click", () => (typeof hsheet.showModal === "function" ? hsheet.showModal() : hsheet.setAttribute("open", "")));
+  $("#hsheet-done").addEventListener("click", () => hsheet.close());
+  hsheet.addEventListener("click", (e) => { if (e.target === hsheet) hsheet.close(); });
   $("#kw-mode").addEventListener("click", (e) => {
     const c = e.target.closest(".chip"); if (!c) return;
     filters.mode = c.dataset.mode; renderFilterSheet(); applyFilters();
