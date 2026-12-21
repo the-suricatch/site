@@ -1,7 +1,62 @@
 {
  "category": "cyber",
- "updated": "2026-12-20T07:45:49Z",
+ "updated": "2026-12-21T08:12:22Z",
  "articles": [
+  {
+   "id": "1f6d28b23da7",
+   "title": "Microsoft avance de deux ans son calendrier post-quantique",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-avance-de-deux-ans-son-calendrier-post-quantique",
+   "summary": "Les progrès de l'IA dans la recherche de faiblesses cryptographiques poussent Microsoft à revoir ses priorités de sécurité. L'éditeur vise désormais fin 2027 pour équiper ses produits et services critiques de mécanismes hybrides associant…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-21T08:05:01Z",
+   "image": "https://cdn.overlord.media/Microsoft_df8bfe4bff.jpg"
+  },
+  {
+   "id": "b1e89de86bf5",
+   "title": "Faux iPhone 18 Pro Max : attention à l’arnaque",
+   "url": "https://www.zataz.com/faux-iphone-18-pro-max-attention-a-larnaque/",
+   "summary": "ZATAZ détecte des ventes de faux iPhone 18 Pro Max. Découvrez les dangers et les recours possibles. Cet article Faux iPhone 18 Pro Max : attention à l’arnaque est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-20T09:28:51Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Fake_iphone2.jpg"
+  },
+  {
+   "id": "733975974f0b",
+   "title": "Toyota France : 15 000 données B2B revendiquées par un pirate",
+   "url": "https://www.zataz.com/toyota-france-15-000-donnees-b2b-revendiquees-par-un-pirate/",
+   "summary": "Toyota France visé par une revendication de fuite de 15 000 données personnelles, commerciales et transactionnelles. Cet article Toyota France : 15 000 données B2B revendiquées par un pirate est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-20T09:19:00Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Toyota_leak.jpg"
+  },
+  {
+   "id": "ee32aae4bf7c",
+   "title": "Leboncoin : pourquoi changer votre mot de passe ?",
+   "url": "https://www.zataz.com/leboncoin-pourquoi-changer-votre-mot-de-passe/",
+   "summary": "ZATAZ découvre une annonce cybercriminelle ciblant les utilisateurs de Leboncoin. Voici comment sécuriser votre compte. Cet article Leboncoin : pourquoi changer votre mot de passe ? est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-20T09:17:55Z",
+   "image": "https://www.zataz.com/wp-content/uploads/lebon_motdepasse.jpg"
+  },
+  {
+   "id": "5550b3b9b87f",
+   "title": "Fuites de données : la NBA et la LNB dans le viseur",
+   "url": "https://www.zataz.com/fuites-de-donnees-la-nba-et-la-lnb-dans-le-viseur/",
+   "summary": "NBA et LNB : des pirates revendiquent des documents confidentiels du basketball professionnel. Cet article Fuites de données : la NBA et la LNB dans le viseur est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-20T08:54:02Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Basket_leak.jpg"
+  },
   {
    "id": "df61a0e8a562",
    "title": "Leocare piraté : les données d’assurés dérobées",
@@ -56,17 +111,6 @@
    "category": "cyber",
    "published": "2026-12-19T11:42:24Z",
    "image": "https://www.zataz.com/wp-content/uploads/leak_banque-al.jpg"
-  },
-  {
-   "id": "85d68f359844",
-   "title": "Manifestations : les réseaux sociaux sous surveillance",
-   "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
-   "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
-   "author": "Damien Bancal",
-   "source": "zataz",
-   "category": "cyber",
-   "published": "2026-12-19T11:19:45Z",
-   "image": "https://www.zataz.com/wp-content/uploads/Manif_reseau.jpg"
   },
   {
    "id": "715f3b40e6ac",

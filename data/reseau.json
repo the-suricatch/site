@@ -1,7 +1,18 @@
 {
  "category": "reseau",
- "updated": "2026-12-20T07:45:49Z",
+ "updated": "2026-12-21T08:12:22Z",
  "articles": [
+  {
+   "id": "85d68f359844",
+   "title": "Manifestations : les réseaux sociaux sous surveillance",
+   "url": "https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/",
+   "summary": "Manifestations du 19 décembre : comment le cyber-renseignement détecte les appels à la violence sur les réseaux sociaux. Cet article Manifestations : les réseaux sociaux sous surveillance est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "reseau",
+   "published": "2026-12-19T11:19:45Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Manif_reseau.jpg"
+  },
   {
    "id": "8f39e8fca37b",
    "title": "Vulnerabilities in nginx Affecting Cisco Products: November 2026",
@@ -363,17 +374,6 @@
    "source": "cisco-psirt",
    "category": "reseau",
    "published": "2026-11-23T15:51:28Z",
-   "image": ""
-  },
-  {
-   "id": "f8841e03938b",
-   "title": "[In preview] Public Preview: Azure Firewall for Containers",
-   "url": "https://azure.microsoft.com/updates?id=581963",
-   "summary": "Azure Firewall for Containers extends Azure Firewall protection to containerized workloads, providing a centralized approach to securing network traffic for container environments. Customers can use Azure Firewall capabilities as part of…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "reseau",
-   "published": "2026-11-20T20:05:17Z",
    "image": ""
   }
  ]
