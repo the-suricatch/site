@@ -165,7 +165,7 @@
     moveThumb(false);
     render();
   }
-  $("#sources-btn").addEventListener("click", () => { renderSheet(); sheet.showModal(); });
+  $("#sources-btn").addEventListener("click", () => { renderSheet(); typeof sheet.showModal === "function" ? sheet.showModal() : sheet.setAttribute("open", ""); });
   $("#sheet-done").addEventListener("click", () => sheet.close());
   $("#sheet-all").addEventListener("click", () => { hidden.clear(); renderSheet(); applySources(); });
   sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); }); // clic sur le fond
