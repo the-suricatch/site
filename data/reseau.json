@@ -1,7 +1,18 @@
 {
  "category": "reseau",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T19:08:49Z",
  "articles": [
+  {
+   "id": "c1ca686b2a41",
+   "title": "Barracuda, Cisco, SonicWall, SAP NetWeaver... la valse des vulnérabilités critiques se poursuit",
+   "url": "https://www.lemagit.fr/actualites/366656065/Barracuda-Cisco-SonicWall-SAP-NetWeaver-la-valse-des-vulnerabilites-critiques-se-poursuit",
+   "summary": "La triste litanie des vulnérabilités critiques exploitées dans le cadre de cyberattaques se poursuit, avec quatre nouvelles d'entres elles.",
+   "author": "",
+   "source": "lemagit",
+   "category": "reseau",
+   "published": "2026-12-21T12:44:00Z",
+   "image": ""
+  },
   {
    "id": "85d68f359844",
    "title": "Manifestations : les réseaux sociaux sous surveillance",

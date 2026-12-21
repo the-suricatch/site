@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-21T15:51:03Z",
+ "updated": "2026-12-21T19:08:49Z",
  "articles": [
+  {
+   "id": "2cd91d0aef8d",
+   "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+   "url": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+   "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-21T18:10:00Z",
+   "image": ""
+  },
   {
    "id": "d1f31e7b4f67",
    "title": "Puces IA : le Sénat américain renforce les contrôles à l'export après l'affaire Nvidia",

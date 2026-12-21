@@ -1,7 +1,18 @@
 {
  "category": "autre",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T19:08:49Z",
  "articles": [
+  {
+   "id": "b22aca2d207a",
+   "title": "Le jeudi où la Pologne a frôlé la panne sèche",
+   "url": "https://www.lemagit.fr/actualites/366656023/Le-jeudi-ou-la-Pologne-a-frole-la-panne-seche",
+   "summary": "Le 17 décembre 2026, une cyberattaque a frappé Orlen, premier groupe énergétique du pays. En quelques heures, la plus grande raffinerie de Pologne est déconnectée de ses systèmes. Mais la reprise a été rapide.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-21T13:25:00Z",
+   "image": ""
+  },
   {
    "id": "486d0efe4765",
    "title": "IAM : 6 tendances à surveiller en 2027",

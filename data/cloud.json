@@ -1,7 +1,29 @@
 {
  "category": "cloud",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T19:08:49Z",
  "articles": [
+  {
+   "id": "90ac63c53e47",
+   "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+   "url": "https://azure.microsoft.com/updates?id=583697",
+   "summary": "mssql-python 1.20.0 adds native support for the SQL Server vector data type, including float32 and float16 vectors, bulk copy, and Arrow. Python applications can read and write embeddings natively instead of as JSON strings, giving them…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "cloud",
+   "published": "2026-12-21T17:59:04Z",
+   "image": ""
+  },
+  {
+   "id": "66a6aec70d60",
+   "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+   "url": "https://azure.microsoft.com/updates?id=583702",
+   "summary": "The tedious driver for Node.js now supports the SQL Server vector data type. Applications can send vector parameters and read vector columns natively, giving Node.js and TypeScript libraries the foundation to support vector search on Azure…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "cloud",
+   "published": "2026-12-21T17:58:24Z",
+   "image": ""
+  },
   {
    "id": "2851357ad738",
    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
