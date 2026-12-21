@@ -396,9 +396,9 @@ a { color: var(--tint); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .home-more, :root:not([data-theme="light"]) .back-home { color: var(--suricatch-electric); } }
 .home-empty { margin: 36px 0 0; }
 
-/* Ordinateur : cartes sur deux colonnes */
+/* Ordinateur : cartes sur une seule colonne */
 @media (min-width: 1000px) {
-  .cell-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
+  .cell-list { display: grid; grid-template-columns: 1fr; gap: 14px; background: none; box-shadow: none; border-radius: 0; overflow: visible; }
   .cell-list .cell { overflow: hidden; border-radius: 14px; box-shadow: var(--shadow); background: var(--card); }
   .cell-list .cell:not(.is-read) { background: color-mix(in srgb, var(--suricatch-blue) 7%, var(--card)); }
   .cell-list .cell.is-read { background: color-mix(in srgb, var(--label-3) 8%, var(--card)); }
