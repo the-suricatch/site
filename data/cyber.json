@@ -1,22 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T19:08:49Z",
+ "updated": "2026-12-21T19:56:49Z",
  "articles": [
-  {
-   "id": "e084aba5dd12",
-   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
-   "url": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
-   "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-21T19:07:00Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-150630",
-    "CVE-2026-151113"
-   ]
-  },
   {
    "id": "4cf432ab392f",
    "title": "Keycloak : la faille critique CVE-2026-127227 serait exploitée pour pirater des comptes",

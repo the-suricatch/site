@@ -1,7 +1,33 @@
 {
  "category": "systemes",
- "updated": "2026-12-21T10:01:08Z",
+ "updated": "2026-12-21T19:56:49Z",
  "articles": [
+  {
+   "id": "e084aba5dd12",
+   "title": "Apache et mod_php : deux failles critiques vieilles de plus de 20 ans corrigées dans PHP",
+   "url": "https://www.it-connect.fr/faille-php-mod-php-cve-2026-151113-cve-2026-150630/",
+   "summary": "Deux failles critiques de mod_php (CVE-2026-151113 et CVE-2026-150630) sont corrigées dans PHP. Voici comment savoir si votre serveur Apache est concerné.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-21T19:07:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-150630",
+    "CVE-2026-151113"
+   ]
+  },
+  {
+   "id": "2cd91d0aef8d",
+   "title": "Proton Translate : le traducteur gratuit et sans logs de Proton face à Google Traduction et DeepL",
+   "url": "https://www.it-connect.fr/proton-translate-traducteur-ia-gratuit/",
+   "summary": "Proton lance Proton Translate, un traducteur gratuit basé sur son IA Lumo, utilisable sans compte et sans logs. Découvrez cette alternative à DeepL et Google.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-21T18:10:00Z",
+   "image": ""
+  },
   {
    "id": "e6c352ec5961",
    "title": "GPT-6.3 Astra a deviné des codes d’iPhone sans voir l’écran, en suivant les mouvements du pouce",
