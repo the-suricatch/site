@@ -203,35 +203,18 @@
 
   // ---------- Page d'accueil : le point sur la journée ----------
   function renderHome(srcName, catName) {
-    const { categories, sources } = state.data;
-    const hiddenInAll = new Set(sources.filter((s) => s.hide_in_all).map((s) => s.id));
+    const { sources } = state.data;
+    const hiddenInAll = new Set(sources.filter((x) => x.hide_in_all).map((x) => x.id));
     const today = collapseGroups(currentItems());
-    const week = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source) && isExploited(a) && Date.now() - new Date(a.published) < 7 * 864e5));
-    const activeSrc = new Set(today.flatMap((a) => [a, ...a.also].map((x) => x.source))).size;
-    const totalSrc = sources.filter((x) => !hidden.has(x.id)).length;
     let i = 0;
     const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
-    let html = `<div class="stats">
-      <div class="stat"><b>${today.length}</b><span>article${today.length > 1 ? "s" : ""} aujourd’hui</span></div>
-      <div class="stat kev"><b>${today.filter(kevOf).length}</b><span>faille${today.filter(kevOf).length > 1 ? "s" : ""} exploitée${today.filter(kevOf).length > 1 ? "s" : ""}</span></div>
-      <div class="stat unread"><b>${today.filter((a) => !isRead(a)).length}</b><span>non lu${today.filter((a) => !isRead(a)).length > 1 ? "s" : ""}</span></div>
-      <div class="stat src"><b>${activeSrc}<small> / ${totalSrc}</small></b><span>sources actives</span></div>
-    </div>`;
-    if (week.length) {
-      html += `<section class="home-sec"><h2 class="home-h"><span class="dot kev"></span><span class="home-t">À surveiller</span><small>7 jours</small><button class="home-more" data-go="cve" type="button">Voir les CVE ›</button></h2>${cards(week.slice(0, 4))}</section>`;
+    if (today.length) {
+      list.innerHTML = `<section class="group"><h2 class="group-title">Aujourd’hui · ${today.length} article${today.length > 1 ? "s" : ""}</h2>${cards(today)}</section>`;
+      return;
     }
-    if (!today.length) {
-      const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 6);
-      html += `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>`;
-      if (latest.length) html += `<section class="home-sec"><h2 class="home-h">Derniers articles</h2>${cards(latest)}</section>`;
-    } else {
-      for (const c of categories) {
-        const arr = today.filter((a) => a.category === c.id);
-        if (!arr.length) continue;
-        html += `<section class="home-sec"><h2 class="home-h"><span class="dot" data-cat="${c.id}"></span>${esc(c.label)}<small>${arr.length}</small><button class="home-more" data-go="${c.id}" type="button">Voir tout ›</button></h2>${cards(arr.slice(0, 4))}</section>`;
-      }
-    }
-    list.innerHTML = html;
+    const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 10);
+    list.innerHTML = `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` +
+      (latest.length ? `<section class="group"><h2 class="group-title">Derniers articles</h2>${cards(latest)}</section>` : "");
   }
 
   function render() {
