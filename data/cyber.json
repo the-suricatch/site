@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T11:58:17Z",
+ "updated": "2026-12-22T13:22:04Z",
  "articles": [
+  {
+   "id": "8ddaca1ad8b9",
+   "title": "SafePay revendique le vol de schémas techniques et de rapports de bugs d'Apple",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/safepay-revendique-le-vol-de-schemas-techniques-et-de-rapports-de-bugs-d-apple",
+   "summary": "Le groupe cybercriminel SafePay affirme détenir des documents relatifs à des produits Apple en cours de développement ainsi que plus de 5 000 enregistrements issus du système interne de suivi des anomalies du constructeur. Les éléments…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-22T12:30:00Z",
+   "image": "https://cdn.overlord.media/safepay_apple_logo_fuite_documents_ccd8cb06cb.jpg"
+  },
   {
    "id": "af0348ccfa77",
    "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",

@@ -1,7 +1,18 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-22T08:22:48Z",
+ "updated": "2026-12-22T13:22:04Z",
  "articles": [
+  {
+   "id": "9fafee37f457",
+   "title": "🟢 Stars Music",
+   "url": "https://bonjourlafuite.eu.org/#Stars%20Music-2026-12-22",
+   "summary": "Adresse email · Numéro de téléphone · Mot de passe chiffré (🤷)",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-22T00:00:00Z",
+   "image": null
+  },
   {
    "id": "d996293a2a42",
    "title": "🟢 Sumeria",
@@ -106,6 +117,17 @@
    "title": "🟢 Darty",
    "url": "https://bonjourlafuite.eu.org/#Darty-2026-12-21",
    "summary": "Nom, prénom · Adresse postale · Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "f92a7cf3379d",
+   "title": "🟢 TRMNL",
+   "url": "https://bonjourlafuite.eu.org/#TRMNL-2026-12-21",
+   "summary": "Clef d’API",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -311,6 +333,17 @@
    "image": null
   },
   {
+   "id": "6b2ef35c558a",
+   "title": "🟢 Club Med",
+   "url": "https://bonjourlafuite.eu.org/#Club%20Med-2026-12-18",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "f727dc23e8c4",
    "title": "🟢 Akkodis",
    "url": "https://bonjourlafuite.eu.org/#Akkodis-2026-12-17",
@@ -392,6 +425,28 @@
    "title": "🟢 Grist",
    "url": "https://bonjourlafuite.eu.org/#Grist-2026-12-17",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Société",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "62ab18aa9589",
+   "title": "🟢 La Revue Dessinée",
+   "url": "https://bonjourlafuite.eu.org/#La%20Revue%20Dessin%C3%A9e-2026-12-17",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Information d’abonnement · Identifiant · Mot de passe (🤬) · Quatre derniers chiffres de la carte bancaire · Date d’expiration de la carte bancaire",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "84ecb852439b",
+   "title": "🟢 Topo",
+   "url": "https://bonjourlafuite.eu.org/#Topo-2026-12-17",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Information d’abonnement · Identifiant · Mot de passe (🤬) · Quatre derniers chiffres de la carte bancaire · Date d’expiration de la carte bancaire",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -689,6 +744,17 @@
    "title": "🟢 Leo Care",
    "url": "https://bonjourlafuite.eu.org/#Leo%20Care-2026-12-11",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de contrat · Date et lieu de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-11T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "89e3c4226d24",
+   "title": "🟢 Clarens Automobiles",
+   "url": "https://bonjourlafuite.eu.org/#Clarens%20Automobiles-2026-12-11",
+   "summary": "Adresse email · Numéro de téléphone",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -1239,6 +1305,17 @@
    "title": "🟢 La Clusaz",
    "url": "https://bonjourlafuite.eu.org/#La%20Clusaz-2026-12-01",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique des commandes · Numéros de forfaits",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-01T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "ceb05ea1895b",
+   "title": "🟢 Les Saisies",
+   "url": "https://bonjourlafuite.eu.org/#Les%20Saisies-2026-12-01",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Historique des commandes · Numéro de forfaits · Information de comptes clients",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
