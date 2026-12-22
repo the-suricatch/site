@@ -148,7 +148,10 @@
     if (b) goTo(b.dataset.cat === state.cat ? "all" : b.dataset.cat); // re-cliquer l'onglet actif revient à l'accueil
   });
   $("#home-link").addEventListener("click", (e) => { e.preventDefault(); q.value = ""; state.query = ""; goTo("all"); });
-  list.addEventListener("click", (e) => { const g = e.target.closest("[data-go]"); if (g) goTo(g.dataset.go); });
+  list.addEventListener("click", (e) => {
+    const g = e.target.closest("[data-go]"); if (g) goTo(g.dataset.go);
+    if (e.target.closest('[data-act="alerts"]')) { filters.alerts = true; syncKev(); applyFilters(); window.scrollTo({ top: 0 }); }
+  });
 
   // ---------- Rendu ----------
   // ---------- CVE : badges d'exploitation, gravité, probabilité ----------
@@ -256,6 +259,20 @@
     carTimer = setInterval(() => { if (!paused && !document.hidden && document.body.contains(track)) go(idx() + 1); }, 7000);
   }
 
+  // Résumé du jour : une ligne sobre (non lus · alertes en cours · failles exploitées de la semaine)
+  function homeSummary(today) {
+    const unread = today.filter((a) => !isRead(a)).length;
+    const alertSet = alertSources();
+    const alerts = state.data.articles.filter((a) => isAlert(a, alertSet)).length;
+    const week = Date.now() - 7 * 864e5;
+    const kev = collapseGroups(state.data.articles.filter((a) => new Date(a.published) >= week && isExploited(a))).length;
+    const parts = [];
+    if (today.length) parts.push(unread ? `<b>${unread}</b> non lu${unread > 1 ? "s" : ""}` : "tout est lu ✓");
+    if (alerts) parts.push(`<button class="sum-alert" type="button" data-act="alerts"><b>${alerts}</b> alerte${alerts > 1 ? "s" : ""} CERT-FR en cours</button>`);
+    if (kev) parts.push(`<span class="sum-kev"><b>${kev}</b> faille${kev > 1 ? "s" : ""} exploitée${kev > 1 ? "s" : ""} cette semaine</span>`);
+    return parts.length ? `<p class="home-sum">${parts.join('<i aria-hidden="true">·</i>')}</p>` : "";
+  }
+
   function renderHome(srcName, catName) {
     const { sources } = state.data;
     const hiddenInAll = new Set(sources.filter((x) => x.hide_in_all).map((x) => x.id));
@@ -264,12 +281,12 @@
     const cards = (arr) => `<ul class="cell-list">${arr.map((a) => cellHTML(a, i++, srcName, catName)).join("")}</ul>`;
     const car = filters.alerts ? "" : carouselHTML(collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 5), srcName, catName);
     if (today.length) {
-      list.innerHTML = car + `<section class="group"><h2 class="home-title">${filters.alerts ? "Alertes en cours" : "Aujourd’hui"}<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${cards(today)}</section>`;
+      list.innerHTML = car + `<section class="group"><h2 class="home-title">${filters.alerts ? "Alertes en cours" : "Aujourd’hui"}<small>${today.length} article${today.length > 1 ? "s" : ""}</small></h2>${filters.alerts ? "" : homeSummary(today)}${cards(today)}</section>`;
       initCarousel();
       return;
     }
     const latest = collapseGroups(visibleArticles().filter((a) => !hiddenInAll.has(a.source))).slice(0, 10);
-    list.innerHTML = car + `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` +
+    list.innerHTML = car + `<div class="empty home-empty"><b>Rien de publié aujourd’hui pour l’instant</b>La collecte a lieu toutes les heures. En attendant, voici les derniers articles.</div>` + (filters.alerts ? "" : homeSummary([])) +
       (latest.length ? `<section class="group"><h2 class="home-title">Derniers articles</h2>${cards(latest)}</section>` : "");
     initCarousel();
   }
@@ -536,4 +553,5 @@
       $("#updated").textContent = "Données indisponibles";
       list.innerHTML = '<div class="empty"><b>Impossible de charger les articles</b>Si vous ouvrez le fichier directement, utilisez un petit serveur local.</div>';
     });
+  if ("serviceWorker" in navigator && location.protocol === "https:") navigator.serviceWorker.register("sw.js").catch(() => {});
 })();

@@ -499,3 +499,13 @@ footer.foot p { margin: 0; }
 /* Défilement stable : pas d'ancrage automatique (il rejouait la réduction de l'en-tête) ni de rebond élastique en bas de page */
 html { overflow-anchor: none; overscroll-behavior-y: none; }
 body, .bar, main { overflow-anchor: none; }
+
+/* Résumé du jour (accueil) */
+.home-sum { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin: -6px 0 14px 4px; padding-left: 17px; font-size: 14px; color: var(--label-2); }
+.home-sum b { color: var(--label); font-weight: 700; }
+.home-sum i { font-style: normal; opacity: .5; }
+.home-sum .sum-alert { all: unset; cursor: pointer; color: var(--label-2); }
+.home-sum .sum-alert b { color: var(--suricatch-orange); }
+.home-sum .sum-alert:hover, .home-sum .sum-alert:focus-visible { color: var(--label); text-decoration: underline; text-decoration-color: var(--suricatch-orange); text-underline-offset: 3px; }
+.home-sum .sum-kev b { color: var(--danger); }
+@media (min-width: 1000px) { .home-sum { font-size: 15px; } }
