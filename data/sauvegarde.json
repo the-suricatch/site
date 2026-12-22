@@ -1,7 +1,18 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-21T17:56:44Z",
+ "updated": "2026-12-22T03:07:52Z",
  "articles": [
+  {
+   "id": "bd4ac76f764f",
+   "title": "Synology-SA-26:25 PHP",
+   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_25",
+   "summary": "Synology has released a security update for the PHP package in DSM and DSM Enterprise to address multiple vulnerabilities: Glacier Backup Hyper Backup Mail Station PHP 8.2 PHP 8.3 PHP 8.4",
+   "author": "security@synology.com (Synology Security Team)",
+   "source": "synology-security",
+   "category": "sauvegarde",
+   "published": "2026-12-22T02:41:55Z",
+   "image": ""
+  },
   {
    "id": "7c08c8a79cf3",
    "title": "The NSA’s post-quantum advisory applies to your cloud data, too (here’s how Veeam protects it)",
