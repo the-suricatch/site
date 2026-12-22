@@ -1,0 +1,138 @@
+{
+ "category": "cyberattaque",
+ "updated": "2026-12-22T08:12:26Z",
+ "articles": [
+  {
+   "id": "facfadd3d190",
+   "title": "Cyberattaque : les données d’AlphaTango dérobées",
+   "url": "https://www.zataz.com/alphatango/",
+   "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyberattaque",
+   "published": "2026-12-21T23:11:33Z",
+   "image": "https://www.zataz.com/wp-content/uploads/alpha_leak.jpg"
+  },
+  {
+   "id": "788cbf3ead47",
+   "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+   "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T15:31:28Z",
+   "image": "https://cdn.overlord.media/images_3_8820707771.jpeg"
+  },
+  {
+   "id": "d996293a2a42",
+   "title": "🟢 Sumeria",
+   "url": "https://bonjourlafuite.eu.org/#Sumeria-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Solde des comptes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "821b1f9300c6",
+   "title": "🟢 Simone Pérèle",
+   "url": "https://bonjourlafuite.eu.org/#Simone%20P%C3%A9r%C3%A8le-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Détail des commandes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "a5e26b5b9b1d",
+   "title": "🟢 MonClub",
+   "url": "https://bonjourlafuite.eu.org/#MonClub-2026-12-21",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "8c12c4abd9e3",
+   "title": "🟢 Institut Supérieur de Formation de l’Enseignement catholique (IFSEC)",
+   "url": "https://bonjourlafuite.eu.org/#Institut%20Sup%C3%A9rieur%20de%20Formation%20de%20l%E2%80%99Enseignement%20catholique%20(IFSEC)-2026-12-21",
+   "summary": "Diplômes · Photos d’identité · Lettre de motivation · Justificatifs · CV · Carte d’identité",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "f3a0bc57dd56",
+   "title": "🟢 HyperSupers - TDAH France",
+   "url": "https://bonjourlafuite.eu.org/#HyperSupers%20-%20TDAH%20France-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Dates et montants des versements · Modalité de versement · Numéro de reçus fiscaux",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "c376a0d7af5a",
+   "title": "🟢 Fulli",
+   "url": "https://bonjourlafuite.eu.org/#Fulli-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · IBAN",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "54b1afd4f4ba",
+   "title": "🟢 Euroguitar",
+   "url": "https://bonjourlafuite.eu.org/#Euroguitar-2026-12-21",
+   "summary": "Adresse email · Numéro de téléphone · Mot de passe chiffré (🤷)",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "25ab77220149",
+   "title": "🟢 Playbac Presse",
+   "url": "https://bonjourlafuite.eu.org/#Playbac%20Presse-2026-12-18",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Société · SIRET · APE · Fonction · Numéro client · Identifiant de connexion · Mot de passe chiffré (🤷) · État de l’abonnement · Fidélité",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "71dfd4fc97dd",
+   "title": "🟢 L’Humanité",
+   "url": "https://bonjourlafuite.eu.org/#L%E2%80%99Humanit%C3%A9-2026-12-18",
+   "summary": "Gestion des abonnements · Données de facturation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "786f2a0f0f3f",
+   "title": "🟢 Charlie Hebdo",
+   "url": "https://bonjourlafuite.eu.org/#Charlie%20Hebdo-2026-12-18",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Mot de passe (🤬) · IBAN",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": ""
+  }
+ ]
+}

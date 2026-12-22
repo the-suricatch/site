@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:30:15Z",
+ "updated": "2026-12-22T08:12:26Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,12 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 91
+   "count": 89
+  },
+  {
+   "id": "cyberattaque",
+   "label": "Cyberattaque",
+   "count": 12
   },
   {
    "id": "reseau",
@@ -156,6 +161,12 @@
    "name": "VMware (Broadcom) · Sécurité",
    "lang": "en",
    "icon": "assets/sources/vmware-security.ico"
+  },
+  {
+   "id": "bonjour-la-fuite",
+   "name": "Bonjour la fuite",
+   "lang": "fr",
+   "icon": "assets/sources/bonjour-la-fuite.png"
   }
  ]
 }
