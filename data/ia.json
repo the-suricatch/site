@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-22T15:05:09Z",
+ "updated": "2026-12-22T16:03:52Z",
  "articles": [
+  {
+   "id": "b17f2bcf883e",
+   "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/android-l-ia-s-invite-dans-les-logiciels-malveillants-selon-zscaler",
+   "summary": "L'IA intervient désormais à plusieurs étapes des attaques visant les smartphones Android, de la conception des malwares à leur exécution. Le rapport 2026 de ThreatLabz relève notamment une hausse de 176,5 % des activités liées aux…",
+   "author": "Elgodjam Hanna",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-22T13:55:30Z",
+   "image": "https://cdn.overlord.media/Capture_d_ecran_2026_12_22_a_14_51_54_92e6a0838f.png"
+  },
   {
    "id": "c2184c9e6575",
    "title": "Cyberattaques par agents IA : l’Anssi appelle à anticiper des coupures d’Internet",

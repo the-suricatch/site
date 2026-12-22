@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-22T09:05:52Z",
+ "updated": "2026-12-22T16:03:52Z",
  "articles": [
+  {
+   "id": "ddb7ce78c6ec",
+   "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+   "url": "https://www.it-connect.fr/bon-plan-des-promos-sur-les-licences-office-2021-windows-10-et-windows-11/",
+   "summary": "Notre partenaire GoDeal24 propose une nouvelle vente flash avec des prix très intéressants sur les licences Windows 11, Office 2024 et même Windows 10 LTSC.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-22T15:52:17Z",
+   "image": ""
+  },
   {
    "id": "665f9ea44da9",
    "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",

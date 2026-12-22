@@ -1,7 +1,51 @@
 {
  "category": "cve",
- "updated": "2026-12-21T13:45:03Z",
+ "updated": "2026-12-22T16:03:52Z",
  "articles": [
+  {
+   "id": "4cc719b5e6af",
+   "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+   "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-22T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "5dc8da257090",
+   "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-22T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "53df8a037f8e",
+   "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+   "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-22T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "1ea800cec1cb",
+   "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+   "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-22T00:00:00Z",
+   "image": ""
+  },
   {
    "id": "a9ddf10af16b",
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
