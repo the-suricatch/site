@@ -1,7 +1,23 @@
 {
  "category": "cve",
- "updated": "2026-12-22T16:03:52Z",
+ "updated": "2026-12-22T20:59:15Z",
  "articles": [
+  {
+   "id": "cf9436cdbd7c",
+   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability · CVE-2026-145459 Apple iOS and…",
+   "author": "CISA",
+   "source": "cisa-advisories",
+   "category": "cve",
+   "published": "2026-12-22T12:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-138442",
+    "CVE-2026-145459"
+   ],
+   "group": "7e2e0254ca67"
+  },
   {
    "id": "4cc719b5e6af",
    "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",

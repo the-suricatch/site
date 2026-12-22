@@ -1,18 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T20:02:55Z",
+ "updated": "2026-12-22T20:59:15Z",
  "articles": [
-  {
-   "id": "3357600efe12",
-   "title": "WhatsApp : Meta commence à déployer le chiffrement post-quantique pour vos messages",
-   "url": "https://www.it-connect.fr/whatsapp-chiffrement-post-quantique/",
-   "summary": "Meta commence à intégrer le chiffrement post-quantique aux messages WhatsApp. Messages concernés, calendrier et raisons : voici ce qu'il faut savoir.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-22T19:32:00Z",
-   "image": ""
-  },
   {
    "id": "e4597385c0a8",
    "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
@@ -36,7 +25,8 @@
    "image": "",
    "cves": [
     "CVE-2026-145459"
-   ]
+   ],
+   "group": "7e2e0254ca67"
   },
   {
    "id": "8ddaca1ad8b9",

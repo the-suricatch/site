@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-22T20:02:55Z",
+ "updated": "2026-12-22T20:59:15Z",
  "articles": [
   {
    "id": "9fafee37f457",
@@ -18,6 +18,28 @@
    "title": "🟢 W3C",
    "url": "https://bonjourlafuite.eu.org/#W3C-2026-12-22",
    "summary": "Mot de passe haché · Bases de données internes · Email · Documents internes · Tickets supports · Code source et configuration",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-22T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "2ef701eb205b",
+   "title": "🟢 Linvosges",
+   "url": "https://bonjourlafuite.eu.org/#Linvosges-2026-12-22",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de client",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-22T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "85d70a417576",
+   "title": "🟢 Screwfix",
+   "url": "https://bonjourlafuite.eu.org/#Screwfix-2026-12-22",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Détails des commandes",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

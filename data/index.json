@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-22T20:02:55Z",
+ "updated": "2026-12-22T20:59:15Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 84
+   "count": 85
   },
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 96
+   "count": 95
   },
   {
    "id": "cyberattaque",
    "label": "Cyberattaque",
-   "count": 152
+   "count": 154
   },
   {
    "id": "reseau",
@@ -25,7 +25,7 @@
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 16
+   "count": 17
   },
   {
    "id": "sauvegarde",
