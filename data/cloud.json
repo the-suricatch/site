@@ -1,7 +1,29 @@
 {
  "category": "cloud",
- "updated": "2026-12-22T01:26:39Z",
+ "updated": "2026-12-22T19:13:36Z",
  "articles": [
+  {
+   "id": "15a989cc91a3",
+   "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
+   "url": "https://www.it-connect.fr/licence-microsoft-365-copilot-credits/",
+   "summary": "Que comprend la licence Microsoft 365 Copilot et quels services sont facturés en Copilot Credits ? Tarifs, modes d'achat, suivi des coûts : on fait le point.",
+   "author": "Clément HAUROGNÉ",
+   "source": "it-connect",
+   "category": "cloud",
+   "published": "2026-12-22T19:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "c471ef2647ad",
+   "title": "En 2027, les offres SecNumCloud du Français OUTSCALE rejoindront la marketplace de l’Américain AWS",
+   "url": "https://www.lemagit.fr/actualites/366656159/En-2027-les-offres-SecNumCloud-du-Francais-OUTSCALE-rejoindront-la-marketplace-de-lamericain-AWS",
+   "summary": "Pour étendre l’accès à ses instances qualifiées SecNumCloud, la filiale cloud de Dassault Systèmes s’associe à AWS pour les vendre depuis la fameuse Marketplace. OUTSCALE assure qu’AWS n’aura aucun accès technique à ses data centers, mais…",
+   "author": "",
+   "source": "lemagit",
+   "category": "cloud",
+   "published": "2026-12-22T13:21:00Z",
+   "image": ""
+  },
   {
    "id": "e133718ec0e4",
    "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",

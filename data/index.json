@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:05:56Z",
+ "updated": "2026-12-22T19:13:36Z",
  "retention_days": 30,
  "categories": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "cyberattaque",
    "label": "Cyberattaque",
-   "count": 149
+   "count": 151
   },
   {
    "id": "reseau",
@@ -40,7 +40,7 @@
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 46
+   "count": 48
   },
   {
    "id": "ia",
