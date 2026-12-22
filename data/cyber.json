@@ -1,11 +1,11 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T11:00:02Z",
+ "updated": "2026-12-22T11:58:17Z",
  "articles": [
   {
-   "id": "c2184c9e6575",
-   "title": "Cyberattaques par agents IA : l’Anssi appelle à anticiper des coupures d’Internet",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-par-agents-ia-l-anssi-appelle-a-anticiper-des-coupures-d-internet",
+   "id": "af0348ccfa77",
+   "title": "Cyberattaques agentiques : les entreprises invitées à se préparer à une déconnexion d'Internet",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-agentiques-les-entreprises-invitees-a-se-preparer-a-une-deconnexion-d-internet",
    "summary": "Face à la multiplication des compromissions de masse facilitées par l’IA agentique, les autorités françaises de cyberdéfense appellent les organisations à réduire immédiatement leur exposition à Internet. Elles préconisent également…",
    "author": "Mohamed Ali Souissi",
    "source": "lmi-securite",
