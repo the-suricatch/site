@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T20:59:15Z",
+ "updated": "2026-12-22T22:52:59Z",
  "articles": [
+  {
+   "id": "0e9d0b6b0670",
+   "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
+   "url": "https://www.it-connect.fr/ccijp-cyberattaque-fuite-donnees-journalistes/",
+   "summary": "La CCIJP confirme une cyberattaque : adresses, photos et pseudonymes de journalistes ont été volés. 156 839 comptes sont touchés, voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-22T21:59:00Z",
+   "image": ""
+  },
   {
    "id": "e4597385c0a8",
    "title": "OpenWrt : cette faille vieille de 13 ans permet de prendre le contrôle d’un routeur sans mot de passe",
