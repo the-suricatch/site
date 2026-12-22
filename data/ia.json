@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-22T11:58:17Z",
+ "updated": "2026-12-22T15:05:09Z",
  "articles": [
   {
    "id": "c2184c9e6575",
@@ -14,6 +14,17 @@
    "image": "https://cdn.overlord.media/anssi_logo_accueil_ia_cryptographie_post_quantique_2030_cc97f3efd8.webp"
   },
   {
+   "id": "4412ae2a6db2",
+   "title": "Contrôle de l’IA : les USA adoptent une loi à la sévérité inédite",
+   "url": "https://www.lemagit.fr/actualites/366656193/Controle-de-lIA-les-USA-adoptent-une-loi-a-la-severite-inedite",
+   "summary": "Pour mieux se protéger contre le détournement des technologies d’IA par la Chine, la loi Exports Controls Modernization Act interdit l’export de GPU aux adversaires, les équipe de mouchards pour savoir ce que les clients en font et…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-22T09:23:00Z",
+   "image": ""
+  },
+  {
    "id": "176dab75a033",
    "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
    "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
@@ -23,6 +34,17 @@
    "category": "ia",
    "published": "2026-12-22T09:14:46Z",
    "image": "https://cdn.overlord.media/pexels_sora_shimazaki_5935787_8cdc43bed8.jpg"
+  },
+  {
+   "id": "8b782c0b82c4",
+   "title": "Claude Opus 5.6 et Sonnet 5.6 : Anthropic maîtrise un peu mieux la génération de tokens",
+   "url": "https://www.lemagit.fr/actualites/366656154/Claude-Opus-56-et-Sonnet-56-Anthropic-maitrise-un-peu-mieux-la-generation-de-tokens",
+   "summary": "Si la communauté scientifique est vent debout contre Anthropic, le fournisseur a quelques arguments pour convaincre ses clients d’utiliser Claude Opus et Sonnet 5.6. À commencer par une meilleure maîtrise des coûts.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-22T08:41:00Z",
+   "image": ""
   },
   {
    "id": "c9767d9e6d74",
