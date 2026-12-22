@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-22T16:03:52Z",
+ "updated": "2026-12-22T20:02:55Z",
  "articles": [
+  {
+   "id": "12eb13d42cef",
+   "title": "Test VZMORE iX9 Max : un mini PC Intel Core Ultra 9 par une marque prometteuse",
+   "url": "https://www.it-connect.fr/test-vzmore-ix9-max/",
+   "summary": "Test complet du VZMORE iX9 Max : Core Ultra 9 185H, 24 Go de LPDDR5, SSD 1 To PCIe 4.0, double 2,5 GbE et USB4. Performances, IA locale et avis.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-22T20:00:00Z",
+   "image": ""
+  },
   {
    "id": "ddb7ce78c6ec",
    "title": "Offres de Noël chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",

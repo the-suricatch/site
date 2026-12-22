@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-22T19:13:36Z",
+ "updated": "2026-12-22T20:02:55Z",
  "articles": [
   {
    "id": "9fafee37f457",
@@ -139,6 +139,17 @@
    "title": "🟢 TRMNL",
    "url": "https://bonjourlafuite.eu.org/#TRMNL-2026-12-21",
    "summary": "Clef d’API",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "ab030249fad7",
+   "title": "🟢 Commission de la carte d’identité des journalistes professionnels",
+   "url": "https://bonjourlafuite.eu.org/#Commission%20de%20la%20carte%20d%E2%80%99identit%C3%A9%20des%20journalistes%20professionnels-2026-12-21",
+   "summary": "Noms, prénoms, noms d’usage, pseudonymes · Photos · Dates et lieux de naissance · Nationalité · Date de validité du titre de séjour · Adresses postales · Adresses mails · Numéros de téléphone · Date d’entrée dans la profession · Date de…",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
