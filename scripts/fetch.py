@@ -10,6 +10,7 @@ import html
 import json
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -151,6 +152,36 @@ def fetch(url: str) -> bytes:
         return resp.read()
 
 
+LEAK_STATUS = {"confirmed": "🟢", "claimed": "🟠", "untrusted": "🔴"}
+
+
+def parse_bonjourlafuite(page: bytes):
+    """Lit la page de Bonjour la fuite (le flux RSS ne contient que 10 entrées, la page tout l'historique).
+
+    Chaque fuite est un bloc « timeline-entry » portant data-title, data-date et data-status.
+    Les liens reprennent le format du flux RSS (…/#Nom-AAAA-MM-JJ) : mêmes identifiants d'articles.
+    """
+    text = page.decode("utf-8", "replace")
+    items = []
+    for block in text.split('<div\n          class="timeline-entry')[1:] or re.split(r'<div\s+class="timeline-entry', text)[1:]:
+        title = re.search(r'data-title="([^"]*)"', block)
+        day = re.search(r'data-date="(\d{4}-\d{2}-\d{2})"', block)
+        if not title or not day:
+            continue
+        name = html.unescape(title.group(1)).strip()
+        status = (re.search(r'data-status="([^"]*)"', block) or [None, ""])[1]
+        tags = [html.unescape(t).strip() for t in re.findall(r'leak-data-tag">(.*?)</span>', block, re.S)]
+        items.append({
+            "title": f"{LEAK_STATUS.get(status, '🟢')} {name}",
+            "link": f"https://bonjourlafuite.eu.org/#{urllib.parse.quote(name, safe="!'()*~")}-{day.group(1)}",
+            "author": "",
+            "date": datetime.strptime(day.group(1), "%Y-%m-%d").replace(tzinfo=timezone.utc),
+            "summary": "".join(f"<li>{html.escape(t)}</li>" for t in tags),
+            "tags": [], "image": None,
+        })
+    return items
+
+
 ALERT_REF = re.compile(r"CERTFR-\d{4}-ALE-\d+")
 
 
@@ -260,7 +291,7 @@ def main() -> int:
         h = {"id": src["id"], "name": src["name"], "url": src["url"], "checked": stamp,
              "stale_days": src.get("stale_days", 14)}
         try:
-            raw_items = parse_feed(fetch(src["url"]))
+            raw_items = (parse_bonjourlafuite if src.get("type") == "bonjourlafuite" else parse_feed)(fetch(src["url"]))
         except Exception as exc:  # noqa: BLE001 - une source KO ne doit pas tout bloquer
             errors.append(f"{src['name']}: {exc}")
             print(f"❌ {src['name']} : {exc}", file=sys.stderr)

@@ -43,12 +43,7 @@
     {
       "id": "cyberattaque",
       "label": "Cyberattaque",
-      "keywords": [
-        "fuite de données",
-        "cyberattaque",
-        "ransomware",
-        "rançongiciel"
-      ]
+      "keywords": []
     },
     {
       "id": "reseau",
@@ -328,10 +323,12 @@
     {
       "id": "bonjour-la-fuite",
       "name": "Bonjour la fuite",
-      "url": "https://bonjourlafuite.eu.org/feed.xml",
+      "url": "https://bonjourlafuite.eu.org/",
       "force_category": "cyberattaque",
       "lang": "fr",
-      "stale_days": 10
+      "stale_days": 10,
+      "type": "bonjourlafuite",
+      "hide_in_all": true
     }
   ]
 }
