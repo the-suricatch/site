@@ -1,7 +1,40 @@
 {
  "category": "cyber",
- "updated": "2026-12-21T21:55:44Z",
+ "updated": "2026-12-22T01:26:39Z",
  "articles": [
+  {
+   "id": "27cfa41c6696",
+   "title": "Telegram : 7,6 millions de données sur les cadeaux échangés",
+   "url": "https://www.zataz.com/telegram-76-millions-de-donnees-sur-les-cadeaux-echanges/",
+   "summary": "Telegram : 7,6 millions d'enregistrements exposent les échanges de cadeaux numériques entre utilisateurs. Cet article Telegram : 7,6 millions de données sur les cadeaux échangés est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-22T00:07:00Z",
+   "image": "https://www.zataz.com/wp-content/uploads/robot_tg_leak.jpg"
+  },
+  {
+   "id": "16ceab983bda",
+   "title": "ShinyHunters : les révélations de la justice néerlandaise",
+   "url": "https://www.zataz.com/shinyhunters-les-revelations-de-la-justice-neerlandaise/",
+   "summary": "ShinyHunters : un \"chef\" soupçonné de cyberattaques, de projets d'assassinat et d'une guerre de pouvoir. Cet article ShinyHunters : les révélations de la justice néerlandaise est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-21T23:38:19Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Shiny_nl.jpg"
+  },
+  {
+   "id": "facfadd3d190",
+   "title": "Cyberattaque : les données d’AlphaTango dérobées",
+   "url": "https://www.zataz.com/alphatango/",
+   "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-21T23:11:33Z",
+   "image": "https://www.zataz.com/wp-content/uploads/alpha_leak.jpg"
+  },
   {
    "id": "1b0d940f5065",
    "title": "ShinyHunters : deux Français inculpés aux États-Unis",

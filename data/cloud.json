@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-21T19:08:49Z",
+ "updated": "2026-12-22T01:26:39Z",
  "articles": [
+  {
+   "id": "e133718ec0e4",
+   "title": "Ivanti ITSM : le Cloud suspendu après un vol d’identifiants, des tenants Microsoft 365 visés",
+   "url": "https://www.it-connect.fr/ivanti-itsm-cyberattaque-microsoft-365/",
+   "summary": "Ivanti a suspendu son service ITSM dans le Cloud. Suite à une cyberattaque, des identifiants de clients ont été dérobés et utilisés contre Microsoft 365.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cloud",
+   "published": "2026-12-22T00:39:00Z",
+   "image": ""
+  },
   {
    "id": "90ac63c53e47",
    "title": "[Launched] Generally Available: Vector data type support in mssql-python",
