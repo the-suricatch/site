@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T08:12:26Z",
+ "updated": "2026-12-22T08:22:48Z",
  "articles": [
   {
    "id": "d69983d02c84",
@@ -48,6 +48,17 @@
    "category": "cyber",
    "published": "2026-12-21T23:38:19Z",
    "image": "https://www.zataz.com/wp-content/uploads/Shiny_nl.jpg"
+  },
+  {
+   "id": "facfadd3d190",
+   "title": "Cyberattaque : les données d’AlphaTango dérobées",
+   "url": "https://www.zataz.com/alphatango/",
+   "summary": "AlphaTango piraté : les données personnelles, techniques et géographiques des exploitants de drones exposées. Cet article Cyberattaque : les données d’AlphaTango dérobées est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-21T23:11:33Z",
+   "image": "https://www.zataz.com/wp-content/uploads/alpha_leak.jpg"
   },
   {
    "id": "1b0d940f5065",
@@ -117,6 +128,17 @@
    "category": "cyber",
    "published": "2026-12-21T15:45:30Z",
    "image": "https://www.zataz.com/wp-content/uploads/carte_leak.jpg"
+  },
+  {
+   "id": "788cbf3ead47",
+   "title": "Fnac Darty victime d'une cyberattaque : les données personnelles de clients dérobées",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/fnac-darty-victime-d-une-cyberattaque-les-donnees-personnelles-de-clients-derobees",
+   "summary": "Le distributeur a confirmé l'extraction de données personnelles à la suite de l'exploitation d'une faille applicative sur l'un de ses serveurs. Les informations concernées comprennent les noms, prénoms, adresses électroniques et postales.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-21T15:31:28Z",
+   "image": "https://cdn.overlord.media/images_3_8820707771.jpeg"
   },
   {
    "id": "366e5f4144be",
