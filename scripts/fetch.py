@@ -40,11 +40,15 @@ SPACE_RE = re.compile(r"\s+")
 WP_FOOTER_RE = re.compile(r"\s*(Le post|The post|L['’]article)\b.*$", re.I)
 
 
+LI_END_RE = re.compile(r"</li\s*>", re.I)
+
+
 def clean_text(raw: str, max_chars: int) -> str:
-    text = TAG_RE.sub(" ", raw or "")
+    text = LI_END_RE.sub(" · ", raw or "")  # les listes HTML restent lisibles : « Nom · Adresse · IBAN »
+    text = TAG_RE.sub(" ", text)
     text = html.unescape(text)
     text = SPACE_RE.sub(" ", text).strip()
-    text = WP_FOOTER_RE.sub("", text).strip()
+    text = WP_FOOTER_RE.sub("", text).strip().rstrip("·").strip()
     if len(text) > max_chars:
         cut = text[:max_chars].rsplit(" ", 1)[0].rstrip(" ,;:.-–—")
         text = cut + "…"
