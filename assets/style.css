@@ -162,6 +162,7 @@ mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: in
 /* Couleurs de catégorie (palette Suricatch uniquement) */
 [data-cat="cve"] { --c: var(--suricatch-orange); }
 [data-cat="cyber"] { --c: var(--danger); }
+[data-cat="cyberattaque"] { --c: color-mix(in srgb, var(--danger) 78%, var(--suricatch-orange)); }
 [data-cat="reseau"] { --c: var(--suricatch-electric); }
 [data-cat="systemes"] { --c: var(--success); }
 [data-cat="cloud"] { --c: var(--suricatch-blue); }
