@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-22T08:22:48Z",
+ "updated": "2026-12-22T10:04:43Z",
  "articles": [
+  {
+   "id": "176dab75a033",
+   "title": "CyberStrikeAI, le framework IA qui accélère les opérations des cybercriminels",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberstrikeai-le-framework-ia-qui-accelere-les-operations-des-cybercriminels",
+   "summary": "Microsoft alerte sur l'utilisation malveillante de CyberStrikeAI, un outil de tests d'intrusion piloté par l'IA. Le framework aurait notamment été utilisé lors d'une attaque contre un fournisseur d'accès à Internet.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-22T09:14:46Z",
+   "image": "https://cdn.overlord.media/pexels_sora_shimazaki_5935787_8cdc43bed8.jpg"
+  },
   {
    "id": "d69983d02c84",
    "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
