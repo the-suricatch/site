@@ -1,7 +1,29 @@
 {
  "category": "systemes",
- "updated": "2026-12-22T07:30:15Z",
+ "updated": "2026-12-22T09:05:52Z",
  "articles": [
+  {
+   "id": "665f9ea44da9",
+   "title": "Swaks : le couteau suisse pour tester un serveur SMTP en ligne de commande",
+   "url": "https://www.it-connect.fr/swaks-tester-serveur-smtp/",
+   "summary": "Découvrez Swaks sur Linux pour tester un serveur SMTP en ligne de commande : envoyer un e-mail de test, avec ou sans pièce jointe, authentification, etc.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-22T08:45:00Z",
+   "image": ""
+  },
+  {
+   "id": "b8550c17320e",
+   "title": "Komodo 2.4 passe au post-quantique : où en sont Portainer, Arcane et Dockhand ?",
+   "url": "https://www.it-connect.fr/komodo-2-4-post-quantique-portainer-arcane-dockhand/",
+   "summary": "Komodo 2.4 protège ses agents avec ML-KEM et ML-DSA et chiffre ses secrets. Portainer, Arcane et Dockhand en sont-ils au même point ? On fait le point !",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-22T08:45:00Z",
+   "image": ""
+  },
   {
    "id": "8e5e8323b317",
    "title": "GPT-6.3 Astra a aidé un étudiant à reconstituer les papiers broyés d’Epstein",
