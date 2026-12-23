@@ -1,7 +1,40 @@
 {
  "category": "systemes",
- "updated": "2026-12-22T23:50:59Z",
+ "updated": "2026-12-23T06:01:56Z",
  "articles": [
+  {
+   "id": "746ced438a74",
+   "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
+   "url": "https://www.it-connect.fr/windows-11-fin-bios-legacy-uefi/",
+   "summary": "La prochaine version de Windows 11 et de Windows Server ne démarrera plus en BIOS Legacy. PC, VM Hyper-V de génération 1, PXE : ce changement est impactant.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T06:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "24e7fdde2de3",
+   "title": "RCS2Shell : des messages RCS piégés permettaient de pirater Google Messages, sans aucun clic",
+   "url": "https://www.it-connect.fr/rcs2shell-faille-google-messages-rcs/",
+   "summary": "RCS2Shell permettait d'exécuter du code dans Google Messages avec de simples messages RCS, sans aucun clic. Voici comment vous protéger de cette faille.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T05:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "8d42f6956031",
+   "title": "DigiCert : un script voleur de cartes bancaires découvert sur la page de paiement du site officiel",
+   "url": "https://www.it-connect.fr/digicert-skimmer-cartes-bancaires-quickfetch/",
+   "summary": "Un script voleur de cartes bancaires a été découvert dans le panier d'achat de DigiCert, via un service de traduction piégé. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T04:25:00Z",
+   "image": ""
+  },
   {
    "id": "0e9d0b6b0670",
    "title": "CCIJP : les adresses, photos et pseudos de journalistes dérobés lors d’une cyberattaque",
