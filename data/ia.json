@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-23T20:57:58Z",
+ "updated": "2026-12-23T21:55:09Z",
  "articles": [
   {
    "id": "9ccfe56813ba",
@@ -451,28 +451,6 @@
    "source": "azure-updates",
    "category": "ia",
    "published": "2026-11-24T16:42:20Z",
-   "image": ""
-  },
-  {
-   "id": "0ffdc67fff9b",
-   "title": "[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581358",
-   "summary": "Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent traces. Use annotated conversation…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:11:23Z",
-   "image": ""
-  },
-  {
-   "id": "aff7b969dfcc",
-   "title": "[Launched] Generally Available: Agent insights in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581363",
-   "summary": "In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-23T21:10:07Z",
    "image": ""
   }
  ]

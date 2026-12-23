@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-23T20:57:58Z",
+ "updated": "2026-12-23T21:55:09Z",
  "articles": [
+  {
+   "id": "2ac167fa4469",
+   "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",
+   "url": "https://www.it-connect.fr/edge-copilot-synchronisation-mots-de-passe/",
+   "summary": "Microsoft va proposer de synchroniser les mots de passe d'Edge avec l'application Copilot dès mi-janvier 2027. Voici les réglages à vérifier en entreprise.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cloud",
+   "published": "2026-12-23T21:17:24Z",
+   "image": ""
+  },
   {
    "id": "d6816bb764d7",
    "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
@@ -396,61 +407,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-24T16:45:59Z",
-   "image": ""
-  },
-  {
-   "id": "8b7c474bc893",
-   "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581333",
-   "summary": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T21:16:32Z",
-   "image": ""
-  },
-  {
-   "id": "e450fed4f95b",
-   "title": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581338",
-   "summary": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T21:15:04Z",
-   "image": ""
-  },
-  {
-   "id": "29511465ef21",
-   "title": "[In preview] Public Preview: IQ Retriever Zero in Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581343",
-   "summary": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T21:13:44Z",
-   "image": ""
-  },
-  {
-   "id": "eef91f757bef",
-   "title": "[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools",
-   "url": "https://azure.microsoft.com/updates?id=581353",
-   "summary": "Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T21:12:25Z",
-   "image": ""
-  },
-  {
-   "id": "c9b6a0614bf4",
-   "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581368",
-   "summary": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T21:08:46Z",
    "image": ""
   }
  ]
