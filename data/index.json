@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:06:28Z",
+ "updated": "2026-12-23T10:05:43Z",
  "retention_days": 30,
  "categories": [
   {
@@ -40,7 +40,7 @@
   {
    "id": "cloud",
    "label": "Cloud & M365",
-   "count": 48
+   "count": 49
   },
   {
    "id": "ia",

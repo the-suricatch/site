@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-22T19:13:36Z",
+ "updated": "2026-12-23T10:05:43Z",
  "articles": [
+  {
+   "id": "fffccf50e477",
+   "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
+   "url": "https://www.lemagit.fr/conseil/OUTSCALE-sur-la-marketplace-AWS-les-points-de-vigilance-juridique-pour-les-DSI",
+   "summary": "Acheter du cloud OUTSCALE via la marketplace d’AWS ne pose pas de problème de principe au regard du CLOUD Act, estime l’avocat Marc Schuler (Taylor Wessing). Mais les données de facturation et la dépendance au compte AWS méritent…",
+   "author": "",
+   "source": "lemagit",
+   "category": "cloud",
+   "published": "2026-12-23T03:57:00Z",
+   "image": ""
+  },
   {
    "id": "15a989cc91a3",
    "title": "Licence Microsoft 365 Copilot : ce qui est inclus et ce qui est facturé en Copilot Credits",
