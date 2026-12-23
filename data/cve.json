@@ -1,21 +1,7 @@
 {
  "category": "cve",
- "updated": "2026-12-23T04:09:02Z",
+ "updated": "2026-12-23T05:08:25Z",
  "articles": [
-  {
-   "id": "85955e349144",
-   "title": "Defending against a critical JSON.parse vulnerability in Node.js",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
-   "summary": "CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.",
-   "author": "Microsoft Security Research",
-   "source": "ms-security-blog",
-   "category": "cve",
-   "published": "2026-12-23T02:43:08Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-143945"
-   ]
-  },
   {
    "id": "cf9436cdbd7c",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
