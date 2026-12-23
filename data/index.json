@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:01:56Z",
+ "updated": "2026-12-23T09:06:28Z",
  "retention_days": 30,
  "categories": [
   {
@@ -25,7 +25,7 @@
   {
    "id": "systemes",
    "label": "Systèmes",
-   "count": 21
+   "count": 23
   },
   {
    "id": "sauvegarde",

@@ -1,7 +1,29 @@
 {
  "category": "systemes",
- "updated": "2026-12-23T06:01:56Z",
+ "updated": "2026-12-23T09:06:28Z",
  "articles": [
+  {
+   "id": "630b0c8888a2",
+   "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
+   "url": "https://www.it-connect.fr/magnolia-alternative-europeenne-lets-encrypt-post-quantique/",
+   "summary": "Magnolia, une autorité de certification européenne, délivrera des certificats TLS post-quantiques gratuits via ACME. Voici ce qu'il faut savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T08:55:00Z",
+   "image": ""
+  },
+  {
+   "id": "9ea004719591",
+   "title": "immich 4.0 est là : connexion par passkey, photos HDR… Quelles sont les nouveautés ?",
+   "url": "https://www.it-connect.fr/immich-4-0-nouveautes/",
+   "summary": "immich 4.0 ajoute la connexion par passkey, les aperçus HDR et les notifications Apprise. Voici les nouveautés et les breaking changes à connaître.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T07:50:00Z",
+   "image": ""
+  },
   {
    "id": "746ced438a74",
    "title": "Windows 11 : Microsoft va supprimer le BIOS Legacy, plus moyen de se passer de l’UEFI",
