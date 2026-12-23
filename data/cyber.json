@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-23T19:12:52Z",
+ "updated": "2026-12-23T23:51:43Z",
  "articles": [
+  {
+   "id": "a6dd26e2925d",
+   "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+   "summary": "AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.",
+   "author": "Microsoft Security Research",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-23T22:22:29Z",
+   "image": ""
+  },
   {
    "id": "1c894341ab79",
    "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
