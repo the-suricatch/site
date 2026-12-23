@@ -1,7 +1,40 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-23T01:27:55Z",
+ "updated": "2026-12-23T17:05:19Z",
  "articles": [
+  {
+   "id": "743f6459b28a",
+   "title": "🟢 Ikea",
+   "url": "https://bonjourlafuite.eu.org/#Ikea-2026-12-23",
+   "summary": "Nom, prénom · Adresse email · Information de commande",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "df2203662369",
+   "title": "🟢 MyVariations",
+   "url": "https://bonjourlafuite.eu.org/#MyVariations-2026-12-23",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "91a066b33b2f",
+   "title": "🟢 Speedo",
+   "url": "https://bonjourlafuite.eu.org/#Speedo-2026-12-23",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Numéros de commande",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
   {
    "id": "9fafee37f457",
    "title": "🟢 Stars Music",
@@ -194,6 +227,17 @@
    "title": "🟢 Meet5",
    "url": "https://bonjourlafuite.eu.org/#Meet5-2026-12-20",
    "summary": "Nom · Âge · Photos de profil · Status premium · Texte du profil · Centre d’intérêt · Ville · …",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-20T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "7b1ef915727b",
+   "title": "🟢 Qonto",
+   "url": "https://bonjourlafuite.eu.org/#Qonto-2026-12-20",
+   "summary": "Relevés bancaires EBICS",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -546,6 +590,17 @@
    "title": "🟢 NocoDB",
    "url": "https://bonjourlafuite.eu.org/#NocoDB-2026-12-16",
    "summary": "Données de compte ou de configuration · Accès infrastructure",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-16T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b22de0bc58b1",
+   "title": "🟢 Département de la Seine-Saint-Denis",
+   "url": "https://bonjourlafuite.eu.org/#D%C3%A9partement%20de%20la%20Seine-Saint-Denis-2026-12-16",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Information concernant les aides",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

@@ -1,7 +1,29 @@
 {
  "category": "ia",
- "updated": "2026-12-22T16:03:52Z",
+ "updated": "2026-12-23T17:05:19Z",
  "articles": [
+  {
+   "id": "9ccfe56813ba",
+   "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
+   "url": "https://www.it-connect.fr/claude-code-comment-connecter-votre-compte-canva-via-mcp/",
+   "summary": "Envie de créer des designs Canva depuis votre terminal ? Suivez ce guide pour configurer le serveur MCP officiel avec Claude Code.",
+   "author": "Mickael Dorigny",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-23T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "de41eb7fef36",
+   "title": "Comment Back Market analyse l’empreinte environnementale de l’IA",
+   "url": "https://www.lemagit.fr/etude/Comment-Back-Market-estime-lempreinte-environnementale-de-lIA",
+   "summary": "Inquiet de l’impact de l’IA sur son bilan RSE, Back Market a fait appel à un expert de la mesure de l’empreinte environnementale pour « remettre l’église au milieu du village ». À défaut de certitudes absolues, la société a désormais un…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-23T11:24:00Z",
+   "image": ""
+  },
   {
    "id": "b17f2bcf883e",
    "title": "Android, l'IA s'invite dans les logiciels malveillants, selon Zscaler",
