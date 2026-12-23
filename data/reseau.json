@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-23T16:03:45Z",
+ "updated": "2026-12-23T19:12:52Z",
  "articles": [
   {
    "id": "c1ca686b2a41",
@@ -369,17 +369,6 @@
    "source": "cisco-psirt",
    "category": "reseau",
    "published": "2026-11-25T18:29:45Z",
-   "image": ""
-  },
-  {
-   "id": "1e19d4218224",
-   "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules",
-   "url": "https://azure.microsoft.com/updates?id=582030",
-   "summary": "Wildcard domain support in Azure Firewall network rules is now generally available. This capability enables customers to use wildcard patterns, such as *.contoso.com, when defining FQDN-based network rules. Wildcard support makes it easier…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "reseau",
-   "published": "2026-11-23T18:51:31Z",
    "image": ""
   }
  ]

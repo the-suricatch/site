@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-23T06:01:56Z",
+ "updated": "2026-12-23T19:12:52Z",
  "articles": [
+  {
+   "id": "1c894341ab79",
+   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "url": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-23T18:20:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-146388"
+   ]
+  },
   {
    "id": "9a35b8d8d09e",
    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",

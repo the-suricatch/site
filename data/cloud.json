@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-23T17:57:59Z",
+ "updated": "2026-12-23T19:12:52Z",
  "articles": [
   {
    "id": "d6816bb764d7",
@@ -506,50 +506,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-23T20:15:53Z",
-   "image": ""
-  },
-  {
-   "id": "4c74bb46098b",
-   "title": "Retirement: Azure AI Content Safety selected features will be retired on April 30, 2027",
-   "url": "https://azure.microsoft.com/updates?id=577474",
-   "summary": "The following Azure AI Content Safety preview capabilities will retire on April 30, 2027:Analyze MultimodalCustom categories (rapid), including text and imageConnected containers for Text, Image, and Prompt ShieldsDisconnected containers…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T18:11:31Z",
-   "image": ""
-  },
-  {
-   "id": "03aca7c68b97",
-   "title": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2)",
-   "url": "https://azure.microsoft.com/updates?id=574535",
-   "summary": "Enhanced Burstable tier (Basv2) builds on the existing burstable model with improved performance predictability and more efficient burst utilization, delivering a better cost-performance balance. Now you can run steady workloads more…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T18:09:39Z",
-   "image": ""
-  },
-  {
-   "id": "a76c07e35ace",
-   "title": "[Launched] Generally Available: WAF Insights for Azure Application Gateway",
-   "url": "https://azure.microsoft.com/updates?id=579280",
-   "summary": "WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T18:02:38Z",
-   "image": ""
-  },
-  {
-   "id": "49c791e599b2",
-   "title": "[Launched] Generally Available: WAF Insights for Azure Front Door",
-   "url": "https://azure.microsoft.com/updates?id=579285",
-   "summary": "WAF Insights is now generally available for Azure Front Door Web Application Firewall (WAF). WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T18:01:19Z",
    "image": ""
   }
  ]

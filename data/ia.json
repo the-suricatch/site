@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-23T17:05:19Z",
+ "updated": "2026-12-23T19:12:52Z",
  "articles": [
   {
    "id": "9ccfe56813ba",
@@ -11,6 +11,17 @@
    "source": "it-connect",
    "category": "ia",
    "published": "2026-12-23T17:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "e0fe4bf4dd70",
+   "title": "Infrastructure IA : Corbenic AI lance Galahad pour accélérer le cache",
+   "url": "https://www.lemagit.fr/actualites/366656027/Infrastructure-IA-Corbenic-AI-lance-Galahad-pour-accelerer-le-cache",
+   "summary": "Le système mis au point par la startup belge stocke sur SSD la mémoire brute d’un GPU. Au-delà du KV cache qui sauvegardait déjà l’historique d’une conversation, Galahad permet de recharger plus rapidement les documents précédemment…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-23T13:51:00Z",
    "image": ""
   },
   {
