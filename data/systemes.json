@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-23T09:06:28Z",
+ "updated": "2026-12-23T11:00:39Z",
  "articles": [
+  {
+   "id": "dc3df7e90329",
+   "title": "PowerToys 0.103 est disponible : Microsoft améliore la stabilité et la Palette de commandes",
+   "url": "https://www.it-connect.fr/powertoys-0-103-nouveautes/",
+   "summary": "PowerToys 0.103 corrige plus de 24 bugs et blocages, ajoute un menu à la Palette de commandes et colle vos images en JPG. Voici les nouveautés.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-23T10:25:00Z",
+   "image": ""
+  },
   {
    "id": "630b0c8888a2",
    "title": "Magnolia : une future alternative européenne à Let’s Encrypt, avec des certificats post-quantiques gratuits",
