@@ -1,7 +1,21 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-21T11:05:10Z",
+ "updated": "2026-12-23T01:27:55Z",
  "articles": [
+  {
+   "id": "4f3ec8099aba",
+   "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+   "url": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
+   "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "hyperviseur",
+   "published": "2026-12-22T23:15:02Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-157312"
+   ]
+  },
   {
    "id": "5f6296bf95dd",
    "title": "Serveurs : la virtualisation de la RAM sur SSD s’impose",

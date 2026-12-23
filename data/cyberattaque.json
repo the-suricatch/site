@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-22T20:59:15Z",
+ "updated": "2026-12-23T01:27:55Z",
  "articles": [
   {
    "id": "9fafee37f457",
@@ -1672,28 +1672,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-24T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "e4c4a226c9df",
-   "title": "🟢 LWS",
-   "url": "https://bonjourlafuite.eu.org/#LWS-2026-11-23",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Organisation · Nom de domaine · Compte client",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-23T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "0b5e05c0c4db",
-   "title": "🟢 Étoffe",
-   "url": "https://bonjourlafuite.eu.org/#%C3%89toffe-2026-11-23",
-   "summary": "Adresse email · Mot de passe (🤬)",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-23T00:00:00Z",
    "image": null
   }
  ]
