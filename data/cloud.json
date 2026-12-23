@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-23T19:12:52Z",
+ "updated": "2026-12-23T20:57:58Z",
  "articles": [
   {
    "id": "d6816bb764d7",
@@ -451,61 +451,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-23T21:08:46Z",
-   "image": ""
-  },
-  {
-   "id": "244aaad12d7b",
-   "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581378",
-   "summary": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T20:32:57Z",
-   "image": ""
-  },
-  {
-   "id": "231477b57782",
-   "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581383",
-   "summary": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T20:31:40Z",
-   "image": ""
-  },
-  {
-   "id": "23554844339f",
-   "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581388",
-   "summary": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T20:29:36Z",
-   "image": ""
-  },
-  {
-   "id": "5cfc9f6214ec",
-   "title": "[Launched] Generally Available: Model router now supports the Responses API protocol in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581393",
-   "summary": "Model router in Microsoft Foundry now supports the Responses API protocol in general availability on both resource and project endpoints. Set model to your model router deployment name to add automatic model selection to Responses-based…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T20:28:24Z",
-   "image": ""
-  },
-  {
-   "id": "746d25d40f4e",
-   "title": "[In preview] Public Preview: Use model router with AI Gateway",
-   "url": "https://azure.microsoft.com/updates?id=581398",
-   "summary": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-23T20:15:53Z",
    "image": ""
   }
  ]
