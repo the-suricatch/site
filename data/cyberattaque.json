@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-23T17:05:19Z",
+ "updated": "2026-12-23T17:57:59Z",
  "articles": [
   {
    "id": "743f6459b28a",
@@ -29,6 +29,39 @@
    "title": "🟢 Speedo",
    "url": "https://bonjourlafuite.eu.org/#Speedo-2026-12-23",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Numéros de commande",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "34d5e1e1a12c",
+   "title": "🟢 Commune de Versailles",
+   "url": "https://bonjourlafuite.eu.org/#Commune%20de%20Versailles-2026-12-23",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Secteur de stationnement",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "d295263fc180",
+   "title": "🟢 Crosscall",
+   "url": "https://bonjourlafuite.eu.org/#Crosscall-2026-12-23",
+   "summary": "Nom, prénom · Adresse email · Détails des commandes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "e76cea79673f",
+   "title": "🟢 Emma",
+   "url": "https://bonjourlafuite.eu.org/#Emma-2026-12-23",
+   "summary": "Nom, prénom · Adresse email · Détails des commandes",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

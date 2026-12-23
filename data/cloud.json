@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-23T10:05:43Z",
+ "updated": "2026-12-23T17:57:59Z",
  "articles": [
+  {
+   "id": "d6816bb764d7",
+   "title": "Le Ivanti Cloud ITSM reste à l'arrêt après un incident de sécurite",
+   "url": "https://www.lemagit.fr/actualites/366656213/Le-Ivanti-Cloud-ITSM-reste-a-larret-apres-un-incident-de-securite",
+   "summary": "L'éditeur Ivanti a suspendu sa plateforme Cloud de gestion des services informatiques à la suite d'un incident de sécurité. Des attaquants ont accédé à une base de données contenant des identifiants d'intégration client.",
+   "author": "",
+   "source": "lemagit",
+   "category": "cloud",
+   "published": "2026-12-23T11:47:00Z",
+   "image": ""
+  },
   {
    "id": "fffccf50e477",
    "title": "OUTSCALE sur la marketplace AWS : les points de vigilance juridique pour les DSI",
