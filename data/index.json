@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:12:52Z",
+ "updated": "2026-12-23T19:58:32Z",
  "retention_days": 30,
  "categories": [
   {
@@ -15,7 +15,7 @@
   {
    "id": "cyberattaque",
    "label": "Cyberattaque",
-   "count": 160
+   "count": 161
   },
   {
    "id": "reseau",
