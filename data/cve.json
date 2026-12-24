@@ -1,7 +1,30 @@
 {
  "category": "cve",
- "updated": "2026-12-23T19:12:52Z",
+ "updated": "2026-12-24T15:04:30Z",
  "articles": [
+  {
+   "id": "782ac8561958",
+   "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+   "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-24T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "e0e3921e467f",
+   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des…",
+   "author": "",
+   "source": "cert-fr-alertes",
+   "category": "cve",
+   "published": "2026-12-24T00:00:00Z",
+   "image": "",
+   "alert_open": true
+  },
   {
    "id": "f4d505633057",
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
