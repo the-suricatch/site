@@ -1,6 +1,6 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-22T03:07:52Z",
+ "updated": "2026-12-24T03:06:34Z",
  "articles": [
   {
    "id": "bd4ac76f764f",
@@ -137,17 +137,6 @@
     "CVE-2026-13637",
     "CVE-2026-141947"
    ]
-  },
-  {
-   "id": "31c26a865179",
-   "title": "Synology-SA-26:22 PHP",
-   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_22",
-   "summary": "Multiple vulnerabilities allow remote attackers to execute arbitrary code via susceptible versions of the following packages in DSM and DSM Enterprise: Glacier Backup Hyper Backup Mail Station PHP 8.2 PHP 8.3 PHP 8.4",
-   "author": "security@synology.com (Synology Security Team)",
-   "source": "synology-security",
-   "category": "sauvegarde",
-   "published": "2026-11-24T02:49:08Z",
-   "image": ""
   }
  ]
 }
