@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-24T09:08:39Z",
+ "updated": "2026-12-24T16:03:07Z",
  "articles": [
+  {
+   "id": "3ada5c27e2f2",
+   "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
+   "url": "https://www.lemagit.fr/actualites/366656196/IA-responsable-lagence-Lucie-certifiera-les-projets-dIA-vertueux-des-2027",
+   "summary": "L'agence experte en labellisation RSE lancera en janvier une certification qui distinguera les projets d'IA non pas pour ce qu’ils consomment, mais pour les progrès qu’ils permettent de réaliser dans les domaines sociétaux et…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-24T10:09:00Z",
+   "image": ""
+  },
   {
    "id": "276ba8048c9c",
    "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",

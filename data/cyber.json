@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-23T23:51:43Z",
+ "updated": "2026-12-24T16:03:07Z",
  "articles": [
+  {
+   "id": "b46986b7034b",
+   "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
+   "url": "https://www.zataz.com/amendes-gouv-fr-27-millions-damendes-dans-la-nature/",
+   "summary": "Angel_Batista revendique la fuite de 2,7 millions d’amendes françaises et la divulgation d’informations bancaires. Cet article Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ? est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-24T15:46:14Z",
+   "image": "https://www.zataz.com/wp-content/uploads/amendes_antai_angel.jpg"
+  },
+  {
+   "id": "54468cc51f16",
+   "title": "BNP Paribas Factor suspend son portail après la détection d'opérations inhabituelles",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/bnp-paribas-factor-suspend-son-portail-apres-la-detection-d-operations-inhabituelles",
+   "summary": "La filiale de BNP Paribas spécialisée dans l'affacturage a suspendu l'accès à son portail de gestion des opérations par mesure de précaution. En décembre, deux autres entités du groupe, BGL BNP Paribas au Luxembourg et Floa en France, ont…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-24T15:21:41Z",
+   "image": "https://cdn.overlord.media/Sans_titre_27_novembre_2026_a_11_23_19_84d3b0be0b.png"
+  },
   {
    "id": "a6dd26e2925d",
    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
