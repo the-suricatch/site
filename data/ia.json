@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-24T16:03:07Z",
+ "updated": "2026-12-24T17:03:02Z",
  "articles": [
+  {
+   "id": "c5d150161cd1",
+   "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
+   "url": "https://www.lemagit.fr/actualites/366656118/DataEnclave-VAST-met-linformatique-confidentielle-au-service-des-fournisseurs-de-LLM",
+   "summary": "Le spécialiste du stockage à large échelle propose une solution d’informatique confidentielle censée avant tout rassurer les fournisseurs de LLM souhaitant héberger leurs modèles chez les neoclouds. Les clients finaux, eux, devront être…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-24T11:20:00Z",
+   "image": ""
+  },
   {
    "id": "3ada5c27e2f2",
    "title": "IA responsable : l'agence Lucie certifiera les projets vertueux dès 2027",
@@ -430,50 +441,6 @@
    "category": "ia",
    "published": "2026-12-04T09:43:39Z",
    "image": "https://cdn.overlord.media/pexels_thales13_39589930_6c0897b3ae.jpg"
-  },
-  {
-   "id": "b255e5ecd1c0",
-   "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
-   "url": "https://azure.microsoft.com/updates?id=581483",
-   "summary": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-24T16:52:07Z",
-   "image": ""
-  },
-  {
-   "id": "f2c7084d8f6c",
-   "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
-   "url": "https://azure.microsoft.com/updates?id=581498",
-   "summary": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-24T16:50:47Z",
-   "image": ""
-  },
-  {
-   "id": "3f0be4895d33",
-   "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
-   "url": "https://azure.microsoft.com/updates?id=581323",
-   "summary": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-24T16:43:40Z",
-   "image": ""
-  },
-  {
-   "id": "b65a1e24461a",
-   "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
-   "url": "https://azure.microsoft.com/updates?id=581328",
-   "summary": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "ia",
-   "published": "2026-11-24T16:42:20Z",
-   "image": ""
   }
  ]
 }

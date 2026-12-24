@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-23T21:55:09Z",
+ "updated": "2026-12-24T17:03:02Z",
  "articles": [
   {
    "id": "2ac167fa4469",
@@ -385,28 +385,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-24T17:48:22Z",
-   "image": ""
-  },
-  {
-   "id": "bef9861b49a3",
-   "title": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
-   "url": "https://azure.microsoft.com/updates?id=581303",
-   "summary": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-24T16:49:39Z",
-   "image": ""
-  },
-  {
-   "id": "ec8d04f9425a",
-   "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
-   "url": "https://azure.microsoft.com/updates?id=581318",
-   "summary": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-24T16:45:59Z",
    "image": ""
   }
  ]

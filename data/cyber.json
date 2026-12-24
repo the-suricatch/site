@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-24T16:03:07Z",
+ "updated": "2026-12-24T17:03:02Z",
  "articles": [
+  {
+   "id": "3481967a6c40",
+   "title": "MaQuestionMedicale : une fuite de données revendiquée",
+   "url": "https://www.zataz.com/maquestionmedicale-une-fuite-de-donnees-revendiquee/",
+   "summary": "MaQuestionMedicale : un pirate revendique une fuite concernant 158 463 personnes et des pharmacies. Cet article MaQuestionMedicale : une fuite de données revendiquée est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-24T16:33:58Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Mqm_titre.jpg"
+  },
+  {
+   "id": "17551d4ac747",
+   "title": "Maty : près de deux millions de personnes ciblées par une fuite présumée",
+   "url": "https://www.zataz.com/maty-pres-de-deux-millions-de-personnes-ciblees-par-une-fuite-presumee/",
+   "summary": "Un pirate revendique la vente de près de deux millions de fiches personnelles attribuées au bijoutier Maty. Cet article Maty : près de deux millions de personnes ciblées par une fuite présumée est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-24T16:12:01Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Maty_leak-1.jpg"
+  },
   {
    "id": "b46986b7034b",
    "title": "Amendes.gouv.fr : 2,7 millions d’amendes dans la nature ?",
