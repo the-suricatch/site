@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-23T21:55:09Z",
+ "updated": "2026-12-24T09:08:39Z",
  "articles": [
+  {
+   "id": "276ba8048c9c",
+   "title": "Comment les cybercriminels délèguent leurs attaques à des agents IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/comment-les-cybercriminels-deleguent-leurs-attaques-a-des-agents-ia",
+   "summary": "En cinq jours, un attaquant a sollicité plus de 17 000 fois deux modèles de langage pour cibler des établissements financiers. Microsoft estime ses dépenses d'inférence à 30 dollars. Des conversations retrouvées sur des serveurs mal…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-24T08:00:00Z",
+   "image": "https://cdn.overlord.media/microsoft_agents_ia_cybercriminels_conversations_230318556f.png"
+  },
   {
    "id": "9ccfe56813ba",
    "title": "Claude Code : comment connecter votre compte Canva via MCP ?",
