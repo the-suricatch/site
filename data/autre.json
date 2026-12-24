@@ -1,7 +1,18 @@
 {
  "category": "autre",
- "updated": "2026-12-22T16:03:52Z",
+ "updated": "2026-12-24T11:58:45Z",
  "articles": [
+  {
+   "id": "96b19c07d96c",
+   "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",
+   "url": "https://www.lemagit.fr/actualites/366656010/2027-la-SaaSpocalypse-seloigne-pour-les-editeurs-francais",
+   "summary": "Selon le dernier Observatoire de conjoncture de Numeum et Xerfi, le ciel s'éclaircit pour les éditeurs français qui se sentent moins menacés par les agents IA, dont certains analystes pensaient qu’ils pouvaient les remplacer. Les gains de…",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-24T06:33:00Z",
+   "image": ""
+  },
   {
    "id": "21155ea4b6ff",
    "title": "SAP rachète le français Pigment pour en faire sa future plateforme de planification de référence",
