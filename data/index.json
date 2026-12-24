@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:56:10Z",
+ "updated": "2026-12-24T19:07:04Z",
  "retention_days": 30,
  "categories": [
   {
@@ -10,7 +10,7 @@
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 102
+   "count": 103
   },
   {
    "id": "cyberattaque",
@@ -30,7 +30,7 @@
   {
    "id": "sauvegarde",
    "label": "Sauvegarde",
-   "count": 11
+   "count": 12
   },
   {
    "id": "hyperviseur",

@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-24T17:03:02Z",
+ "updated": "2026-12-24T19:07:04Z",
  "articles": [
+  {
+   "id": "3c227952aeeb",
+   "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/amendes-gouv-fr-un-pirate-revendique-la-fuite-de-2-7-millions-d-amendes-et-de-donnees-bancaires",
+   "summary": "Plus de 21 ans de contraventions et des données de cartes bancaires, partiellement masquées, circuleraient sur un forum cybercriminel. Un pirate affirme les avoir extraites du portail de paiement des amendes de l'État. Ni la DGFiP ni…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-24T18:19:58Z",
+   "image": "https://cdn.overlord.media/logo_antai_traitement_automatise_infractions_8a45031a7f.png"
+  },
   {
    "id": "3481967a6c40",
    "title": "MaQuestionMedicale : une fuite de données revendiquée",
