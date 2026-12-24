@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-23T19:58:32Z",
+ "updated": "2026-12-24T01:25:20Z",
  "articles": [
   {
    "id": "743f6459b28a",
@@ -1716,61 +1716,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-25T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "3aab5b7e2f1c",
-   "title": "🟢 Interservices",
-   "url": "https://bonjourlafuite.eu.org/#Interservices-2026-11-24",
-   "summary": "Nom, prénom · Adresse postale · Adresse e-mail · Mot de passe · Numéro de téléphone · IBAN · Devis, factures, courriers",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-24T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "12d8d1f5090f",
-   "title": "🟢 Decathlon",
-   "url": "https://bonjourlafuite.eu.org/#Decathlon-2026-11-24",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de commande · Information sur la commande · Statut du colis · Numéro de suivi",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-24T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "8b994693e091",
-   "title": "🟢 Go Tronic",
-   "url": "https://bonjourlafuite.eu.org/#Go%20Tronic-2026-11-24",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique de livraison et de facturation · Mot de passe chiffré (😒)",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-24T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "13bd10bd9b93",
-   "title": "🟢 LocService",
-   "url": "https://bonjourlafuite.eu.org/#LocService-2026-11-24",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date et montant des factures · Lien vers le dossier de location DossierFacile · Adresse IP",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-24T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "a78705041868",
-   "title": "🟢 Paru Vendu",
-   "url": "https://bonjourlafuite.eu.org/#Paru%20Vendu-2026-11-24",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique des actions",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-24T00:00:00Z",
    "image": null
   }
  ]
