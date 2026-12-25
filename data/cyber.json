@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-24T19:07:04Z",
+ "updated": "2026-12-25T15:57:22Z",
  "articles": [
+  {
+   "id": "179c2b692d23",
+   "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-en-serie-a-noel-de-la-place-beauvau-a-suez-et-totalenergies",
+   "summary": "Deux enquêtes judiciaires ouvertes après des attaques contre un système du ministère de l'Intérieur et le télépaiement des amendes, au moins 24 portails clients suspendus chez Suez, des données personnelles touchées à Lyon, à Dijon et à…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-25T15:27:38Z",
+   "image": "https://cdn.overlord.media/cyberattaques_noel_clavier_rouge_code_vert_4e9ad1f005.jpg"
+  },
   {
    "id": "3c227952aeeb",
    "title": "Amendes.gouv.fr : un pirate revendique la fuite de 2,7 millions d'amendes et de données bancaires",
