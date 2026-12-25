@@ -1,6 +1,6 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-25T14:58:20Z",
+ "updated": "2026-12-25T20:54:30Z",
  "articles": [
   {
    "id": "4f3ec8099aba",
@@ -179,17 +179,6 @@
    "source": "proxmox-annonces",
    "category": "hyperviseur",
    "published": "2026-12-02T14:03:53Z",
-   "image": ""
-  },
-  {
-   "id": "28488177ec7d",
-   "title": "VMware vDefend Is Now Available with VMware vSphere Foundation",
-   "url": "https://blogs.vmware.com/security/2026/11/vmware-vdefend-is-now-available-with-vmware-vsphere-foundation.html",
-   "summary": "VMware vDefend is now available with VMware vSphere Foundation (VVF). Until now, VMware vDefend security capabilities, such as lateral segmentation and Advanced Threat Prevention (ATP), were available only on VMware Cloud Foundation (VCF)…",
-   "author": "Soumen Chatterjee",
-   "source": "vmware-security",
-   "category": "hyperviseur",
-   "published": "2026-11-25T20:22:44Z",
    "image": ""
   }
  ]
