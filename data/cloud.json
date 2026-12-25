@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-24T17:56:10Z",
+ "updated": "2026-12-25T22:52:53Z",
  "articles": [
   {
    "id": "2ac167fa4469",
@@ -363,17 +363,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-11-25T23:14:20Z",
-   "image": ""
-  },
-  {
-   "id": "c491591af03d",
-   "title": "Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
-   "url": "https://azure.microsoft.com/updates?id=568586",
-   "summary": "Support for Java 8, 11 and 17 on Azure Functions is ending on September 1, 2027. Your apps that are hosted on Azure Functions will continue to run, but security updates will no longer be available, and we’ll no longer provide customer…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-11-25T21:53:30Z",
    "image": ""
   }
  ]
