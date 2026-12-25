@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:26:13Z",
+ "updated": "2026-12-25T14:58:20Z",
  "retention_days": 30,
  "categories": [
   {
@@ -35,7 +35,7 @@
   {
    "id": "hyperviseur",
    "label": "Hyperviseur",
-   "count": 18
+   "count": 17
   },
   {
    "id": "cloud",
