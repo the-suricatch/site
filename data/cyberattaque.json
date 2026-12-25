@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-24T17:03:02Z",
+ "updated": "2026-12-25T01:26:13Z",
  "articles": [
   {
    "id": "1d3d57e5fd2e",
@@ -1727,28 +1727,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-26T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "7ded07fe7ce0",
-   "title": "🟢 Olympique Lyonnais",
-   "url": "https://bonjourlafuite.eu.org/#Olympique%20Lyonnais-2026-11-25",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Identifiant billeterie · Consentements",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-25T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "d580f21eba0c",
-   "title": "🟢 Backloggd",
-   "url": "https://bonjourlafuite.eu.org/#Backloggd-2026-11-25",
-   "summary": "Login · Mot de passe haché · Adresse email · Adresse IP · Date de création et de confirmation du compte",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-25T00:00:00Z",
    "image": null
   }
  ]

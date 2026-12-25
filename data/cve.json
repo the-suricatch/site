@@ -1,6 +1,6 @@
 {
  "category": "cve",
- "updated": "2026-12-24T15:04:30Z",
+ "updated": "2026-12-25T01:26:13Z",
  "articles": [
   {
    "id": "782ac8561958",
@@ -1064,17 +1064,6 @@
    "published": "2026-12-02T00:00:00Z",
    "image": "",
    "alert_open": true
-  },
-  {
-   "id": "7ddd96786850",
-   "title": "Multiples vulnérabilités dans les produits VMware (25 novembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1622/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits VMware. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
-   "author": "",
-   "source": "cert-fr-avis",
-   "category": "cve",
-   "published": "2026-11-25T00:00:00Z",
-   "image": ""
   }
  ]
 }
