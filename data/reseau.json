@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-23T19:12:52Z",
+ "updated": "2026-12-25T19:02:57Z",
  "articles": [
   {
    "id": "c1ca686b2a41",
@@ -358,17 +358,6 @@
    "source": "azure-updates",
    "category": "reseau",
    "published": "2026-11-30T19:57:41Z",
-   "image": ""
-  },
-  {
-   "id": "3151e3a60c00",
-   "title": "Cisco UCS and UCS-Based Appliances UEFI Shell Secure Boot Bypass Vulnerability",
-   "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-ucs-uefi-sb-bypass-eb6xC5GW?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20UCS%20and%20UCS-Based%20Appliances%20UEFI%20Shell%20Secure%20Boot%20Bypass%20Vulnerability%26vs_k=1",
-   "summary": "A vulnerability in the Unified Extensible Firmware Interface (UEFI) Shell implementation of Cisco UCS Servers and UCS-based appliances could allow an authenticated attacker with valid credentials for a user account with the role of user or…",
-   "author": "",
-   "source": "cisco-psirt",
-   "category": "reseau",
-   "published": "2026-11-25T18:29:45Z",
    "image": ""
   }
  ]
