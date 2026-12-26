@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-26T20:52:10Z",
+ "updated": "2026-12-26T22:49:41Z",
  "articles": [
+  {
+   "id": "853d6ea5b13f",
+   "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
+   "url": "https://www.it-connect.fr/kali-linux-2026-4-nouveautes/",
+   "summary": "Kali Linux 2026.4 est disponible avec GNOME 51, un menu des applications repensé et cinq nouveaux outils. Voici les nouveautés et la mise à jour à faire.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-26T22:00:00Z",
+   "image": ""
+  },
   {
    "id": "6c89a777b585",
    "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
