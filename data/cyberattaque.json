@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-25T01:26:13Z",
+ "updated": "2026-12-26T01:23:21Z",
  "articles": [
   {
    "id": "1d3d57e5fd2e",
@@ -1694,39 +1694,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-27T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "c25da7c45986",
-   "title": "🟢 Todoist",
-   "url": "https://bonjourlafuite.eu.org/#Todoist-2026-11-26",
-   "summary": "Adresse email · Mot de passe hashé (SHA1, algorithme obsolète) · Date de création des comptes · Token API · Token intégration Slack · Seed, mnemonic, clef privée · Phrase de récupération · Wallet crypto, Bitcoin, Etherum, USDT ·…",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-26T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "ed626cf9adc0",
-   "title": "🟢 Toulouse MEETT",
-   "url": "https://bonjourlafuite.eu.org/#Toulouse%20MEETT-2026-11-26",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Mot de passe (en clair 🤷) · Entreprise · Fonction",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-26T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "0fc083373b16",
-   "title": "🟢 Club Vet",
-   "url": "https://bonjourlafuite.eu.org/#Club%20Vet-2026-11-26",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Inscription à la newsletter · Historique des commandes",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-26T00:00:00Z",
    "image": null
   }
  ]
