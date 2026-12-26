@@ -1,7 +1,21 @@
 {
  "category": "systemes",
- "updated": "2026-12-26T08:57:33Z",
+ "updated": "2026-12-26T20:52:10Z",
  "articles": [
+  {
+   "id": "6c89a777b585",
+   "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+   "url": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+   "summary": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ?",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-26T20:50:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-159651"
+   ]
+  },
   {
    "id": "5a033fe52338",
    "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
