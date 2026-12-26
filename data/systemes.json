@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-24T06:04:29Z",
+ "updated": "2026-12-26T08:57:33Z",
  "articles": [
+  {
+   "id": "5a033fe52338",
+   "title": "Microsoft Patch Tuesday : retour sur 2026, une année exceptionnelle avec 6 498 failles corrigées",
+   "url": "https://www.it-connect.fr/patch-tuesday-bilan-2026/",
+   "summary": "En 2026, Microsoft a corrigé 6 498 failles lors de ses Patch Tuesday, près de six fois plus qu'en 2025. Bilan chiffré, graphiques et prévisions pour 2027.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-26T07:00:00Z",
+   "image": ""
+  },
   {
    "id": "e49833299eb3",
    "title": "Windows XP : Microsoft remixe le fond d’écran Bliss pour Windows 11, avec une version nuit",
