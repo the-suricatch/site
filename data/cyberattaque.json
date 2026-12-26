@@ -1,7 +1,62 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-26T01:23:21Z",
+ "updated": "2026-12-26T11:48:52Z",
  "articles": [
+  {
+   "id": "202501765751",
+   "title": "🟢 Banque Centrale du Luxembourg",
+   "url": "https://bonjourlafuite.eu.org/#Banque%20Centrale%20du%20Luxembourg-2026-12-26",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Données d’identification · Données de commandes de produits numismatiques",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-26T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "bb8ca2c3f00e",
+   "title": "🟢 Hôtel Le Quartier Bercy Square",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%20Le%20Quartier%20Bercy%20Square-2026-12-26",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Informations de réservations",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-26T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "dd9bf0b5d9fd",
+   "title": "🟢 Hôtel Grand Tétras",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%20Grand%20T%C3%A9tras-2026-12-25",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Détails des réservations",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-25T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b9b92b7d2d77",
+   "title": "🟢 L’Essor de la Gendarmerie",
+   "url": "https://bonjourlafuite.eu.org/#L%E2%80%99Essor%20de%20la%20Gendarmerie-2026-12-25",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Informations liées aux abonnements · Mode de réglement",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-25T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "c6c5d479872a",
+   "title": "🟢 Sostrene Grene",
+   "url": "https://bonjourlafuite.eu.org/#Sostrene%20Grene-2026-12-25",
+   "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-25T00:00:00Z",
+   "image": null
+  },
   {
    "id": "1d3d57e5fd2e",
    "title": "🟢 Ankama Shop",
@@ -18,6 +73,28 @@
    "title": "🟢 Heymondo",
    "url": "https://bonjourlafuite.eu.org/#Heymondo-2026-12-24",
    "summary": "Nom, prénom · Adresse email · Numéro de pièce d’identité",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-24T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "0791ddbacab3",
+   "title": "🟠 Agence Nationale de Traitement Automatisé des Infractions (ANTAI)",
+   "url": "https://bonjourlafuite.eu.org/#Agence%20Nationale%20de%20Traitement%20Automatis%C3%A9%20des%20Infractions%20(ANTAI)-2026-12-24",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-24T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "ae1eeec508cf",
+   "title": "🟢 Ville de Lyon",
+   "url": "https://bonjourlafuite.eu.org/#Ville%20de%20Lyon-2026-12-24",
+   "summary": "",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -157,6 +234,17 @@
    "image": null
   },
   {
+   "id": "6e8b780e363f",
+   "title": "🟢 On That Ass",
+   "url": "https://bonjourlafuite.eu.org/#On%20That%20Ass-2026-12-22",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Mot de passe chiffré (🤷)",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-22T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "d996293a2a42",
    "title": "🟢 Sumeria",
    "url": "https://bonjourlafuite.eu.org/#Sumeria-2026-12-21",
@@ -282,6 +370,17 @@
    "title": "🟢 Commission de la carte d’identité des journalistes professionnels",
    "url": "https://bonjourlafuite.eu.org/#Commission%20de%20la%20carte%20d%E2%80%99identit%C3%A9%20des%20journalistes%20professionnels-2026-12-21",
    "summary": "Noms, prénoms, noms d’usage, pseudonymes · Photos · Dates et lieux de naissance · Nationalité · Date de validité du titre de séjour · Adresses postales · Adresses mails · Numéros de téléphone · Date d’entrée dans la profession · Date de…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "98df98d576bd",
+   "title": "🟢 Nexity",
+   "url": "https://bonjourlafuite.eu.org/#Nexity-2026-12-21",
+   "summary": "Adresse email · Login · Mot de passe chiffré (🤷) · Données techniques de connexion · Nom",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -509,6 +608,17 @@
    "image": null
   },
   {
+   "id": "e581121e2ce3",
+   "title": "🟢 Louvre Hotels Group",
+   "url": "https://bonjourlafuite.eu.org/#Louvre%20Hotels%20Group-2026-12-18",
+   "summary": "Nom, prénom · Adresse email · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "f727dc23e8c4",
    "title": "🟢 Akkodis",
    "url": "https://bonjourlafuite.eu.org/#Akkodis-2026-12-17",
@@ -634,6 +744,39 @@
    "title": "🟢 Socialter",
    "url": "https://bonjourlafuite.eu.org/#Socialter-2026-12-17",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Informations relatives aux abonnements · Préférences de contact",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "382f140e11b7",
+   "title": "🟢 Association des Anciens Élèves du Prytanée National Militaire",
+   "url": "https://bonjourlafuite.eu.org/#Association%20des%20Anciens%20%C3%89l%C3%A8ves%20du%20Prytan%C3%A9e%20National%20Militaire-2026-12-17",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Coordonnées bancaires · Documents d’identité",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "7da54211db06",
+   "title": "🟢 DayUse",
+   "url": "https://bonjourlafuite.eu.org/#DayUse-2026-12-17",
+   "summary": "Nom, prénom · Numéro de téléphone · Détail des réservations",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "287105919002",
+   "title": "🟢 Millet",
+   "url": "https://bonjourlafuite.eu.org/#Millet-2026-12-17",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -865,6 +1008,17 @@
    "title": "🟢 Bonsoirs",
    "url": "https://bonjourlafuite.eu.org/#Bonsoirs-2026-12-13",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Détails des commandes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-13T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "f93ac4d9bc2f",
+   "title": "🟢 Nudie Jeans",
+   "url": "https://bonjourlafuite.eu.org/#Nudie%20Jeans-2026-12-13",
+   "summary": "Nom, prénom · Adresse email · Détails des commandes · Produits commandés · Montants",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
