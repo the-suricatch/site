@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-26T22:49:41Z",
+ "updated": "2026-12-27T17:47:41Z",
  "articles": [
+  {
+   "id": "49cb6c0dd340",
+   "title": "Mac M5 : Asahi Linux démarre, mais ne dites pas encore adieu à macOS",
+   "url": "https://www.it-connect.fr/asahi-linux-mac-m5-noyau-linux-7-5/",
+   "summary": "Les Mac M5 arrivent dans le noyau Linux 7.5 grâce à Asahi Linux, et les Mac M3 profitent des VM accélérées. Voici l'essentiel à savoir sur ces nouveautés.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-27T17:16:50Z",
+   "image": ""
+  },
   {
    "id": "853d6ea5b13f",
    "title": "Kali Linux 2026.4 : GNOME 51, cinq nouveaux outils… Découvrez les nouveautés !",
