@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-27T13:57:32Z",
+ "updated": "2026-12-27T16:53:16Z",
  "articles": [
+  {
+   "id": "328dbb27537a",
+   "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
+   "url": "https://www.it-connect.fr/airdrop-faille-zero-click-iphone-cve-2026-114015/",
+   "summary": "Un fichier tel qu'un PDF envoyé par AirDrop pouvait mener à la prise de contrôle d'un iPhone, sans aucun clic. iOS 27.3.1 corrige la faille : patchez.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-27T16:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-114015"
+   ]
+  },
   {
    "id": "c04fc70df744",
    "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
