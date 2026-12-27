@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-24T17:03:02Z",
+ "updated": "2026-12-27T19:00:52Z",
  "articles": [
+  {
+   "id": "a7fa0d51f601",
+   "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",
+   "url": "https://www.it-connect.fr/blood-langage-programmation-opencode/",
+   "summary": "Anomaly, l'équipe derrière OpenCode, lance Blood, un langage système open source proche de Rust. Fonctionnement, outils et limites, voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-27T18:39:00Z",
+   "image": ""
+  },
   {
    "id": "c5d150161cd1",
    "title": "DataEnclave : VAST Data met l’informatique confidentielle au service des fournisseurs de LLM",
