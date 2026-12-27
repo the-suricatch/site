@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-26T08:57:33Z",
+ "updated": "2026-12-27T13:10:42Z",
  "articles": [
+  {
+   "id": "184ff0196f7e",
+   "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
+   "url": "https://www.it-connect.fr/faille-smb-windows-cve-2026-126983/",
+   "summary": "La CVE-2026-126983 permet de falsifier la signature SMB sur Windows 11 et Windows Server. En attendant le correctif, voici comment vous protéger.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-27T12:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-126983"
+   ]
+  },
   {
    "id": "179c2b692d23",
    "title": "Cyberattaques en série à Noël, de la place Beauvau à Suez et TotalEnergies",
