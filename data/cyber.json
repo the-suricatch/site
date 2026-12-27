@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-27T13:10:42Z",
+ "updated": "2026-12-27T13:57:32Z",
  "articles": [
+  {
+   "id": "c04fc70df744",
+   "title": "MongoDB (CVE-2026-155101) : cette faille critique permet de changer le mot de passe de l’administrateur",
+   "url": "https://www.it-connect.fr/faille-mongodb-ops-manager-cve-2026-155101/",
+   "summary": "Une faille critique dans MongoDB Ops Manager (CVE-2026-155101) permet de changer le mot de passe de l'administrateur. Voici les versions à installer.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-27T13:28:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-155101"
+   ]
+  },
   {
    "id": "184ff0196f7e",
    "title": "Faille SMB dans Windows (CVE-2026-126983) : pas encore de correctif, voici comment vous protéger",
