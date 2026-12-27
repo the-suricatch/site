@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-26T11:48:52Z",
+ "updated": "2026-12-27T01:23:10Z",
  "articles": [
   {
    "id": "202501765751",
@@ -1826,28 +1826,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-28T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "72357f322660",
-   "title": "🟢 Change Vivienne",
-   "url": "https://bonjourlafuite.eu.org/#Change%20Vivienne-2026-11-27",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Factures",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-27T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "b506dd68e569",
-   "title": "🟢 Électro Dépôt",
-   "url": "https://bonjourlafuite.eu.org/#%C3%89lectro%20D%C3%A9p%C3%B4t-2026-11-27",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Détails de commande · Information de paiement · 4 derniers chiffres de la carte bancaire · Date d’expiration de la carte bancaire · Numéro et code…",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-27T00:00:00Z",
    "image": null
   }
  ]
