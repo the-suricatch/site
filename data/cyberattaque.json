@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-27T01:23:10Z",
+ "updated": "2026-12-27T15:50:57Z",
  "articles": [
   {
    "id": "202501765751",
@@ -388,6 +388,17 @@
    "image": null
   },
   {
+   "id": "c32ccb037283",
+   "title": "🟢 Commission de la carte d'identité des journalistes professionnels",
+   "url": "https://bonjourlafuite.eu.org/#Commission%20de%20la%20carte%20d'identit%C3%A9%20des%20journalistes%20professionnels-2026-12-21",
+   "summary": "Noms, prénoms, noms d'usage, pseudonymes · Photos · Dates et lieux de naissance · Nationalité · Date de validité du titre de séjour · Adresses postales · Adresses mails · Numéros de téléphone · Date d'entrée dans la profession · Date de…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "11de43c12fa6",
    "title": "🟢 Itch.io",
    "url": "https://bonjourlafuite.eu.org/#Itch.io-2026-12-20",
@@ -612,6 +623,17 @@
    "title": "🟢 Louvre Hotels Group",
    "url": "https://bonjourlafuite.eu.org/#Louvre%20Hotels%20Group-2026-12-18",
    "summary": "Nom, prénom · Adresse email · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "7133d90ab6cc",
+   "title": "🟢 L'Humanité",
+   "url": "https://bonjourlafuite.eu.org/#L'Humanit%C3%A9-2026-12-18",
+   "summary": "Gestion des abonnements · Données de facturation",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -887,6 +909,17 @@
    "title": "🟢 AlwaysData",
    "url": "https://bonjourlafuite.eu.org/#AlwaysData-2026-12-15",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · IBAN · Accès aux serveurs",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-15T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "d6d94f2abd52",
+   "title": "🟢 Sensilab",
+   "url": "https://bonjourlafuite.eu.org/#Sensilab-2026-12-15",
+   "summary": "Nom, prénom · Adresse email · Détails des commandes · numéro de téléphone",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -1503,6 +1536,17 @@
    "title": "🟢 Mont-Blanc Natural Resort",
    "url": "https://bonjourlafuite.eu.org/#Mont-Blanc%20Natural%20Resort-2026-12-02",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Informations de commandes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-02T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "008d2987963c",
+   "title": "🟢 Espace Produits Bio",
+   "url": "https://bonjourlafuite.eu.org/#Espace%20Produits%20Bio-2026-12-02",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique des commandes",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
