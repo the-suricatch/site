@@ -1,7 +1,18 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-28T15:06:26Z",
+ "updated": "2026-12-28T17:08:34Z",
  "articles": [
+  {
+   "id": "7fe86f5ebfbf",
+   "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",
+   "url": "https://www.it-connect.fr/tuto-proxmox-backup-server/",
+   "summary": "Tutoriel complet Proxmox Backup Server : installez PBS en LXC ou sur Debian, connectez Proxmox VE, chiffrez vos sauvegardes et testez la restauration.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "hyperviseur",
+   "published": "2026-12-28T17:00:00Z",
+   "image": ""
+  },
   {
    "id": "e0aabe62d96a",
    "title": "CachyOS Server Edition est disponible : des images prêtes à l’emploi pour Proxmox et le cloud",

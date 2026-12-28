@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-25T23:48:57Z",
+ "updated": "2026-12-28T17:08:34Z",
  "articles": [
+  {
+   "id": "6ea94ea0b7ff",
+   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cloud",
+   "published": "2026-12-28T15:36:00Z",
+   "image": ""
+  },
   {
    "id": "2ac167fa4469",
    "title": "Microsoft Edge pourra synchroniser vos mots de passe avec Copilot à partir de janvier 2027",

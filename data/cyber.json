@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-28T16:05:01Z",
+ "updated": "2026-12-28T17:08:34Z",
  "articles": [
+  {
+   "id": "3ed441e31391",
+   "title": "Avantages Jeunes : 1,8 million de fiches revendiquées",
+   "url": "https://www.zataz.com/avantages-jeunes-18-million-de-fiches-revendiquees/",
+   "summary": "Avantages Jeunes : un pirate revendique 1,8 million de fiches contenant notamment des données de mineurs. Cet article Avantages Jeunes : 1,8 million de fiches revendiquées est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-28T17:02:42Z",
+   "image": "https://www.zataz.com/wp-content/uploads/jeunes_fuite_leak.jpg"
+  },
+  {
+   "id": "e1dd47e58fe9",
+   "title": "Wasp : un nouveau groupe de rançonneurs entre en scène",
+   "url": "https://www.zataz.com/wasp-un-nouveau-groupe-de-ranconneurs-entre-en-scene/",
+   "summary": "Wasp, nouveau groupe de rançonneurs, revendique 17 victimes, dont Lausanne, Waterloo et la société XEFI. Cet article Wasp : un nouveau groupe de rançonneurs entre en scène est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-28T16:45:14Z",
+   "image": "https://www.zataz.com/wp-content/uploads/wasp.jpg"
+  },
   {
    "id": "2ff4b01b1f6b",
    "title": "Coinbase piraté, 45 millions de données à vendre",
@@ -12,17 +34,6 @@
    "category": "cyber",
    "published": "2026-12-28T15:58:04Z",
    "image": "https://www.zataz.com/wp-content/uploads/coinbase-binance.jpg"
-  },
-  {
-   "id": "6ea94ea0b7ff",
-   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
-   "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
-   "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-28T15:36:00Z",
-   "image": ""
   },
   {
    "id": "27ebff208722",
