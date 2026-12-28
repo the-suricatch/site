@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-28T07:52:54Z",
+ "updated": "2026-12-28T11:08:35Z",
  "articles": [
+  {
+   "id": "c334b1d174f2",
+   "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/semi-conducteurs-donald-trump-s-apprete-a-renforcer-les-restrictions-americaines-sur-les-exportations-de-puces-vers-la-chine",
+   "summary": "Le président américain Donald Trump a annoncé son intention de promulguer une nouvelle législation visant à limiter l'accès de la Chine aux semi-conducteurs les plus avancés dédiés à l'intelligence artificielle.",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-28T10:33:47Z",
+   "image": "https://cdn.overlord.media/images_4_d75f18cc16.jpeg"
+  },
+  {
+   "id": "b62c77b23f5c",
+   "title": "Adminer : cette faille critique permet d’exécuter du code depuis la page de connexion",
+   "url": "https://www.it-connect.fr/faille-critique-adminer-6-3-4/",
+   "summary": "Une faille critique d'Adminer permet d'exécuter du code sur un serveur web, sans mot de passe. PHP, Docker, Debian : voici comment vous protéger.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-28T10:00:00Z",
+   "image": ""
+  },
   {
    "id": "328dbb27537a",
    "title": "Cette faille corrigée par iOS 27.3.1 permettait de pirater un iPhone via AirDrop",
