@@ -1,7 +1,21 @@
 {
  "category": "cve",
- "updated": "2026-12-25T01:26:13Z",
+ "updated": "2026-12-28T07:52:54Z",
  "articles": [
+  {
+   "id": "409059f55ad6",
+   "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
+   "url": "https://www.it-connect.fr/faille-authentik-cve-2026-160086/",
+   "summary": "Une faille critique dans authentik (CVE-2026-160086) permet d'accéder à une application protégée, sans compte. Voici les versions à installer.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cve",
+   "published": "2026-12-28T05:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-160086"
+   ]
+  },
   {
    "id": "782ac8561958",
    "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
