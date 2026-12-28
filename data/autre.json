@@ -1,7 +1,18 @@
 {
  "category": "autre",
- "updated": "2026-12-24T11:58:45Z",
+ "updated": "2026-12-28T17:58:16Z",
  "articles": [
+  {
+   "id": "a6985804ab22",
+   "title": "2026, l'année des véritables débuts de l'inférence locale",
+   "url": "https://www.lemagit.fr/tribune/2026-lannee-des-veritables-debuts-de-linference-locale",
+   "summary": "L'IA générative pour tous, sur le terminal, sans Cloud ? Depuis le printemps, ce n'est plus un rêve lointain réservé aux bourses les mieux remplies. Et le phénomène ne fait que s'accélérer.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-28T12:17:00Z",
+   "image": ""
+  },
   {
    "id": "96b19c07d96c",
    "title": "2027 : la SaaSpocalypse s’éloigne pour les éditeurs",

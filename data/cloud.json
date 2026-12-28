@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-28T17:08:34Z",
+ "updated": "2026-12-28T17:58:16Z",
  "articles": [
+  {
+   "id": "93a38e838dc9",
+   "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+   "url": "https://azure.microsoft.com/updates?id=583246",
+   "summary": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for…",
+   "author": "",
+   "source": "azure-updates",
+   "category": "cloud",
+   "published": "2026-12-28T16:59:02Z",
+   "image": ""
+  },
   {
    "id": "6ea94ea0b7ff",
    "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
