@@ -1,6 +1,6 @@
 {
  "category": "cve",
- "updated": "2026-12-28T07:52:54Z",
+ "updated": "2026-12-28T16:05:01Z",
  "articles": [
   {
    "id": "409059f55ad6",
@@ -15,6 +15,39 @@
    "cves": [
     "CVE-2026-160086"
    ]
+  },
+  {
+   "id": "927b4cfd262a",
+   "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-28T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "3f407ee79372",
+   "title": "Vulnérabilité dans HestiaCP (28 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1755/",
+   "summary": "Une vulnérabilité a été découverte dans HestiaCP. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-28T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "1b1bfd8b2cda",
+   "title": "Multiples vulnérabilités dans easypanel (28 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1756/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans easypanel. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-28T00:00:00Z",
+   "image": ""
   },
   {
    "id": "782ac8561958",

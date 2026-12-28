@@ -1,17 +1,50 @@
 {
  "category": "cyber",
- "updated": "2026-12-28T15:06:26Z",
+ "updated": "2026-12-28T16:05:01Z",
  "articles": [
   {
-   "id": "7c62afa378b2",
-   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
-   "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les…",
-   "author": "Mohamed Ali Souissi",
+   "id": "2ff4b01b1f6b",
+   "title": "Coinbase piraté, 45 millions de données à vendre",
+   "url": "https://www.zataz.com/coinbase-pirate-45-millions-de-donnees-a-vendre/",
+   "summary": "Coinbase piraté à Noël. ZATAZ découvre la vente de 109 millions de données revendiquées de Coinbase et Binance. Cet article Coinbase piraté, 45 millions de données à vendre est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-28T15:58:04Z",
+   "image": "https://www.zataz.com/wp-content/uploads/coinbase-binance.jpg"
+  },
+  {
+   "id": "6ea94ea0b7ff",
+   "title": "Microsoft Teams : vous pouvez enfin choisir les extensions de fichiers à bloquer",
+   "url": "https://www.it-connect.fr/microsoft-teams-extensions-fichiers-bloquees/",
+   "summary": "Microsoft Teams laisse enfin les administrateurs choisir les extensions de fichiers à bloquer dans les messages. Voici ce qu'il faut savoir avant d'y toucher.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-28T15:36:00Z",
+   "image": ""
+  },
+  {
+   "id": "27ebff208722",
+   "title": "Cyberattaque : les aéroports de la Côte d’Azur touchés",
+   "url": "https://www.zataz.com/cyberattaque-les-aeroports-de-la-cote-dazur-touches/",
+   "summary": "Cyberattaque contre Isoskèle : Aéroports de la Côte d’Azur confirme une violation de données personnelles de clients. Cet article Cyberattaque : les aéroports de la Côte d’Azur touchés est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-28T15:28:00Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Nice_aeroport.jpg"
+  },
+  {
+   "id": "18cd40e8e78e",
+   "title": "XEFI visé par le groupe de hackers WASP, qui menace de publier des données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/xefi-vise-par-le-groupe-de-hackers-wasp-qui-menace-de-publier-des-donnees",
+   "summary": "Le prestataire informatique français XEFI fait l'objet d'une revendication de cyberattaque par un nouveau groupe cybercriminel baptisé WASP. La société XEFI Grand Lyon SAS figure sur son site de divulgation de données, avec un compte à…",
+   "author": "Louise Costa",
    "source": "lmi-securite",
    "category": "cyber",
-   "published": "2026-12-28T14:32:02Z",
-   "image": "https://cdn.overlord.media/papercut_ng_tableau_de_bord_administration_90bf8d8c37.png"
+   "published": "2026-12-28T15:18:04Z",
+   "image": "https://cdn.overlord.media/images_6_f6e6524972.jpeg"
   },
   {
    "id": "bb96711a6c9c",

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28T15:06:26Z",
+ "updated": "2026-12-28T16:05:01Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 91
+   "count": 94
   },
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 112
+   "count": 115
   },
   {
    "id": "cyberattaque",
@@ -45,7 +45,7 @@
   {
    "id": "ia",
    "label": "IA",
-   "count": 42
+   "count": 43
   },
   {
    "id": "autre",
