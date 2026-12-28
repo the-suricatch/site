@@ -1,7 +1,62 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-28T01:31:43Z",
+ "updated": "2026-12-28T13:28:20Z",
  "articles": [
+  {
+   "id": "6eaaabc75f94",
+   "title": "🟢 Grand hôtel Abbatiale Bénobet",
+   "url": "https://bonjourlafuite.eu.org/#Grand%20h%C3%B4tel%20Abbatiale%20B%C3%A9nobet-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "e815d556d8b7",
+   "title": "🟢 Hôtel littéraire Gustave Flaubert",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%20litt%C3%A9raire%20Gustave%20Flaubert-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "89ead07e8c27",
+   "title": "🟢 Hôtel Pashmina",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%20Pashmina-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "5dad8a8d801d",
+   "title": "🟢 Les Jours",
+   "url": "https://bonjourlafuite.eu.org/#Les%20Jours-2026-12-28",
+   "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "ed1c88050086",
+   "title": "🟢 Union sportive de Sartrouville",
+   "url": "https://bonjourlafuite.eu.org/#Union%20sportive%20de%20Sartrouville-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Date de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
   {
    "id": "202501765751",
    "title": "🟢 Banque Centrale du Luxembourg",
@@ -641,6 +696,17 @@
    "image": null
   },
   {
+   "id": "54d740999f8b",
+   "title": "🟢 Mr Bricolage",
+   "url": "https://bonjourlafuite.eu.org/#Mr%20Bricolage-2026-12-18",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique d’achats · Numéro de carte de fidélité · Date de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-18T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "f727dc23e8c4",
    "title": "🟢 Akkodis",
    "url": "https://bonjourlafuite.eu.org/#Akkodis-2026-12-17",
@@ -799,6 +865,17 @@
    "title": "🟢 Millet",
    "url": "https://bonjourlafuite.eu.org/#Millet-2026-12-17",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-17T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b1c8454b2d22",
+   "title": "🟢 La Déferlante",
+   "url": "https://bonjourlafuite.eu.org/#La%20D%C3%A9ferlante-2026-12-17",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Informations d’abonnement · Quatre derniers chiffres du numéro de carte bancaire · Date d’expiration de carte bancaire",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
