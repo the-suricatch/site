@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:57:34Z",
+ "updated": "2026-12-28T21:54:51Z",
  "retention_days": 30,
  "categories": [
   {
@@ -45,7 +45,7 @@
   {
    "id": "ia",
    "label": "IA",
-   "count": 43
+   "count": 44
   },
   {
    "id": "autre",
