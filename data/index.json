@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T17:58:16Z",
+ "updated": "2026-12-28T20:57:34Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 94
+   "count": 95
   },
   {
    "id": "cyber",

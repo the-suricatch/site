@@ -1,7 +1,24 @@
 {
  "category": "cve",
- "updated": "2026-12-28T16:05:01Z",
+ "updated": "2026-12-28T20:57:34Z",
  "articles": [
+  {
+   "id": "538006770148",
+   "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability · CVE-2026-152654 SonicWall…",
+   "author": "CISA",
+   "source": "cisa-advisories",
+   "category": "cve",
+   "published": "2026-12-28T12:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-139968",
+    "CVE-2026-152654",
+    "CVE-2026-155261"
+   ],
+   "group": "538006770148"
+  },
   {
    "id": "409059f55ad6",
    "title": "authentik (CVE-2026-160086) : des exploits circulent, avez-vous installé le correctif de novembre ?",
@@ -199,7 +216,8 @@
    "cves": [
     "CVE-2026-152654"
    ],
-   "alert_open": true
+   "alert_open": true,
+   "group": "538006770148"
   },
   {
    "id": "f1e1b1ed1067",
