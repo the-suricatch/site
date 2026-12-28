@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-27T15:50:57Z",
+ "updated": "2026-12-28T01:31:43Z",
  "articles": [
   {
    "id": "202501765751",
@@ -1837,39 +1837,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-29T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "0e893cacf868",
-   "title": "🟢 Frichti",
-   "url": "https://bonjourlafuite.eu.org/#Frichti-2026-11-28",
-   "summary": "Données de compte · Historique des commandes",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-28T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "b9869b77ba2a",
-   "title": "🟢 CominGaïa",
-   "url": "https://bonjourlafuite.eu.org/#CominGa%C3%AFa-2026-11-28",
-   "summary": "Facture · Nom, prénom · Adresse postale · Détails et montant des prestations",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-28T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "6d0b0d9a504a",
-   "title": "🟢 Bébé9",
-   "url": "https://bonjourlafuite.eu.org/#B%C3%A9b%C3%A99-2026-11-28",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance des enfants · Informations relatives aux achats",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-28T00:00:00Z",
    "image": null
   }
  ]
