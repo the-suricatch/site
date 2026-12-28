@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-27T19:00:52Z",
+ "updated": "2026-12-28T15:06:26Z",
  "articles": [
+  {
+   "id": "ceb31865df5c",
+   "title": "SecNumCloud : France 2030 met 75 million€ pour développer les services d’IA « de confiance »",
+   "url": "https://www.lemagit.fr/actualites/366656165/SecNumCloud-France-2030-met-75-millions-pour-developper-les-services-dIA",
+   "summary": "OVHcloud, Cloud Temple et Scaleway sont les trois lauréats de l’appel à projets qui doit renforcer l’offre souveraine « de confiance » dans l’analytique, le Big Data, l’IAM, la cybersécurité et bien sûr l’IA.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-28T08:55:00Z",
+   "image": ""
+  },
   {
    "id": "a7fa0d51f601",
    "title": "Les créateurs d’OpenCode lancent Blood, un langage de programmation à l’heure des agents IA",

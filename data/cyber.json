@@ -1,7 +1,40 @@
 {
  "category": "cyber",
- "updated": "2026-12-28T11:08:35Z",
+ "updated": "2026-12-28T15:06:26Z",
  "articles": [
+  {
+   "id": "7c62afa378b2",
+   "title": "PaperCut NG et MF : des attaques assistées par IA exploitent plusieurs failles",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/papercut-ng-et-mf-des-attaques-assistees-par-ia-exploitent-plusieurs-failles",
+   "summary": "Des attaquants exploitent en chaîne plusieurs vulnérabilités des serveurs de gestion d'impression PaperCut NG et MF avec l'aide de l'IA, selon l'éditeur. Celui-ci indique avoir été alerté par des spécialistes du renseignement sur les…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-28T14:32:02Z",
+   "image": "https://cdn.overlord.media/papercut_ng_tableau_de_bord_administration_90bf8d8c37.png"
+  },
+  {
+   "id": "bb96711a6c9c",
+   "title": "WhatsApp renforce son chiffrement avec une protection contre les futures attaques quantiques",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-renforce-son-chiffrement-avec-une-protection-contre-les-futures-attaques-quantiques",
+   "summary": "L'objectif est de protéger les échanges contre les futures capacités de déchiffrement des ordinateurs quantiques, mais aussi contre les attaques dites « collecter maintenant, déchiffrer plus tard ».",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-28T14:27:14Z",
+   "image": "https://cdn.overlord.media/images_5_309ef3a4ba.jpeg"
+  },
+  {
+   "id": "3163490981be",
+   "title": "Cyberattaques de Noël : les accès aux SI et les prestataires en première ligne",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-de-noel-les-acces-aux-si-et-les-prestataires-en-premiere-ligne",
+   "summary": "Intrusion dans des environnements cloud de Mistral AI, données clients exposées chez les prestataires de La Poste Mobile et Nexity : les cyberattaques révélées autour de Noël, en France et à l'étranger, soulignent les risques liés à…",
+   "author": "La rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-28T14:12:00Z",
+   "image": "https://cdn.overlord.media/pexels_ann_hannes_45017_38486957_3604771878.jpg"
+  },
   {
    "id": "c334b1d174f2",
    "title": "Semi-conducteurs : Donald Trump s'apprête à renforcer les restrictions américaines sur les exportations de puces vers la Chine",
