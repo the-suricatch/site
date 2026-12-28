@@ -1,7 +1,21 @@
 {
  "category": "cve",
- "updated": "2026-12-28T20:57:34Z",
+ "updated": "2026-12-28T23:55:38Z",
  "articles": [
+  {
+   "id": "fc1891c62632",
+   "title": "Vim : un simple fichier texte peut exécuter des commandes à votre insu (CVE-2026-160591)",
+   "url": "https://www.it-connect.fr/vim-faille-cve-2026-160591-fichier-texte/",
+   "summary": "Une faille dans Vim (CVE-2026-160591) permet à un simple fichier texte d'exécuter des commandes. Debian, Ubuntu, RHEL : voici comment vous protéger.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cve",
+   "published": "2026-12-28T22:18:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-160591"
+   ]
+  },
   {
    "id": "538006770148",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
