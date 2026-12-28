@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-28T21:54:51Z",
+ "updated": "2026-12-28T22:57:14Z",
  "articles": [
+  {
+   "id": "171090136670",
+   "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",
+   "url": "https://www.it-connect.fr/claude-desktop-umber-finch-module-cache/",
+   "summary": "Umber Finch, un module chiffré de Claude Desktop, pouvait inspecter votre ordinateur. Anthropic l'a retiré de son application : voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-28T22:54:00Z",
+   "image": ""
+  },
   {
    "id": "0ea3d7af3a8f",
    "title": "Cyberattaque chez Mistral AI : le code et les secrets d’utilisateurs de Vibe potentiellement exposés",
