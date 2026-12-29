@@ -1,7 +1,32 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T15:04:41Z",
+ "updated": "2026-12-29T16:04:01Z",
  "articles": [
+  {
+   "id": "26a9d76915e0",
+   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
+   "url": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
+   "summary": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-29T15:16:20Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-90436"
+   ]
+  },
+  {
+   "id": "207b50596908",
+   "title": "Cyberattaques : Bercy et la Grande Loge de France victimes de vols de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-bercy-et-la-grande-loge-de-francevictimes-de-vols-de-donnees",
+   "summary": "Deux organisations françaises ont confirmé des incidents de sécurité à la fin du mois de décembre. Le ministèrede l'Économie a annoncé une intrusion sur le site cadastre.gouv.fr, tandis que la Grande Loge de France a reconnu lepiratage…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-29T14:56:49Z",
+   "image": "https://cdn.overlord.media/images_9_674fe346f2.jpeg"
+  },
   {
    "id": "46d9eb2fd875",
    "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",

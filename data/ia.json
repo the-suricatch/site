@@ -1,6 +1,6 @@
 {
  "category": "ia",
- "updated": "2026-12-29T13:21:28Z",
+ "updated": "2026-12-29T16:04:01Z",
  "articles": [
   {
    "id": "4647261b142c",
@@ -12,6 +12,17 @@
    "category": "ia",
    "published": "2026-12-29T11:32:24Z",
    "image": "https://cdn.overlord.media/Sans_titre_28_decembre_2026_a_15_43_29_4_6a54a63c5e.png"
+  },
+  {
+   "id": "d8d1e05eeb3a",
+   "title": "Développer avec des agents d’IA : sept niveaux de maturité",
+   "url": "https://www.lemagit.fr/conseil/Developper-avec-des-agents-dIA-sept-niveaux-de-maturite",
+   "summary": "De la ligne relue au relais entre agents, développer avec l’IA peut signifier des choses très différentes. C’est ce que rappelle David Gued (Converteo), dans cette chronique qui donne des pistes précieuses pour identifier à quel niveau…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-29T10:04:00Z",
+   "image": ""
   },
   {
    "id": "87baaec30ff4",
