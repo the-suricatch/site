@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-29T11:06:23Z",
+ "updated": "2026-12-29T13:21:28Z",
  "articles": [
+  {
+   "id": "4647261b142c",
+   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
+   "summary": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic affirme avoir expérimenté ce mécanisme pour lutter contre…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-29T11:32:24Z",
+   "image": "https://cdn.overlord.media/Sans_titre_28_decembre_2026_a_15_43_29_4_6a54a63c5e.png"
+  },
   {
    "id": "87baaec30ff4",
    "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",

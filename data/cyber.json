@@ -1,17 +1,28 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T11:58:37Z",
+ "updated": "2026-12-29T13:21:28Z",
  "articles": [
   {
-   "id": "4647261b142c",
-   "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/anthropic-desactive-un-outil-de-surveillance-cache-dansclaude-desktop-apres-sa-decouverte-par-des-developpeurs",
-   "summary": "Un module baptisé Umber Finch, intégré discrètement à Claude Desktop, était capable de collecter de nombreuses informations sur les ordinateurs de certains utilisateurs. Anthropic affirme avoir expérimenté ce mécanisme pour lutter contre…",
-   "author": "Louise Costa",
+   "id": "c4b01e337c73",
+   "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/jeanne-heure-capgemini-invent-la-remediation-devient-l-axe-majeur-de-la-cybersecurite",
+   "summary": "L'accélération des cyberattaques par l'IA conduit des entreprises à envisager la suspension de certaines applications et à revoir leurs processus de remédiation. Dans un entretien accordé au Monde Informatique, Jeanne Heuré…",
+   "author": "Mohamed Ali Souissi",
    "source": "lmi-securite",
    "category": "cyber",
-   "published": "2026-12-29T11:32:24Z",
-   "image": "https://cdn.overlord.media/Sans_titre_28_decembre_2026_a_15_43_29_4_6a54a63c5e.png"
+   "published": "2026-12-29T12:10:15Z",
+   "image": "https://cdn.overlord.media/jeanne_heure_capgemini_invent_cybersecurite_56667c8ad0.png"
+  },
+  {
+   "id": "2c55d4c58d7a",
+   "title": "Cyberattaques bancaires : ZATAZ lance son observatoire",
+   "url": "https://www.zataz.com/cyberattaques-bancaires-zataz-lance-son-observatoire/",
+   "summary": "Découvrez l'observatoire ZATAZ des cyberattaques bancaires, des fuites KYC et des risques pour votre identité numérique. Cet article Cyberattaques bancaires : ZATAZ lance son observatoire est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-29T12:02:00Z",
+   "image": "https://www.zataz.com/wp-content/uploads/observatoire_banque_cyberattaque_zataz.jpg"
   },
   {
    "id": "66b1aa340453",

@@ -1,7 +1,51 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-29T02:06:54Z",
+ "updated": "2026-12-29T13:21:28Z",
  "articles": [
+  {
+   "id": "29b6711f7e0e",
+   "title": "🟢 Hôtel Diva Opéra",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%20Diva%20Op%C3%A9ra-2026-12-29",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "bc5bf432438b",
+   "title": "🟢 Oney Trust",
+   "url": "https://bonjourlafuite.eu.org/#Oney%20Trust-2026-12-29",
+   "summary": "Identitées · Coordonnées · Information de commande · Résultat de l’analyse · Nom, prénom · Adresse email · Fonction · Clefs d’API",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b8ef3694d666",
+   "title": "🟢 Séphora",
+   "url": "https://bonjourlafuite.eu.org/#S%C3%A9phora-2026-12-29",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de carte de fidélité · Date de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "1fb4809c3a3c",
+   "title": "🟢 Service de consultation du plan cadastral",
+   "url": "https://bonjourlafuite.eu.org/#Service%20de%20consultation%20du%20plan%20cadastral-2026-12-29",
+   "summary": "Données cadastrales",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
   {
    "id": "6eaaabc75f94",
    "title": "🟢 Grand hôtel Abbatiale Bénobet",
@@ -51,6 +95,17 @@
    "title": "🟢 Union sportive de Sartrouville",
    "url": "https://bonjourlafuite.eu.org/#Union%20sportive%20de%20Sartrouville-2026-12-28",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Date de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "972f179ffbce",
+   "title": "🟢 LodgeIn",
+   "url": "https://bonjourlafuite.eu.org/#LodgeIn-2026-12-28",
+   "summary": "Nom, prénom · Adresse postale · Adresse e-mail · Numéro de téléphone · Informations de réservation",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -150,6 +205,17 @@
    "title": "🟢 Ville de Lyon",
    "url": "https://bonjourlafuite.eu.org/#Ville%20de%20Lyon-2026-12-24",
    "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-24T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "d8302f75ab0b",
+   "title": "🟢 Simulassur",
+   "url": "https://bonjourlafuite.eu.org/#Simulassur-2026-12-24",
+   "summary": "Informations d’identité et de contact · Information sur le prêt · IBAN · Questionnaire de souscription",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -454,6 +520,17 @@
    "image": null
   },
   {
+   "id": "5f1a6cab9708",
+   "title": "🟢 Icade Promotion",
+   "url": "https://bonjourlafuite.eu.org/#Icade%20Promotion-2026-12-21",
+   "summary": "Adresse email · Mot de passe chiffré (🤷) · Identifiant · Jetons de session",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "11de43c12fa6",
    "title": "🟢 Itch.io",
    "url": "https://bonjourlafuite.eu.org/#Itch.io-2026-12-20",
@@ -557,6 +634,17 @@
    "title": "🟢 Rolex",
    "url": "https://bonjourlafuite.eu.org/#Rolex-2026-12-19",
    "summary": "Nom, prénom · Adresse postale · Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-19T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "2df4274dc556",
+   "title": "🟢 Alumni Insa Lyon",
+   "url": "https://bonjourlafuite.eu.org/#Alumni%20Insa%20Lyon-2026-12-19",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
