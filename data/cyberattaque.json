@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-28T13:28:20Z",
+ "updated": "2026-12-29T02:06:54Z",
  "articles": [
   {
    "id": "6eaaabc75f94",
@@ -1903,17 +1903,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "3a603ad66f28",
-   "title": "🟢 Murano",
-   "url": "https://bonjourlafuite.eu.org/#Murano-2026-11-29",
-   "summary": "Nom, prénom · Adresse email · Numéro de téléphone",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-29T00:00:00Z",
    "image": null
   }
  ]
