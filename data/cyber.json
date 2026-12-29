@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T13:21:28Z",
+ "updated": "2026-12-29T15:04:41Z",
  "articles": [
+  {
+   "id": "46d9eb2fd875",
+   "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre",
+   "summary": "Selon les chercheurs de Lava, l'exploitation d'une faille zero-day dans le processus d'importation des collections Ansible a exposé des identifiants AWS et des jetons d'accès GitHub. Les entreprises sont invitées à contrôler l'intégrité…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-29T14:45:00Z",
+   "image": "https://cdn.overlord.media/ansible_galaxy_hors_ligne_registre_e9e0c30f1e.png"
+  },
+  {
+   "id": "8c1778d12aea",
+   "title": "Cybersécurité : comment les RSSI s'organisent face à l'accélération des attaques par IA",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-comment-les-rssi-s-organisent-face-a-l-acceleration-des-attaques-par-ia",
+   "summary": "L'accélération des cyberattaques assistées par l'IA impose aux entreprises de raccourcir leurs délais d'intervention et de maintenir leurs capacités de réponse pendant les congés. Dans deux entretiens accordés à LMI, Benoît Grunemwald…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-29T14:00:00Z",
+   "image": "https://cdn.overlord.media/benoit_grunemwald_eset_pascal_baratoux_jamespot_b4c24fe433.png"
+  },
   {
    "id": "c4b01e337c73",
    "title": "Jeanne Heuré (Capgemini Invent) : « La remédiation devient l'axe majeur de la cybersécurité »",

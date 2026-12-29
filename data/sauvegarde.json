@@ -1,11 +1,22 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-24T19:07:04Z",
+ "updated": "2026-12-29T15:04:41Z",
  "articles": [
   {
    "id": "b1bc9a964c9f",
    "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",
    "url": "https://www.veeam.com/blog/small-business-backup-strategy-2.html",
+   "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical…",
+   "author": "Francisca Segovia-Garcia",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-24T19:05:07Z",
+   "image": ""
+  },
+  {
+   "id": "a9ffead7c9e1",
+   "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",
+   "url": "https://www.veeam.com/blog/backup-solutions-for-small-business.html",
    "summary": "Choosing a backup model is the easy part. Defending it to whoever controls the budget is harder, because the questions that matter never appear on a pricing page. Can your connection carry it? Can one person run it? Can you prove critical…",
    "author": "Francisca Segovia-Garcia",
    "source": "veeam-blog",

@@ -1,7 +1,18 @@
 {
  "category": "autre",
- "updated": "2026-12-28T17:58:16Z",
+ "updated": "2026-12-29T15:04:41Z",
  "articles": [
+  {
+   "id": "dab98d630cfd",
+   "title": "Les éditeurs tiennent leurs prix, les ESN plient",
+   "url": "https://www.lemagit.fr/actualites/366656045/Les-editeurs-tiennent-leurs-prix-les-ESN-plient",
+   "summary": "Le dernier Observatoire de Numeum et Xerfi dessine un marché du numérique à deux vitesses. Les éditeurs de logiciels gardent un fort pouvoir de négociation tarifaire, quand les ESN voient leurs marges fondre.",
+   "author": "",
+   "source": "lemagit",
+   "category": "autre",
+   "published": "2026-12-29T09:16:00Z",
+   "image": ""
+  },
   {
    "id": "a6985804ab22",
    "title": "2026, l'année des véritables débuts de l'inférence locale",

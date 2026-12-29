@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-29T13:21:28Z",
+ "updated": "2026-12-29T15:04:41Z",
  "articles": [
   {
    "id": "29b6711f7e0e",
@@ -40,6 +40,28 @@
    "title": "🟢 Service de consultation du plan cadastral",
    "url": "https://bonjourlafuite.eu.org/#Service%20de%20consultation%20du%20plan%20cadastral-2026-12-29",
    "summary": "Données cadastrales",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "f4adcced9867",
+   "title": "🟢 Audiophonics",
+   "url": "https://bonjourlafuite.eu.org/#Audiophonics-2026-12-29",
+   "summary": "Nom, prénom · Adresse email · Adresse postale · Numéro de téléphone · Date d’inscription · Inscription à la newsletter · Information de société · Échanges avec le support · 6 premiers et 4 derniers chiffres de carte bancaire · Date…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "865215695a12",
+   "title": "🟢 Latroupe",
+   "url": "https://bonjourlafuite.eu.org/#Latroupe-2026-12-29",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Autres coordonnées · Données de réservation",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -113,6 +135,17 @@
    "image": null
   },
   {
+   "id": "6f5d894874cb",
+   "title": "🟢 Hôtel 37 Lodge",
+   "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%2037%20Lodge-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "202501765751",
    "title": "🟢 Banque Centrale du Luxembourg",
    "url": "https://bonjourlafuite.eu.org/#Banque%20Centrale%20du%20Luxembourg-2026-12-26",
@@ -161,6 +194,17 @@
    "title": "🟢 Sostrene Grene",
    "url": "https://bonjourlafuite.eu.org/#Sostrene%20Grene-2026-12-25",
    "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-25T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "dfa8c0bcdf94",
+   "title": "🟢 KDDI France",
+   "url": "https://bonjourlafuite.eu.org/#KDDI%20France-2026-12-25",
+   "summary": "Comptes administrateurs · Hyperviseurs · Serveurs de sauvegarde · Mots de passe hashés · Secrets d’authentification · Base de données support · Messages échangés",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
