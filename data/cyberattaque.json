@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-29T15:04:41Z",
+ "updated": "2026-12-29T17:58:19Z",
  "articles": [
   {
    "id": "29b6711f7e0e",
@@ -62,6 +62,50 @@
    "title": "🟢 Latroupe",
    "url": "https://bonjourlafuite.eu.org/#Latroupe-2026-12-29",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Autres coordonnées · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "90910ba26e31",
+   "title": "🟢 Canal+",
+   "url": "https://bonjourlafuite.eu.org/#Canal%2B-2026-12-29",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "bfac6f38f6a5",
+   "title": "🟢 FundingBox",
+   "url": "https://bonjourlafuite.eu.org/#FundingBox-2026-12-29",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date et lieu de naissance · Profil LinkedIn · Participation aux projets · Information sur la portée médiatique · Nationalité · Numéro d’identification fiscal ·…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "5b88884c9f8f",
+   "title": "🟢 Monoprix",
+   "url": "https://bonjourlafuite.eu.org/#Monoprix-2026-12-29",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Information compte de fidélité",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b063dc983d2d",
+   "title": "🟢 Virtual Regatta",
+   "url": "https://bonjourlafuite.eu.org/#Virtual%C2%A0Regatta-2026-12-29",
+   "summary": "Adresse email · Pseudo · Mot de passe haché · Pays · Historique d’achat · Nom · Date de naissance · Genre · Numéro de téléphone · Adresse postale · Position approximative · Message privé",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

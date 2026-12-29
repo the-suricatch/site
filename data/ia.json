@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-29T16:04:01Z",
+ "updated": "2026-12-29T17:58:19Z",
  "articles": [
+  {
+   "id": "b41e11773532",
+   "title": "Google confirme le vol de code de deux modèles Gemini 4",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-29T16:07:58Z",
+   "image": "https://cdn.overlord.media/google_gemini_4_hydrogen_carbon_vol_code_de3020009f.png"
+  },
   {
    "id": "4647261b142c",
    "title": "Anthropic désactive un outil de surveillance caché dansClaude Desktop après sa découverte par des développeurs",
