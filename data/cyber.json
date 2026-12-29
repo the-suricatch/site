@@ -1,20 +1,17 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T16:04:01Z",
+ "updated": "2026-12-29T17:05:10Z",
  "articles": [
   {
-   "id": "26a9d76915e0",
-   "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
-   "url": "https://www.it-connect.fr/citrix-endpoint-management-cyberattaque-cve-2026-90436/",
-   "summary": "Un pirate a volé des données de clients dans Citrix Endpoint Management le 24 décembre 2026. Identifiants, certificats : voici les secrets à renouveler.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
+   "id": "b41e11773532",
+   "title": "Google confirme le vol de code de deux modèles Gemini 4",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4",
+   "summary": "Un attaquant a compromis un environnement cloud de test de Google et exfiltré du code de Gemini 4 Hydrogen et Carbon. L’incident implique un élément d’authentification d’un salarié. Le fournisseur américain ne précise pas si les poids des…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
    "category": "cyber",
-   "published": "2026-12-29T15:16:20Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-90436"
-   ]
+   "published": "2026-12-29T16:07:58Z",
+   "image": "https://cdn.overlord.media/google_gemini_4_hydrogen_carbon_vol_code_de3020009f.png"
   },
   {
    "id": "207b50596908",
