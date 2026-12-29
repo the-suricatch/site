@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-28T22:57:14Z",
+ "updated": "2026-12-29T08:20:44Z",
  "articles": [
+  {
+   "id": "6b10c4001e69",
+   "title": "Satya Nadella appelle à traiter les agents IA comme des risques internes",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/satya-nadella-appelle-a-traiter-les-agents-ia-comme-des-risques-internes",
+   "summary": "Le PDG de Microsoft préconise de dissocier les capacités des agents d'intelligence artificielle de leurs droits d'action sur les systèmes informatiques. Il plaide également pour une évaluation de l'IA fondée sur ses bénéfices concrets…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-29T08:06:34Z",
+   "image": "https://cdn.overlord.media/satya_nadella_pdg_microsoft_agents_ia_3db5eefdf6.png"
+  },
   {
    "id": "171090136670",
    "title": "Claude Desktop cachait un module capable de scanner votre PC, Anthropic le retire",

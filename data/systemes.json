@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-28T09:23:11Z",
+ "updated": "2026-12-29T08:20:44Z",
  "articles": [
+  {
+   "id": "83a953cb3370",
+   "title": "Ubuntu : supprimer la pop-up « Problème logiciel détecté » et désactiver Apport",
+   "url": "https://www.it-connect.fr/supprimer-pop-up-probleme-logiciel-a-ete-detecte-apport-ubuntu/",
+   "summary": "Comment faire disparaître la pop-up \"Un problème logiciel a été détecté\" qui s'affiche au démarrage d'Ubuntu ? Et quel est le rôle du programme Apport ?",
+   "author": "Mickael Dorigny",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-29T08:00:00Z",
+   "image": ""
+  },
   {
    "id": "0ded8d45491a",
    "title": "Calendrier de l’Avent 2026 : le récap’ des 24 outils open source à découvrir",
