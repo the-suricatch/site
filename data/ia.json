@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-29T17:58:19Z",
+ "updated": "2026-12-29T19:15:22Z",
  "articles": [
+  {
+   "id": "5128db13d347",
+   "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",
+   "url": "https://www.zataz.com/google-du-code-de-gemini-derobe-lors-dune-cyberattaque/",
+   "summary": "Google révèle une cyberattaque ayant permis le vol de code de 2 modèles Gemini depuis un environnement tests. Cet article Gemini : du code de Google dérobé lors d’une cyberattaque est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "ia",
+   "published": "2026-12-29T18:39:22Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Gemini_hack.jpg"
+  },
   {
    "id": "b41e11773532",
    "title": "Google confirme le vol de code de deux modèles Gemini 4",

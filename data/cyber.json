@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T17:58:19Z",
+ "updated": "2026-12-29T19:15:22Z",
  "articles": [
+  {
+   "id": "f07f4e6338cd",
+   "title": "France Alumni victime d’un vol de données personnelles",
+   "url": "https://www.zataz.com/france-alumni-victime-dun-vol-de-donnees-personnelles/",
+   "summary": "France Alumni victime d’une cyberattaque : des données personnelles et des mots de passe ont été compromis. Cet article France Alumni victime d’un vol de données personnelles est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-29T18:29:52Z",
+   "image": "https://www.zataz.com/wp-content/uploads/alerte_alumni.png"
+  },
   {
    "id": "5af09f9e66b9",
    "title": "Akatsuki Cyber Team : dans les coulisses d’un pirate",

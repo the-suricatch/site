@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-29T16:04:01Z",
+ "updated": "2026-12-29T19:15:22Z",
  "articles": [
+  {
+   "id": "49ff7066cdf4",
+   "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
+   "url": "https://www.it-connect.fr/ipad-air-reconditionne-usage-professionnel/",
+   "summary": "iPad Air 3 à 8 : quel modèle reconditionné choisir pour un usage pro ? Puces, compatibilité iPadOS, stockage et accessoires, voici ce qu'il faut vérifier.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-29T19:11:33Z",
+   "image": ""
+  },
   {
    "id": "1260bc531550",
    "title": "ReBIOS ramène le BIOS Legacy sur les PC récents, pour démarrer Windows XP ou MS-DOS",
