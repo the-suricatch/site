@@ -1,17 +1,28 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T10:08:07Z",
+ "updated": "2026-12-29T11:06:23Z",
  "articles": [
   {
-   "id": "87baaec30ff4",
-   "title": "Google renforce les garde-fous de Gemini face aux risques liés à la cryptographie",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-renforce-les-garde-fous-de-gemini-face-aux-risques-lies-a-la-cryptographie",
-   "summary": "Google DeepMind déploie de nouvelles protections sur ses modèles Gemini Carbon et Neon afin d'empêcher leur utilisation pour affaiblir les systèmes de chiffrement. Cette décision intervient dans un contexte de préoccupations croissantes…",
-   "author": "Louise Costa",
-   "source": "lmi-securite",
+   "id": "66b1aa340453",
+   "title": "Grand Orient de France : le pirate présumé face aux juges",
+   "url": "https://www.zataz.com/grand-orient-de-france-le-pirate-presume-face-aux-juges/",
+   "summary": "Piratage du Grand Orient de France : la DGSI interpelle un suspect de 22 ans, attendu devant la justice en janvier. Cet article Grand Orient de France : le pirate présumé face aux juges est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
    "category": "cyber",
-   "published": "2026-12-29T09:14:34Z",
-   "image": "https://cdn.overlord.media/images_7_df3a0e7d20.jpeg"
+   "published": "2026-12-29T10:57:58Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Go_leak.jpg"
+  },
+  {
+   "id": "c498022b3505",
+   "title": "Cadastre piraté : 81 millions de lignes de données en vente",
+   "url": "https://www.zataz.com/cadastre-pirate-81-millions-de-lignes-de-donnees-en-vente/",
+   "summary": "Cadastre piraté : un internaute revendique la vente de 81 millions de lignes cadastrales et de 524 902 comptes. Cet article Cadastre piraté : 81 millions de lignes de données en vente est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-29T10:23:17Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Cadastre2_titre.jpg"
   },
   {
    "id": "3ed441e31391",
