@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-29T19:15:22Z",
+ "updated": "2026-12-29T20:07:00Z",
  "articles": [
+  {
+   "id": "948ae93124a1",
+   "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
+   "url": "https://www.it-connect.fr/google-vol-code-gemini-4/",
+   "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-29T20:06:00Z",
+   "image": ""
+  },
   {
    "id": "5128db13d347",
    "title": "Gemini : du code de Google dérobé lors d’une cyberattaque",

@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-29T19:15:22Z",
+ "updated": "2026-12-29T20:07:00Z",
  "articles": [
+  {
+   "id": "d7310a8760d9",
+   "title": "Windows 11 tourne sur un Athlon 64 de 2004 grâce à WinPOPBit, un outil open source",
+   "url": "https://www.it-connect.fr/winpopbit-windows-11-vieux-processeurs/",
+   "summary": "WinPOPBit 1.1 modifie le noyau de Windows 11 pour le faire démarrer sur un Athlon 64 ou un Core 2 Duo : fonctionnement, limites, voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-29T19:35:00Z",
+   "image": ""
+  },
   {
    "id": "49ff7066cdf4",
    "title": "Quel iPad Air reconditionné pour vos usages professionnels ?",
