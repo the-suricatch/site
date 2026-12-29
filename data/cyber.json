@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T21:56:16Z",
+ "updated": "2026-12-29T22:52:24Z",
  "articles": [
+  {
+   "id": "f6690d688b45",
+   "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
+   "url": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
+   "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-29T22:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-157642"
+   ]
+  },
   {
    "id": "f07f4e6338cd",
    "title": "France Alumni victime d’un vol de données personnelles",
