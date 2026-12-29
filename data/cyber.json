@@ -1,7 +1,43 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T22:52:24Z",
+ "updated": "2026-12-29T23:51:19Z",
  "articles": [
+  {
+   "id": "d5afffe72185",
+   "title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
+   "url": "https://www.zataz.com/gta-6-un-kit-darnaque-informatique-vendu-200-dollars/",
+   "summary": "GTA 6 attire les cybercriminels. Un pirate commercialise un kit de vol de comptes et de cryptos sur le dark web. Cet article GTA 6 : un kit d’arnaque informatique vendu 200 dollars est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-29T23:45:18Z",
+   "image": "https://www.zataz.com/wp-content/uploads/Kit_gta6.jpg"
+  },
+  {
+   "id": "0e29e5eb8eb2",
+   "title": "Voided : un pirate pirate des pirates et vol 14 435 comptes",
+   "url": "https://www.zataz.com/voided/",
+   "summary": "Voided : un pirate pirate des pirates et revendique la fuite de 14 435 comptes et 14 079 messages privés volé au site... pirate ! Cet article Voided : un pirate pirate des pirates et vol 14 435 comptes est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-29T23:35:51Z",
+   "image": "https://www.zataz.com/wp-content/uploads/voided.jpg"
+  },
+  {
+   "id": "f2e392650d5e",
+   "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
+   "url": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
+   "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-29T23:32:53Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-160619"
+   ]
+  },
   {
    "id": "f6690d688b45",
    "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
