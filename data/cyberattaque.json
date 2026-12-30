@@ -1,12 +1,23 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-30T15:05:22Z",
+ "updated": "2026-12-30T17:01:42Z",
  "articles": [
   {
    "id": "4861a7982a80",
    "title": "🟢 Neoness",
    "url": "https://bonjourlafuite.eu.org/#Neoness-2026-12-30",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Numéro de carte d’identité · IBAN · Mandat de prélèvement · Adhésion · Club de rattachement · Numéro d’adhérent · Rythme de facturation · Code de…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-30T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "f825b8b4fe5d",
+   "title": "🟢 Keepcool",
+   "url": "https://bonjourlafuite.eu.org/#Keepcool-2026-12-30",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Numéro de pièce d’identité · IBAN · Mandat de prélèvement · Club de rattachement · Statut et numéro d’adhérent · Rythme de facturation · Code de…",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -124,6 +135,17 @@
    "image": null
   },
   {
+   "id": "7caba6c6d267",
+   "title": "🟢 Caisse d’Épargne",
+   "url": "https://bonjourlafuite.eu.org/#Caisse%20d%E2%80%99%C3%89pargne-2026-12-29",
+   "summary": "Raison sociale · IBAN",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "6eaaabc75f94",
    "title": "🟢 Grand hôtel Abbatiale Bénobet",
    "url": "https://bonjourlafuite.eu.org/#Grand%20h%C3%B4tel%20Abbatiale%20B%C3%A9nobet-2026-12-28",
@@ -209,6 +231,17 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "06810d18d896",
+   "title": "🟢 Ultra Premium Direct",
+   "url": "https://bonjourlafuite.eu.org/#Ultra%20Premium%20Direct-2026-12-27",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Informations du compte · Instructions de livraison · Commentaires laissés au service client · Date, montant et référence des paiements · Nom de la…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-27T00:00:00Z",
    "image": null
   },
   {
