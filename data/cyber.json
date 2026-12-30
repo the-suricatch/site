@@ -1,18 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T17:01:42Z",
+ "updated": "2026-12-30T17:57:48Z",
  "articles": [
-  {
-   "id": "32acd9e28ec0",
-   "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/des-milliers-d-iphone-infectes-six-mois-de-journaux-reseau-a-examiner",
-   "summary": "Selon iVerify, des milliers d'iPhone infectés dans plus de 90 pays et territoires, dont la France, ont transmis des données à des serveurs communs à deux logiciels malveillants. L'un d'eux, P7, dissimule les adresses de ses serveurs…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-30T16:51:11Z",
-   "image": "https://cdn.overlord.media/iphone_infectes_logiciel_malveillant_p7_903ae8f88a.jpg"
-  },
   {
    "id": "529a7b8aef7f",
    "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
