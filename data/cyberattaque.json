@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-30T17:01:42Z",
+ "updated": "2026-12-30T19:12:48Z",
  "articles": [
   {
    "id": "4861a7982a80",
@@ -733,6 +733,17 @@
    "title": "🟢 Thierry immobilier",
    "url": "https://bonjourlafuite.eu.org/#Thierry%20immobilier-2026-12-21",
    "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "8a3a883c263f",
+   "title": "🟢 Ekobutiks",
+   "url": "https://bonjourlafuite.eu.org/#Ekobutiks-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique d’achats · Échanges avec le service client · Mot de passe « protégé » (🤷)",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

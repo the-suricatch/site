@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-30T15:05:22Z",
+ "updated": "2026-12-30T19:12:48Z",
  "articles": [
+  {
+   "id": "0b1e40c21636",
+   "title": "Intégration : Boomi tente de s’adapter à l’IA souveraine et locale",
+   "url": "https://www.lemagit.fr/actualites/366656124/Integration-Boomi-tente-de-sadapter-a-lIA-souveraine-et-locale",
+   "summary": "Si Gartner reconnaît les capacités d’IA agentique de Boomi, l’éditeur ne permet pas à ses clients de maintenir le control plane de sa solution. Il compte toutefois renforcer les options de déploiement de sa plateforme API sur les clouds…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-30T13:20:00Z",
+   "image": ""
+  },
   {
    "id": "43a161d7ad35",
    "title": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles",
