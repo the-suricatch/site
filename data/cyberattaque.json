@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-30T11:56:34Z",
+ "updated": "2026-12-30T13:18:00Z",
  "articles": [
   {
    "id": "29b6711f7e0e",
@@ -392,6 +392,17 @@
    "title": "🟢 GL Events",
    "url": "https://bonjourlafuite.eu.org/#GL%20Events-2026-12-23",
    "summary": "Nom et Prénom · Adresse e-mail · Numéro de téléphone · Entreprise / Fonction · Langue",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "9d3998279a4b",
+   "title": "🟢 Libertic",
+   "url": "https://bonjourlafuite.eu.org/#Libertic-2026-12-23",
+   "summary": "Adresse email · Pseudonyme · Code postal · Année de naissance · Orientation sexuelle · Mot de passe hashé · Messages chats",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

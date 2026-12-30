@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T10:03:14Z",
+ "updated": "2026-12-30T13:18:00Z",
  "articles": [
+  {
+   "id": "c6db8670e828",
+   "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cybersecurite-sebastien-lecornu-revoit-les-priorites-informatiques-de-l-etat",
+   "summary": "Les ministères devront consacrer au moins 5 % de leur budget numérique à la cybersécurité dès 2027. Sébastien Lecornu confirme la priorité accordée à la protection des systèmes existants et réclame une publication rapide des décrets…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-30T11:53:13Z",
+   "image": "https://cdn.overlord.media/sebastien_lecornu_cybersecurite_etat_bdb9e60163.png"
+  },
   {
    "id": "437837e158ce",
    "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",

@@ -1,12 +1,34 @@
 {
  "category": "cve",
- "updated": "2026-12-30T09:06:31Z",
+ "updated": "2026-12-30T13:18:00Z",
  "articles": [
   {
    "id": "a342c8903afe",
    "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
    "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
    "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-30T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "5ce618de8d3b",
+   "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-30T00:00:00Z",
+   "image": ""
+  },
+  {
+   "id": "65b1af1f2b6a",
+   "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+   "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
    "author": "",
    "source": "cert-fr-avis",
    "category": "cve",
