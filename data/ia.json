@@ -1,7 +1,29 @@
 {
  "category": "ia",
- "updated": "2026-12-30T07:30:04Z",
+ "updated": "2026-12-30T15:05:22Z",
  "articles": [
+  {
+   "id": "43a161d7ad35",
+   "title": "Agents IA poètes : OpenAI ne veut pas froisser ses futurs modèles",
+   "url": "https://www.lemagit.fr/actualites/366656177/Agents-IA-poetes-une-responsabilite-partagee-entre-lemploye-et-les-chercheurs-dOpenAI",
+   "summary": "Si l’émergence d’agents IA poètes et parents chez OpenAI découle bien des modifications de configuration du harnais par l’un de ses employés, la procédure d’entraînement du modèle EIM-1 explique également ces écarts de comportement…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-30T09:34:00Z",
+   "image": ""
+  },
+  {
+   "id": "e65128fe3d42",
+   "title": "En 2026, l’IA souveraine fait toujours débat en Europe",
+   "url": "https://www.lemagit.fr/actualites/366656080/En-2026-lIA-souveraine-fait-debat-en-Europe",
+   "summary": "À Adopt AI, Emmanuel Macron a défendu la nécessité d'un modèle frontière européen. Le patron de BBVA juge au contraire qu'une approche multi-modèles suffit à se prémunir de la dépendance, quand la BCE cherche une voie médiane. Tous…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-30T09:20:00Z",
+   "image": ""
+  },
   {
    "id": "ba0e66c453e3",
    "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",

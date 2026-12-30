@@ -1,7 +1,18 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-30T13:18:00Z",
+ "updated": "2026-12-30T15:05:22Z",
  "articles": [
+  {
+   "id": "4861a7982a80",
+   "title": "🟢 Neoness",
+   "url": "https://bonjourlafuite.eu.org/#Neoness-2026-12-30",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Numéro de carte d’identité · IBAN · Mandat de prélèvement · Adhésion · Club de rattachement · Numéro d’adhérent · Rythme de facturation · Code de…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-30T00:00:00Z",
+   "image": null
+  },
   {
    "id": "29b6711f7e0e",
    "title": "🟢 Hôtel Diva Opéra",
@@ -183,6 +194,17 @@
    "title": "🟢 Hôtel 37 Lodge",
    "url": "https://bonjourlafuite.eu.org/#H%C3%B4tel%2037%20Lodge-2026-12-28",
    "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Données de réservation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "213f26832ac2",
+   "title": "🟢 Tim Hôtel le Louvre",
+   "url": "https://bonjourlafuite.eu.org/#Tim%20H%C3%B4tel%20le%20Louvre-2026-12-28",
+   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Détails des réservations",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -476,6 +498,17 @@
    "image": null
   },
   {
+   "id": "cc97ded52ea6",
+   "title": "🟢 Bras immobilier",
+   "url": "https://bonjourlafuite.eu.org/#Bras%20immobilier-2026-12-22",
+   "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-22T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "d996293a2a42",
    "title": "🟢 Sumeria",
    "url": "https://bonjourlafuite.eu.org/#Sumeria-2026-12-21",
@@ -645,6 +678,28 @@
    "title": "🟢 ZeroTier",
    "url": "https://bonjourlafuite.eu.org/#ZeroTier-2026-12-21",
    "summary": "Compte administrateur · Email administrateur · Noms réseau · Identifiants réseau · Paramètres des périphériques · Nom des périphériques · Mot de passe hashé",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "0d200498e117",
+   "title": "🟢 B2C immobilier",
+   "url": "https://bonjourlafuite.eu.org/#B2C%20immobilier-2026-12-21",
+   "summary": "Adresse email",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "6fa13351ec3e",
+   "title": "🟢 Thierry immobilier",
+   "url": "https://bonjourlafuite.eu.org/#Thierry%20immobilier-2026-12-21",
+   "summary": "Adresse email",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -1855,6 +1910,17 @@
    "title": "🟢 Espace Produits Bio",
    "url": "https://bonjourlafuite.eu.org/#Espace%20Produits%20Bio-2026-12-02",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique des commandes",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-02T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "e868f6cc3318",
+   "title": "🟢 Semval",
+   "url": "https://bonjourlafuite.eu.org/#Semval-2026-12-02",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Historique des commandes · Information concernant les forfaits",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",

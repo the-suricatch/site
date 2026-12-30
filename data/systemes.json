@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-29T21:56:16Z",
+ "updated": "2026-12-30T15:05:22Z",
  "articles": [
+  {
+   "id": "a1f4f0291b5c",
+   "title": "Nouvel An chez GoDeal24 : Office 2024 Standard à 20.99€ et Windows 11 Pro à 12.25€",
+   "url": "https://www.it-connect.fr/bon-plan-licences-godeal24-windows-office-logiciels/",
+   "summary": "GoDeal24 a lancé une vente flash : des promos sur les tarifs des licences Windows 11, Office 2021, Office 2024 et Windows Server 2025.",
+   "author": "La Rédaction",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-30T14:00:45Z",
+   "image": ""
+  },
   {
    "id": "deb9f63f08ab",
    "title": "GLPI : la CISA alerte sur deux failles exploitées, dont une corrigée en 2020",

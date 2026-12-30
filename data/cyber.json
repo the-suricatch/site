@@ -1,7 +1,40 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T13:18:00Z",
+ "updated": "2026-12-30T15:05:22Z",
  "articles": [
+  {
+   "id": "866a644b3aa4",
+   "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+   "summary": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-30T14:23:34Z",
+   "image": "https://cdn.overlord.media/microsoft_defender_xdr_sochealth_siege_255cfbd6ea.jpg"
+  },
+  {
+   "id": "ae5d47b90e58",
+   "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
+   "url": "https://www.it-connect.fr/assemblee-nationale-piratage-0xruby/",
+   "summary": "Le site de l'Assemblée nationale a été piraté et 0xRuby affirme avoir volé 35 millions d'enregistrements. Voici ce que l'on sait sur cette cyberattaque.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-30T14:12:24Z",
+   "image": ""
+  },
+  {
+   "id": "529a7b8aef7f",
+   "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-canal-et-monoprix-rejoignent-la-liste-des-entreprises-victimes-de-fuites-de-donnees",
+   "summary": "Après E. Leclerc et Fnac-Darty, Canal+ et Monoprix signalent à leur tour des incidents de sécurité susceptibles d'avoir exposé les données personnelles de leurs clients. Pour le groupe audiovisuel, la compromission concerne un prestataire…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-30T13:35:16Z",
+   "image": "https://cdn.overlord.media/images_11_c4941fc427.jpeg"
+  },
   {
    "id": "c6db8670e828",
    "title": "Cybersécurité : Sébastien Lecornu revoit les priorités informatiques de l'État",
