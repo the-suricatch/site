@@ -1,7 +1,18 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-29T15:04:41Z",
+ "updated": "2026-12-30T09:06:31Z",
  "articles": [
+  {
+   "id": "960eaba9d94c",
+   "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",
+   "url": "https://www.lemagit.fr/actualites/366656079/Stockage-Swarmfile-partage-des-fichiers-geants-sans-telechargement",
+   "summary": "Le système de la startup britannique permet à différents sites de production d’éditer les mêmes fichiers lourds en chargeant sur le poste de chaque collaborateur seulement les fragments qui les intéressent. Il abolit les temps de transfert…",
+   "author": "",
+   "source": "lemagit",
+   "category": "sauvegarde",
+   "published": "2026-12-30T03:23:00Z",
+   "image": ""
+  },
   {
    "id": "b1bc9a964c9f",
    "title": "Backup solutions for small business: Local, cloud, or hybrid? Five criteria to decide",

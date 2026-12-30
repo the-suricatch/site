@@ -1,7 +1,18 @@
 {
  "category": "cve",
- "updated": "2026-12-29T20:07:00Z",
+ "updated": "2026-12-30T09:06:31Z",
  "articles": [
+  {
+   "id": "a342c8903afe",
+   "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
+   "url": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
+   "author": "",
+   "source": "cert-fr-avis",
+   "category": "cve",
+   "published": "2026-12-30T00:00:00Z",
+   "image": ""
+  },
   {
    "id": "d93225689c76",
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-30T07:30:04Z",
+ "updated": "2026-12-30T09:06:31Z",
  "retention_days": 30,
  "categories": [
   {
    "id": "cve",
    "label": "CVE",
-   "count": 97
+   "count": 98
   },
   {
    "id": "cyber",
    "label": "Cybersécurité",
-   "count": 132
+   "count": 133
   },
   {
    "id": "cyberattaque",
@@ -30,7 +30,7 @@
   {
    "id": "sauvegarde",
    "label": "Sauvegarde",
-   "count": 13
+   "count": 14
   },
   {
    "id": "hyperviseur",
