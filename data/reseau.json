@@ -1,6 +1,6 @@
 {
  "category": "reseau",
- "updated": "2026-12-30T17:57:48Z",
+ "updated": "2026-12-30T20:02:19Z",
  "articles": [
   {
    "id": "32acd9e28ec0",
@@ -381,17 +381,6 @@
    "cves": [
     "CVE-2026-126714"
    ]
-  },
-  {
-   "id": "dbfa8c6bacbf",
-   "title": "[In preview] Public Preview: IPv6 support for Azure Storage",
-   "url": "https://azure.microsoft.com/updates?id=582247",
-   "summary": "Azure Storage now supports IPv6 in public preview in all public Azure regions. You can publish dedicated IPv6 endpoints for your storage accounts, so IPv6-capable applications and devices can connect natively without translation gateways…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "reseau",
-   "published": "2026-11-30T19:57:41Z",
-   "image": ""
   }
  ]
 }

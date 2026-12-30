@@ -1,7 +1,28 @@
 {
  "category": "cve",
- "updated": "2026-12-30T13:18:00Z",
+ "updated": "2026-12-30T20:02:19Z",
  "articles": [
+  {
+   "id": "bb6d18169a65",
+   "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability · CVE-2026-94182 PaperCut…",
+   "author": "CISA",
+   "source": "cisa-advisories",
+   "category": "cve",
+   "published": "2026-12-30T12:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-107101",
+    "CVE-2026-107105",
+    "CVE-2026-13403",
+    "CVE-2026-149566",
+    "CVE-2026-160616",
+    "CVE-2026-160618",
+    "CVE-2026-160619",
+    "CVE-2026-94182"
+   ]
+  },
   {
    "id": "a342c8903afe",
    "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",

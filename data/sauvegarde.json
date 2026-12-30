@@ -1,7 +1,18 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-30T17:01:42Z",
+ "updated": "2026-12-30T20:02:19Z",
  "articles": [
+  {
+   "id": "20956313310f",
+   "title": "SMB disaster recovery testing playbook: Prove your business can recover",
+   "url": "https://www.veeam.com/blog/disaster-recovery-testing-smb.html",
+   "summary": "Every recovery plan sounds flawless in a meeting. You'll find out what it’s really worth in the middle of an outage, with email down and customers waiting.",
+   "author": "Francisca Segovia-Garcia",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-30T19:16:44Z",
+   "image": ""
+  },
   {
    "id": "826a31ea6b6b",
    "title": "Storage 43 : face à la pénurie de NAND, le secteur du stockage se réoriente vers les outils d’IA",
