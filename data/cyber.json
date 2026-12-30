@@ -1,7 +1,51 @@
 {
  "category": "cyber",
- "updated": "2026-12-29T23:51:19Z",
+ "updated": "2026-12-30T01:24:55Z",
  "articles": [
+  {
+   "id": "1651a59ce9a5",
+   "title": "Guerre des forums pirates : DarkForums pris pour cible",
+   "url": "https://www.zataz.com/guerre-des-forums-pirates-darkforums-pris-pour-cible/",
+   "summary": "Guerre des forums pirates : DarkForums piraté, 165 723 comptes volés, rivalités et menaces numériques. Cet article Guerre des forums pirates : DarkForums pris pour cible est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-30T01:04:29Z",
+   "image": "https://www.zataz.com/wp-content/uploads/dark_war.jpg"
+  },
+  {
+   "id": "cb9d44a5fc00",
+   "title": "LEAKED.CX ferme après le vol de sa base de données",
+   "url": "https://www.zataz.com/leaked-cx-ferme-apres-le-vol-de-sa-base-de-donnees/",
+   "summary": "LEAKED.CX ferme après une cyberattaque. Son administrateur hl3 confirme le vol intégral de la base de données. Cet article LEAKED.CX ferme après le vol de sa base de données est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-30T00:27:21Z",
+   "image": "https://www.zataz.com/wp-content/uploads/leaked_zic.jpg"
+  },
+  {
+   "id": "d4e4fee1c163",
+   "title": "TikTok Hunter, l’étrange chasse aux dollars",
+   "url": "https://www.zataz.com/tiktok-hunter-letrange-chasse-aux-dollars/",
+   "summary": "TikTok Hunter promet des revenus grâce à l’IA et à l’automatisation. ZATAZ décrypte cette offre à 25€. Cet article TikTok Hunter, l’étrange chasse aux dollars est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-30T00:19:01Z",
+   "image": "https://www.zataz.com/wp-content/uploads/tiktok_hunter.jpg"
+  },
+  {
+   "id": "a3e318fe821c",
+   "title": "Crypto.com, 2,9 millions d’adresses électroniques à vendre",
+   "url": "https://www.zataz.com/crypto-com-29-millions-dadresses-electroniques-a-vendre/",
+   "summary": "Une pirate propose 2,9 millions d’e-mails associés à Crypto.com pour alimenter des campagnes de phishing. Cet article Crypto.com, 2,9 millions d’adresses électroniques à vendre est apparu en premier sur ZATAZ.COM .",
+   "author": "Damien Bancal",
+   "source": "zataz",
+   "category": "cyber",
+   "published": "2026-12-30T00:06:24Z",
+   "image": "https://www.zataz.com/wp-content/uploads/crypto_leak-scaled.jpg"
+  },
   {
    "id": "d5afffe72185",
    "title": "GTA 6 : un kit d’arnaque informatique vendu 200 dollars",
@@ -23,20 +67,6 @@
    "category": "cyber",
    "published": "2026-12-29T23:35:51Z",
    "image": "https://www.zataz.com/wp-content/uploads/voided.jpg"
-  },
-  {
-   "id": "f2e392650d5e",
-   "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-   "url": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-   "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-29T23:32:53Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-160619"
-   ]
   },
   {
    "id": "f6690d688b45",
@@ -1474,17 +1504,6 @@
    "source": "ms-security-blog",
    "category": "cyber",
    "published": "2026-12-03T02:34:26Z",
-   "image": ""
-  },
-  {
-   "id": "e12a9abea7bd",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-   "url": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre…",
-   "author": "",
-   "source": "cert-fr-actualites",
-   "category": "cyber",
-   "published": "2026-11-30T00:00:00Z",
    "image": ""
   }
  ]

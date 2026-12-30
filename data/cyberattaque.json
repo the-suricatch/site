@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-29T20:58:53Z",
+ "updated": "2026-12-30T01:24:55Z",
  "articles": [
   {
    "id": "29b6711f7e0e",
@@ -1991,116 +1991,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-12-01T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "0c5275b6bb56",
-   "title": "🟢 Buffalo Grill",
-   "url": "https://bonjourlafuite.eu.org/#Buffalo%20Grill-2026-11-30",
-   "summary": "Nom, prénom · Adresse email · Numéro de téléphone · Code postal",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "05199da06b0b",
-   "title": "🟢 CHU de Bordeaux",
-   "url": "https://bonjourlafuite.eu.org/#CHU%20de%20Bordeaux-2026-11-30",
-   "summary": "Documents administratifs, contractuels et juridiques de l'établissement · Dossiers patients informatisés",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "4d464e79d43f",
-   "title": "🟢 Direct Optic",
-   "url": "https://bonjourlafuite.eu.org/#Direct%20Optic-2026-11-30",
-   "summary": "Nom, prénom · Référence de commande · Référence et type de verres commandés",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "f68223ac13dd",
-   "title": "🟢 Entoria",
-   "url": "https://bonjourlafuite.eu.org/#Entoria-2026-11-30",
-   "summary": "Nom, prénom · Coordonnées · Numéro de sécurité sociale · RIB · Données de santé · Demandes formulées par email · Échanges de documents",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "7ceba9da08db",
-   "title": "🟢 Institut National du Cancer",
-   "url": "https://bonjourlafuite.eu.org/#Institut%20National%20du%20Cancer-2026-11-30",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Information saisie dans la rubrique « Contact »",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "79ab995270ab",
-   "title": "🟢 Kubii",
-   "url": "https://bonjourlafuite.eu.org/#Kubii-2026-11-30",
-   "summary": "Numéro client · Nom et prénom · Adresse e-mail · Numéros de téléphone · Date de naissance · Adresses de livraison et de facturation · Historique et détail des commandes · Mots de passe chiffrés (🤷) · Adresses IP de connexion · Type de…",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "03aa5170e5b6",
-   "title": "🟢 MaCompta.fr",
-   "url": "https://bonjourlafuite.eu.org/#MaCompta.fr-2026-11-30",
-   "summary": "",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "8fbc941fa9da",
-   "title": "🟢 Naolib",
-   "url": "https://bonjourlafuite.eu.org/#Naolib-2026-11-30",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · SIRET · Historique des commandes · Mot de passe chiffré (🤷) · Adresse IP",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "cc0424eeef66",
-   "title": "🟢 Soulet",
-   "url": "https://bonjourlafuite.eu.org/#Soulet-2026-11-30",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Commandes · Mot de passe haché",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "d1f842f0b690",
-   "title": "🟢 SOS Oxygène",
-   "url": "https://bonjourlafuite.eu.org/#SOS%20Oxyg%C3%A8ne-2026-11-30",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de sécurité sociale · CPAM de rattachement",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-11-30T00:00:00Z",
    "image": null
   }
  ]
