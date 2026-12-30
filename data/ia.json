@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-30T01:24:55Z",
+ "updated": "2026-12-30T07:30:04Z",
  "articles": [
+  {
+   "id": "ba0e66c453e3",
+   "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
+   "url": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
+   "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2026-12-30T06:00:00Z",
+   "image": ""
+  },
   {
    "id": "f2e392650d5e",
    "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",

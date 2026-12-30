@@ -1,7 +1,18 @@
 {
  "category": "reseau",
- "updated": "2026-12-26T20:52:10Z",
+ "updated": "2026-12-30T07:30:04Z",
  "articles": [
+  {
+   "id": "40f7a6043c0a",
+   "title": "pyclishot : de belles captures de terminal pour vos docs et vos réseaux sociaux",
+   "url": "https://www.it-connect.fr/pyclishot-capture-terminal-linux/",
+   "summary": "Transformez la sortie d'une commande Linux en une image PNG soignée avec pyclishot, un outil open source : installation, options utiles et thèmes.",
+   "author": "Mickael Dorigny",
+   "source": "it-connect",
+   "category": "reseau",
+   "published": "2026-12-30T07:30:00Z",
+   "image": ""
+  },
   {
    "id": "8662955b0b5a",
    "title": "ZeroTier piraté : pourquoi il faut recréer vos réseaux VPN ?",

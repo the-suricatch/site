@@ -1,18 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T06:10:41Z",
+ "updated": "2026-12-30T07:30:04Z",
  "articles": [
-  {
-   "id": "ba0e66c453e3",
-   "title": "ARTEX : des agents IA testent en masse les mots de passe volés par des infostealers",
-   "url": "https://www.it-connect.fr/artex-infostealers-mots-de-passe-voles/",
-   "summary": "Des agents IA ont reçu 181 899 identifiants à tester, en partie volés par des infostealers. Certains fonctionnaient encore : voici ce qu'il faut savoir.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-30T06:00:00Z",
-   "image": ""
-  },
   {
    "id": "6b05d05b0b4a",
    "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
