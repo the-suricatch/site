@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T17:57:48Z",
+ "updated": "2026-12-30T20:57:57Z",
  "articles": [
+  {
+   "id": "6fd509a6ae96",
+   "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+   "url": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+   "summary": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-30T20:57:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-149407"
+   ]
+  },
   {
    "id": "529a7b8aef7f",
    "title": "Cyberattaques : Canal+ et Monoprix rejoignent la liste des entreprises victimes de fuites de données",

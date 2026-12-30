@@ -1,7 +1,40 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-30T20:02:19Z",
+ "updated": "2026-12-30T20:57:57Z",
  "articles": [
+  {
+   "id": "548fd6294c5c",
+   "title": "Endpoint and server backup: How to choose the right solution for your small business",
+   "url": "https://www.veeam.com/blog/endpoint-server-backup.html",
+   "summary": "It’s Monday morning, payroll runs at noon, and the file server won’t boot. Or the only copy of a client proposal is on a laptop in the back of a taxi. Either way, the question is the same: can you get it back, and how fast?",
+   "author": "Madhup Mishra",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-30T20:53:12Z",
+   "image": ""
+  },
+  {
+   "id": "262e5e51afff",
+   "title": "Cloud backup vs disaster recovery: key differences",
+   "url": "https://www.veeam.com/blog/cloud-backup-vs-disaster-recovery.html",
+   "summary": "Ask a room of IT teams whether they’re ready for a disaster, and plenty will answer, “We have cloud backup.” That answer feels safe. It’s also one of the more expensive assumptions in cloud data protection.",
+   "author": "Colin Hanks",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-30T20:10:18Z",
+   "image": ""
+  },
+  {
+   "id": "b60d3bdac834",
+   "title": "AI agent governance: When approved agents still get it wrong",
+   "url": "https://www.veeam.com/blog/agentic-ai-governance.html",
+   "summary": "Your shadow AI program works. You’ve found the unsanctioned tools, published an approved list, put DLP and access controls at the data layer, and built an approval gate every agent must clear before it reaches production. And incidents are…",
+   "author": "Marcelle Drakes-Ruffin",
+   "source": "veeam-blog",
+   "category": "sauvegarde",
+   "published": "2026-12-30T20:08:41Z",
+   "image": ""
+  },
   {
    "id": "20956313310f",
    "title": "SMB disaster recovery testing playbook: Prove your business can recover",

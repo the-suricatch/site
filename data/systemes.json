@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-30T16:04:10Z",
+ "updated": "2026-12-30T20:57:57Z",
  "articles": [
+  {
+   "id": "65ebe14c23f7",
+   "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
+   "url": "https://www.it-connect.fr/support-microsoft-crack-windows-11-massgrave/",
+   "summary": "Le support de Microsoft a-t-il utilisé un crack ? Un client affirme que son Windows 11 Pro a été activé avec MAS, l'outil de Massgrave. Voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-30T20:02:39Z",
+   "image": ""
+  },
   {
    "id": "ae5d47b90e58",
    "title": "Assemblée nationale : le site piraté, 35 millions d’enregistrements seraient en vente",
