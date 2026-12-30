@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T21:57:07Z",
+ "updated": "2026-12-30T22:55:26Z",
  "articles": [
+  {
+   "id": "7f722788475c",
+   "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
+   "url": "https://www.it-connect.fr/vmware-vcenter-cve-2026-149566-faille-exploitee/",
+   "summary": "Corrigée à la mi-décembre 2026 par Broadcom, la CVE-2026-149566 de VMware vCenter est désormais exploitée, d'après la CISA. Êtes-vous déjà protégé ?",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-30T22:39:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-149566"
+   ]
+  },
   {
    "id": "a2f1358a5a48",
    "title": "Des milliers d’iPhone infectés : le malware P7 cache ses serveurs dans les logos de Nike et Facebook",
