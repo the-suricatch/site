@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-30T09:06:31Z",
+ "updated": "2026-12-30T10:03:14Z",
  "articles": [
+  {
+   "id": "437837e158ce",
+   "title": "Cyberattaque : l’Assemblée nationale et le portail des législatives victimes d’un défaçage",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-l-assemblee-nationale-et-le-portail-des-legislatives-victimes-d-un-defacage",
+   "summary": "Les sites web de l’Assemblée nationale et des élections législatives ont été victimes d’une cyberattaque dans la nuit du 29 au 30 décembre. Les deux portails institutionnels ont été mis hors ligne après l’affichage d’un message…",
+   "author": "Louise Costa",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-30T09:53:43Z",
+   "image": "https://cdn.overlord.media/images_10_0c43366231.jpeg"
+  },
   {
    "id": "f8bb28245844",
    "title": "Cyberattaque : le site de l’Assemblée nationale défiguré",
