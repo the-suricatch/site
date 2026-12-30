@@ -1,7 +1,18 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-30T09:06:31Z",
+ "updated": "2026-12-30T16:04:10Z",
  "articles": [
+  {
+   "id": "c4507efc5adc",
+   "title": "Storage 43 – Le stockage devient une usine de préparation des données pour l’IA",
+   "url": "https://www.lemagit.fr/ezine/STORAGE/Storage-43-Le-stockage-devient-une-usine-de-preparation-des-donnees-pour-lIA",
+   "summary": "Ce nouveau no s’intéresse aux chemins de traverse que prennent les fournisseurs de stockage, dans un contexte où la pénurie de mémoires NAND les empêche de commercialiser de nouveaux équipements. Sans surprise, les principaux acteurs se…",
+   "author": "",
+   "source": "lemagit",
+   "category": "sauvegarde",
+   "published": "2026-12-30T09:37:00Z",
+   "image": ""
+  },
   {
    "id": "960eaba9d94c",
    "title": "Stockage : Swarmfile partage des fichiers géants sans téléchargement",

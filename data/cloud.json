@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2026-12-29T17:05:10Z",
+ "updated": "2026-12-30T16:04:10Z",
  "articles": [
+  {
+   "id": "866a644b3aa4",
+   "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/microsoft-defender-xdr-surveille-les-echecs-de-remediation-automatisee",
+   "summary": "Avec la table SOCHealth, Microsoft étend la supervision des actions de réponse aux incidents, y compris celles déclenchées par des agents IA. Disponible en préversion, cette fonctionnalité permet aux équipes de sécurité d'identifier les…",
+   "author": "La Rédaction",
+   "source": "lmi-securite",
+   "category": "cloud",
+   "published": "2026-12-30T14:23:34Z",
+   "image": "https://cdn.overlord.media/microsoft_defender_xdr_sochealth_siege_255cfbd6ea.jpg"
+  },
   {
    "id": "26a9d76915e0",
    "title": "Citrix Endpoint Management piraté : les clients Cloud doivent renouveler tous leurs secrets",
