@@ -1,7 +1,21 @@
 {
  "category": "systemes",
- "updated": "2026-12-30T20:57:57Z",
+ "updated": "2026-12-30T21:57:07Z",
  "articles": [
+  {
+   "id": "6fd509a6ae96",
+   "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",
+   "url": "https://www.it-connect.fr/fondation-apache-piratage-demo-syncope-cve-2026-149407/",
+   "summary": "Un pirate est entré dans l'infrastructure de la fondation Apache via une démo publique de Syncope avec un accès administrateur. Voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-30T20:57:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-149407"
+   ]
+  },
   {
    "id": "65ebe14c23f7",
    "title": "Windows 11 : un technicien du support Microsoft aurait utilisé un crack pour activer le PC d’un client",
