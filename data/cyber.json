@@ -1,7 +1,29 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T10:04:24Z",
+ "updated": "2026-12-31T13:16:38Z",
  "articles": [
+  {
+   "id": "ba56ad4c53f4",
+   "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-liste-les-algorithmes-a-remplacer-en-priorite",
+   "summary": "Des découvertes mathématiques réalisées par des laboratoires américains d'intelligence artificielle conduisent Washington à accélérer la transition vers la cryptographie post-quantique. Les autorités fédérales préconisent des mesures…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T12:45:00Z",
+   "image": "https://cdn.overlord.media/cryptographie_post_quantique_nsa_securite_57684c3fd8.jpg"
+  },
+  {
+   "id": "bca84d349c58",
+   "title": "Cryptographie post-quantique : Thales anticipe trois à quatre ans de renouvellement des HSM",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-thales-anticipe-trois-a-quatre-ans-de-renouvellement-des-hsm",
+   "summary": "Les établissements bancaires, les opérateurs de télécommunications et les gestionnaires d'infrastructures critiques vont renouveler progressivement leurs équipements cryptographiques, prévoit Thales. La prise en charge des nouveaux…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T12:01:20Z",
+   "image": "https://cdn.overlord.media/thales_hsm_cryptographie_post_quantique_4dc9db22ae.png"
+  },
   {
    "id": "949b0ea55ce6",
    "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
