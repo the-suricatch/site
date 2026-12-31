@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2026-12-31T01:21:39Z",
+ "updated": "2026-12-31T11:01:35Z",
  "articles": [
   {
    "id": "4861a7982a80",
@@ -744,6 +744,17 @@
    "title": "🟢 Ekobutiks",
    "url": "https://bonjourlafuite.eu.org/#Ekobutiks-2026-12-21",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Historique d’achats · Échanges avec le service client · Mot de passe « protégé » (🤷)",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "d23604bd641a",
+   "title": "🟢 Régie Janin",
+   "url": "https://bonjourlafuite.eu.org/#R%C3%A9gie%20Janin-2026-12-21",
+   "summary": "Adresse emafil",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
