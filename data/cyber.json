@@ -1,7 +1,43 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T06:10:35Z",
+ "updated": "2026-12-31T09:04:51Z",
  "articles": [
+  {
+   "id": "949b0ea55ce6",
+   "title": "UniFi OS : cette faille critique permet de contourner l’authentification (CVE-2026-162357)",
+   "url": "https://www.it-connect.fr/unifi-os-faille-critique-cve-2026-162357/",
+   "summary": "Ubiquiti corrige dix failles dans UniFi OS, dont la CVE-2026-162357, une faille critique exploitable sans compte. Voici les versions à installer.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-31T09:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-162357"
+   ]
+  },
+  {
+   "id": "129b7f88cc5d",
+   "title": "Linux : une faille de glibc permet à un utilisateur local d'obtenir les privilèges root",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/linux-une-faille-de-glibc-permet-a-un-utilisateur-local-d-obtenir-les-privileges-root",
+   "summary": "Présent depuis plus d'un quart de siècle dans la bibliothèque GNU C, un défaut de filtrage d'une variable d'environnement expose plusieurs distributions Linux à une élévation de privilèges. Un chercheur de Wakefield a publié un code…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T08:07:28Z",
+   "image": "https://cdn.overlord.media/linux_faille_glibc_cve_2026_136270_ffee1d7402.jpg"
+  },
+  {
+   "id": "f426c20d000b",
+   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source proche…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T07:45:00Z",
+   "image": "https://cdn.overlord.media/anthropic_claude_tentatives_intrusion_jpg_ded3ed0548.png"
+  },
   {
    "id": "2718d59007ff",
    "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
