@@ -1,7 +1,32 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T14:17:44Z",
+ "updated": "2026-12-31T16:01:58Z",
  "articles": [
+  {
+   "id": "9b9efc71ae98",
+   "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",
+   "url": "https://www.it-connect.fr/tp-link-omada-controller-faille-cve-2026-126502/",
+   "summary": "TP-Link a corrigé six failles dans Omada Controller, dont la CVE-2026-126502 qui permet d'exécuter du code à distance. Voici les versions à installer.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-31T15:24:39Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-126502"
+   ]
+  },
+  {
+   "id": "f7930987ba26",
+   "title": "WhatsApp bloquera dès janvier 2027 l'accès à sa messagerie sur les iPhone vulnérables",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/whatsapp-bloquera-des-janvier-2027-l-acces-a-sa-messagerie-sur-les-iphone-vulnerables",
+   "summary": "WhatsApp déconnecte déjà les utilisateurs dont les comptes présentent des signes de compromission. À partir de janvier 2027, l'accès à la messagerie de Meta dépendra également du niveau de sécurité d'iOS. Cette mesure pourrait contraindre…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T14:15:00Z",
+   "image": "https://cdn.overlord.media/whatsapp_blocage_iphone_ios_vulnerable_8757d41462.png"
+  },
   {
    "id": "e5b68a2803c2",
    "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
@@ -34,6 +59,17 @@
    "category": "cyber",
    "published": "2026-12-31T12:01:20Z",
    "image": "https://cdn.overlord.media/thales_hsm_cryptographie_post_quantique_4dc9db22ae.png"
+  },
+  {
+   "id": "ab2c7bd78a0e",
+   "title": "Cybersécurité : comment l’IA a changé la donne en 2026",
+   "url": "https://www.lemagit.fr/essentialguide/Cybersecurite-comment-lIA-a-change-la-donne-en-2026",
+   "summary": "Les cyberattaques explosent avec l’IA agentique ; la sécurité primera, avec interruptions temporaires de services. Le prix à payer en attendant, au moins, de résorber la dette technique.",
+   "author": "",
+   "source": "lemagit",
+   "category": "cyber",
+   "published": "2026-12-31T10:14:00Z",
+   "image": ""
   },
   {
    "id": "949b0ea55ce6",
