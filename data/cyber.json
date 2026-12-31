@@ -1,7 +1,21 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T04:11:43Z",
+ "updated": "2026-12-31T05:13:52Z",
  "articles": [
+  {
+   "id": "fb9b482b0104",
+   "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+   "url": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+   "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-31T05:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-157840"
+   ]
+  },
   {
    "id": "7f722788475c",
    "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
