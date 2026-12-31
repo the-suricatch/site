@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T16:01:58Z",
+ "updated": "2026-12-31T17:04:45Z",
  "articles": [
+  {
+   "id": "0a6b5988fc2c",
+   "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+   "url": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+   "summary": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2026-12-31T16:03:00Z",
+   "image": ""
+  },
   {
    "id": "9b9efc71ae98",
    "title": "TP-Link Omada : une faille critique permet d’exécuter du code à distance sur le contrôleur",

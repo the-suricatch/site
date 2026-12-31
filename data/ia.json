@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-31T14:17:44Z",
+ "updated": "2026-12-31T17:04:45Z",
  "articles": [
+  {
+   "id": "df676dae7959",
+   "title": "Agents IA en production : les trois grandes erreurs à éviter, selon OpenAI",
+   "url": "https://www.lemagit.fr/conseil/Agents-IA-en-production-les-trois-grandes-erreurs-a-eviter-selon-OpenAI",
+   "summary": "Les conseils prodigués par un ingénieur appliqué chez OpenAI soulignent l’importance de la supervision humaine dans le maintien de boucles agentiques en production. Ainsi que le rapprochement inéluctable des techniques issues de…",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-31T10:53:00Z",
+   "image": ""
+  },
   {
    "id": "ebad49b9c2d5",
    "title": "Salaires : combien a rapporté l’IA en 2026 ?",
