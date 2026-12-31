@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T13:16:38Z",
+ "updated": "2026-12-31T14:17:44Z",
  "articles": [
+  {
+   "id": "e5b68a2803c2",
+   "title": "Faille de sécurité sur 239 modèles de PC portables Asus : le constructeur revoit ses consignes",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/faille-de-securite-sur-239-modeles-de-pc-portables-asus-le-constructeur-revoit-ses-consignes",
+   "summary": "Une vulnérabilité dans le pilote de pavé tactile de plusieurs générations de PC portables Asus permet une élévation de privilèges sous Windows. Après avoir préconisé l'abandon des machines concernées, le constructeur recommande désormais…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "cyber",
+   "published": "2026-12-31T13:15:00Z",
+   "image": "https://cdn.overlord.media/asus_faille_pilote_pave_tactile_cve_2026_137719_1f4af939fb.jpg"
+  },
   {
    "id": "ba56ad4c53f4",
    "title": "Cryptographie post-quantique : la NSA liste les algorithmes à remplacer en priorité",

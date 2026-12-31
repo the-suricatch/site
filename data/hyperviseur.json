@@ -1,7 +1,18 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-28T17:08:34Z",
+ "updated": "2026-12-31T14:17:44Z",
  "articles": [
+  {
+   "id": "d9f9f4178281",
+   "title": "Puces IA : Broadcom et OCI s’adonnent aussi aux financements circulaires",
+   "url": "https://www.lemagit.fr/actualites/366656031/Puces-AI-Broadcom-et-OCI-sadonnent-aussi-aux-financements-circulaires",
+   "summary": "Broadcom prêtera 15,7 milliards de dollars à l’hyperscaler d’Oracle pour qu’il puisse lui acheter les puces Jalapeño qu’OpenAI lui avait commandées. Une pratique hasardeuse qui a failli coûter son poste au patron de Nvidia.",
+   "author": "",
+   "source": "lemagit",
+   "category": "hyperviseur",
+   "published": "2026-12-31T08:23:00Z",
+   "image": ""
+  },
   {
    "id": "7fe86f5ebfbf",
    "title": "Proxmox Backup Server (PBS) : le guide complet pour sauvegarder Proxmox VE",

@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-31T10:04:24Z",
+ "updated": "2026-12-31T14:17:44Z",
  "articles": [
+  {
+   "id": "ebad49b9c2d5",
+   "title": "Salaires : combien a rapporté l’IA en 2026 ?",
+   "url": "https://www.lemagit.fr/actualites/366656252/Salaires-combien-a-rapporte-lIA-en-2026",
+   "summary": "Cette année, les salaires de l’IA n’ont pas progressé uniformément. Loin de là. Plusieurs baromètres montrent un marché qui paie l’industrialisation plus que la nouveauté. L’IT dans son ensemble se contente, elle, de hausses modestes.",
+   "author": "",
+   "source": "lemagit",
+   "category": "ia",
+   "published": "2026-12-31T08:48:00Z",
+   "image": ""
+  },
   {
    "id": "f426c20d000b",
    "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
