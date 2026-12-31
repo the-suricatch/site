@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T19:57:02Z",
+ "updated": "2026-12-31T20:55:41Z",
  "articles": [
+  {
+   "id": "d8e15388f739",
+   "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+   "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.",
+   "author": "David Weston",
+   "source": "ms-security-blog",
+   "category": "cyber",
+   "published": "2026-12-31T20:00:00Z",
+   "image": ""
+  },
   {
    "id": "dab43d25f3d4",
    "title": "GitHub Actions au ralenti ? GitHub corrigeait en urgence une faille de sécurité !",
