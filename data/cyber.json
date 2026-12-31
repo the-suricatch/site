@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T09:04:51Z",
+ "updated": "2026-12-31T10:04:24Z",
  "articles": [
   {
    "id": "949b0ea55ce6",
@@ -26,17 +26,6 @@
    "category": "cyber",
    "published": "2026-12-31T08:07:28Z",
    "image": "https://cdn.overlord.media/linux_faille_glibc_cve_2026_136270_ffee1d7402.jpg"
-  },
-  {
-   "id": "f426c20d000b",
-   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
-   "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source proche…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-31T07:45:00Z",
-   "image": "https://cdn.overlord.media/anthropic_claude_tentatives_intrusion_jpg_ded3ed0548.png"
   },
   {
    "id": "2718d59007ff",

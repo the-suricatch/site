@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-31T04:11:43Z",
+ "updated": "2026-12-31T10:04:24Z",
  "articles": [
+  {
+   "id": "f426c20d000b",
+   "title": "Après le piratage de Gemini, Reuters révèle des tentatives d'intrusion chez Anthropic",
+   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/apres-le-piratage-de-gemini-reuters-revele-des-tentatives-d-intrusion-chez-anthropic",
+   "summary": "L'éditeur de Claude a déjoué plusieurs tentatives d'intrusion similaires à celles rapportées par Google, selon Reuters. Aucun indice de vol de code source, de poids de modèles ou de données clients n'a été relevé, d'après une source proche…",
+   "author": "Mohamed Ali Souissi",
+   "source": "lmi-securite",
+   "category": "ia",
+   "published": "2026-12-31T07:45:00Z",
+   "image": "https://cdn.overlord.media/anthropic_claude_tentatives_intrusion_jpg_ded3ed0548.png"
+  },
   {
    "id": "ac01a926c772",
    "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
