@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-31T06:10:35Z",
+ "updated": "2026-12-31T17:57:27Z",
  "articles": [
+  {
+   "id": "0a6b5988fc2c",
+   "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
+   "url": "https://www.it-connect.fr/parcoursup-piratage-site-information-decembre-2026/",
+   "summary": "Le site d'information de Parcoursup a été piraté et 2 millions d'enregistrements sont en ligne. Candidats, comptes : voici ce que l'on sait.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-31T16:03:00Z",
+   "image": ""
+  },
   {
    "id": "fb9b482b0104",
    "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
