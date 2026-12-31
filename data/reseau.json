@@ -1,7 +1,18 @@
 {
  "category": "reseau",
- "updated": "2026-12-30T20:02:19Z",
+ "updated": "2026-12-31T11:57:10Z",
  "articles": [
+  {
+   "id": "051ce0b85132",
+   "title": "Stockage : le Fibre Channel se met au RDMA pour rester dans la course",
+   "url": "https://www.lemagit.fr/actualites/366656180/Stockage-le-Fibre-Channel-se-met-au-RDMA-pour-rester-dans-la-course",
+   "summary": "La nouvelle norme FC-RDMA doit permettre de réutiliser les baies de stockage de type FC dans les projets d’IA qui, sinon, auraient nécessité l’achat de nouvelles baies équipées de contrôleurs Nvidia. Arrive aussi un FC-NVMe-3 plus…",
+   "author": "",
+   "source": "lemagit",
+   "category": "reseau",
+   "published": "2026-12-31T06:49:00Z",
+   "image": ""
+  },
   {
    "id": "32acd9e28ec0",
    "title": "Des milliers d'iPhone infectés : six mois de journaux réseau à examiner",
