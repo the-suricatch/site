@@ -1,18 +1,7 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T03:06:47Z",
+ "updated": "2026-12-31T04:11:43Z",
  "articles": [
-  {
-   "id": "ac01a926c772",
-   "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
-   "url": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
-   "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir.",
-   "author": "Florian BURNEL",
-   "source": "it-connect",
-   "category": "cyber",
-   "published": "2026-12-31T02:24:41Z",
-   "image": ""
-  },
   {
    "id": "7f722788475c",
    "title": "VMware vCenter : une faille corrigée mi-décembre est désormais exploitée (CVE-2026-149566)",
