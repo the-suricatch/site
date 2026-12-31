@@ -1,7 +1,21 @@
 {
  "category": "systemes",
- "updated": "2026-12-30T21:57:07Z",
+ "updated": "2026-12-31T06:10:35Z",
  "articles": [
+  {
+   "id": "fb9b482b0104",
+   "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+   "url": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+   "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2026-12-31T05:00:00Z",
+   "image": "",
+   "cves": [
+    "CVE-2026-157840"
+   ]
+  },
   {
    "id": "6fd509a6ae96",
    "title": "La fondation Apache piratée à cause d’une démo en ligne avec un accès administrateur",

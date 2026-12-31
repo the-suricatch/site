@@ -1,19 +1,19 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T05:13:52Z",
+ "updated": "2026-12-31T06:10:35Z",
  "articles": [
   {
-   "id": "fb9b482b0104",
-   "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
-   "url": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
-   "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel.",
+   "id": "2718d59007ff",
+   "title": "Faille du touchpad ASUS : non, il ne faut pas abandonner 239 modèles de PC portables",
+   "url": "https://www.it-connect.fr/asus-faille-touchpad-cve-2026-137719/",
+   "summary": "Une faille sans correctif touche 239 modèles de PC portables ASUS. Faut-il les abandonner ? La consigne a changé : voici ce qu'il faut savoir.",
    "author": "Florian BURNEL",
    "source": "it-connect",
    "category": "cyber",
-   "published": "2026-12-31T05:00:00Z",
+   "published": "2026-12-31T06:00:00Z",
    "image": "",
    "cves": [
-    "CVE-2026-157840"
+    "CVE-2026-137719"
    ]
   },
   {
