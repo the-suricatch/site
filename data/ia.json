@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2027-01-01T15:06:01Z",
+ "updated": "2027-01-01T23:49:47Z",
  "articles": [
+  {
+   "id": "0c3a082d8fc1",
+   "title": "Vos conversations avec Claude n’étaient pas si privées : leurs titres partaient chez un prestataire",
+   "url": "https://www.it-connect.fr/claude-titres-conversations-sift-anthropic/",
+   "summary": "Anthropic a transmis à Sift les titres des conversations Claude de juin 2024 à décembre 2026. Données, services concernés : voici ce qu'il faut savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2027-01-01T23:15:00Z",
+   "image": ""
+  },
   {
    "id": "feb231aef30f",
    "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",

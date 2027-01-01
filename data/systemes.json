@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2026-12-31T17:57:27Z",
+ "updated": "2027-01-01T23:49:47Z",
  "articles": [
+  {
+   "id": "487e2d6dec3a",
+   "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
+   "url": "https://www.it-connect.fr/caisse-epargne-banque-populaire-ipaidthat-iban/",
+   "summary": "La Caisse d'Épargne et Banque Populaire alertent leurs clients pros : des IBAN ont pu être exposés chez iPaidThat. Risques, réflexes : voici l'essentiel.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2027-01-01T22:13:44Z",
+   "image": ""
+  },
   {
    "id": "0a6b5988fc2c",
    "title": "Parcoursup : le site d’information piraté, 2 millions d’enregistrements publiés par 0xRuby",
