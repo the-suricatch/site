@@ -1,6 +1,6 @@
 {
  "category": "cloud",
- "updated": "2026-12-31T17:57:27Z",
+ "updated": "2027-01-01T17:50:11Z",
  "articles": [
   {
    "id": "866a644b3aa4",
@@ -333,17 +333,6 @@
    "source": "azure-updates",
    "category": "cloud",
    "published": "2026-12-03T17:00:34Z",
-   "image": ""
-  },
-  {
-   "id": "e5dddb8e9627",
-   "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance",
-   "url": "https://azure.microsoft.com/updates?id=582395",
-   "summary": "Shared capacity for Azure Virtual Network routing appliance is now available in public preview, enabling customers to share provisioned network bandwidth across multiple routing appliances within the same Azure region. Instead of reserving…",
-   "author": "",
-   "source": "azure-updates",
-   "category": "cloud",
-   "published": "2026-12-02T17:19:07Z",
    "image": ""
   }
  ]
