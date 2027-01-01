@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2027-01-01T13:16:31Z",
+ "updated": "2027-01-01T19:57:03Z",
  "articles": [
   {
    "id": "f3630c0d8b33",
@@ -568,6 +568,17 @@
    "title": "🟢 Libertic",
    "url": "https://bonjourlafuite.eu.org/#Libertic-2026-12-23",
    "summary": "Adresse email · Pseudonyme · Code postal · Année de naissance · Orientation sexuelle · Mot de passe hashé · Messages chats",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-23T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "2b0f00acc959",
+   "title": "🟢 My Little Box",
+   "url": "https://bonjourlafuite.eu.org/#My%20Little%20Box-2026-12-23",
+   "summary": "Adresse email · Mot de passe chiffré (🤷)",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
