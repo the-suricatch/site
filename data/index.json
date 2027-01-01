@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:13:36Z",
+ "updated": "2027-01-01T15:06:01Z",
  "retention_days": 30,
  "categories": [
   {
@@ -30,7 +30,7 @@
   {
    "id": "sauvegarde",
    "label": "Sauvegarde",
-   "count": 20
+   "count": 19
   },
   {
    "id": "hyperviseur",
@@ -45,7 +45,7 @@
   {
    "id": "ia",
    "label": "IA",
-   "count": 62
+   "count": 63
   },
   {
    "id": "autre",

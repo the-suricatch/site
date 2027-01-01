@@ -1,7 +1,18 @@
 {
  "category": "ia",
- "updated": "2026-12-31T23:50:20Z",
+ "updated": "2027-01-01T15:06:01Z",
  "articles": [
+  {
+   "id": "feb231aef30f",
+   "title": "Nuclei piégé par les agents IA de son propre éditeur : un voleur d’identifiants dans les templates officiels",
+   "url": "https://www.it-connect.fr/nuclei-templates-agents-ia-projectdiscovery/",
+   "summary": "Les agents IA de ProjectDiscovery ont glissé un voleur d'identifiants dans les templates Nuclei. Voici comment savoir si vos secrets sont exposés.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "ia",
+   "published": "2027-01-01T14:46:15Z",
+   "image": ""
+  },
   {
    "id": "533cad5da138",
    "title": "Grok 5 débarque en bêta : l’IA d’Elon Musk peut-elle rivaliser avec Claude et GPT ?",

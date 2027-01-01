@@ -1,6 +1,6 @@
 {
  "category": "sauvegarde",
- "updated": "2026-12-30T20:57:57Z",
+ "updated": "2027-01-01T15:06:01Z",
  "articles": [
   {
    "id": "548fd6294c5c",
@@ -219,22 +219,6 @@
     "CVE-2026-19216",
     "CVE-2026-19689",
     "CVE-2026-19690"
-   ]
-  },
-  {
-   "id": "dbff0254ec6b",
-   "title": "Synology-SA-26:23 Secure SignIn Service",
-   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_23",
-   "summary": "Synology has released a security update for the Secure SignIn Service package in DSM to address multiple vulnerabilities : CVE-2026-13637 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service…",
-   "author": "security@synology.com (Synology Security Team)",
-   "source": "synology-security",
-   "category": "sauvegarde",
-   "published": "2026-12-02T14:49:26Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-13615",
-    "CVE-2026-13637",
-    "CVE-2026-141947"
    ]
   }
  ]
