@@ -1,7 +1,18 @@
 {
  "category": "cyber",
- "updated": "2026-12-31T20:55:41Z",
+ "updated": "2027-01-01T16:01:26Z",
  "articles": [
+  {
+   "id": "64c381819b6a",
+   "title": "d0wnp0ur : ce kit de piratage cible les iPhone sous iOS 27 pour voler les cookies",
+   "url": "https://www.it-connect.fr/d0wnp0ur-kit-exploitation-ios-27-iphone/",
+   "summary": "Le kit d0wnp0ur vise les iPhone sous iOS 27.0 à 27.2.1 pour voler les cookies de Safari. Versions à installer, sessions à fermer : voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cyber",
+   "published": "2027-01-01T15:32:00Z",
+   "image": ""
+  },
   {
    "id": "d8e15388f739",
    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash",
