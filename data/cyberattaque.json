@@ -1,7 +1,73 @@
 {
  "category": "cyberattaque",
- "updated": "2027-01-01T01:29:23Z",
+ "updated": "2027-01-01T13:16:31Z",
  "articles": [
+  {
+   "id": "f3630c0d8b33",
+   "title": "🟢 Fitness Park",
+   "url": "https://bonjourlafuite.eu.org/#Fitness%20Park-2027-12-28",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Informations d’inscription · Abonnement · Identifiant d’accès · Fréquentation",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2027-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "c461592bb3f2",
+   "title": "🟠 ANTS",
+   "url": "https://bonjourlafuite.eu.org/#ANTS-2026-12-31",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-31T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "0c96f04d4c86",
+   "title": "🟢 Canal+",
+   "url": "https://bonjourlafuite.eu.org/#Canal%2B-2026-12-31",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-31T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "413a57453efc",
+   "title": "🟠 Parcoursup",
+   "url": "https://bonjourlafuite.eu.org/#Parcoursup-2026-12-31",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-31T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "7fb4a6725797",
+   "title": "🟢 Société des eaux de l’est",
+   "url": "https://bonjourlafuite.eu.org/#Soci%C3%A9t%C3%A9%20des%20eaux%20de%20l%E2%80%99est-2026-12-31",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-31T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "651e91c21d95",
+   "title": "🟢 Suez",
+   "url": "https://bonjourlafuite.eu.org/#Suez-2026-12-31",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-31T00:00:00Z",
+   "image": null
+  },
   {
    "id": "4861a7982a80",
    "title": "🟢 Neoness",
@@ -18,6 +84,17 @@
    "title": "🟢 Keepcool",
    "url": "https://bonjourlafuite.eu.org/#Keepcool-2026-12-30",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Numéro de pièce d’identité · IBAN · Mandat de prélèvement · Club de rattachement · Statut et numéro d’adhérent · Rythme de facturation · Code de…",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-30T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "b78bb9187879",
+   "title": "🟢 Ville de Paris",
+   "url": "https://bonjourlafuite.eu.org/#Ville%20de%20Paris-2026-12-30",
+   "summary": "Nom, prénom · Numéro de téléphone · Identifiant technique",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -146,6 +223,17 @@
    "image": null
   },
   {
+   "id": "9f663d1097ce",
+   "title": "🟢 Galeries Lafayette",
+   "url": "https://bonjourlafuite.eu.org/#Galeries%20Lafayette-2026-12-29",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Numéro de carte de fidélité · Liste des achats",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-29T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "6eaaabc75f94",
    "title": "🟢 Grand hôtel Abbatiale Bénobet",
    "url": "https://bonjourlafuite.eu.org/#Grand%20h%C3%B4tel%20Abbatiale%20B%C3%A9nobet-2026-12-28",
@@ -234,6 +322,17 @@
    "image": null
   },
   {
+   "id": "a21562597a55",
+   "title": "🟢 Skello",
+   "url": "https://bonjourlafuite.eu.org/#Skello-2026-12-28",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Adresse IP · IBAN · Numéro de sécurité sociale · Mot de passe chiffré (🤷) · Données de contrat · Information RH",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
    "id": "06810d18d896",
    "title": "🟢 Ultra Premium Direct",
    "url": "https://bonjourlafuite.eu.org/#Ultra%20Premium%20Direct-2026-12-27",
@@ -304,6 +403,17 @@
    "title": "🟢 KDDI France",
    "url": "https://bonjourlafuite.eu.org/#KDDI%20France-2026-12-25",
    "summary": "Comptes administrateurs · Hyperviseurs · Serveurs de sauvegarde · Mots de passe hashés · Secrets d’authentification · Base de données support · Messages échangés",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-25T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "da70feb1bdc4",
+   "title": "🟢 Banque Populaire",
+   "url": "https://bonjourlafuite.eu.org/#Banque%20Populaire-2026-12-25",
+   "summary": "Raison sociale · IBAN",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
@@ -755,6 +865,28 @@
    "title": "🟢 Régie Janin",
    "url": "https://bonjourlafuite.eu.org/#R%C3%A9gie%20Janin-2026-12-21",
    "summary": "Adresse emafil",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "c7874185ba0c",
+   "title": "🟢 Alumni IMT Nord Europe",
+   "url": "https://bonjourlafuite.eu.org/#Alumni%20IMT%20Nord%20Europe-2026-12-21",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-21T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "e54951b89703",
+   "title": "🟢 L’Atrium Event",
+   "url": "https://bonjourlafuite.eu.org/#L%E2%80%99Atrium%20Event-2026-12-21",
+   "summary": "Adresse email",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
