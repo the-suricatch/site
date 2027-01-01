@@ -1,6 +1,6 @@
 {
  "category": "hyperviseur",
- "updated": "2026-12-31T14:17:44Z",
+ "updated": "2027-01-01T14:13:36Z",
  "articles": [
   {
    "id": "d9f9f4178281",
@@ -201,17 +201,6 @@
    "source": "vmware-security",
    "category": "hyperviseur",
    "published": "2026-12-04T22:42:00Z",
-   "image": ""
-  },
-  {
-   "id": "0bbbe2404cad",
-   "title": "Proxmox Datacenter Manager 1.2 released!",
-   "url": "https://forum.proxmox.com/threads/proxmox-datacenter-manager-1-2-released.187923/",
-   "summary": "We are happy to announce the release of Proxmox Datacenter Manager 1.2! With this release, Proxmox Datacenter Manager covers many more of the day-to-day tasks you need across multiple clusters, all from a single central interface. Version…",
-   "author": "t.lamprecht",
-   "source": "proxmox-annonces",
-   "category": "hyperviseur",
-   "published": "2026-12-02T14:03:53Z",
    "image": ""
   }
  ]
