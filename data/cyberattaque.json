@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2027-01-02T01:21:57Z",
+ "updated": "2027-01-02T11:48:23Z",
  "articles": [
   {
    "id": "f3630c0d8b33",
@@ -11,6 +11,28 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2027-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "198677095e03",
+   "title": "🟢 La Seynoise des Eaux",
+   "url": "https://bonjourlafuite.eu.org/#La%20Seynoise%20des%20Eaux-2027-01-02",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2027-01-02T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "ec629111a4ee",
+   "title": "🟢 Société des eaux de l’ouest parisien (SEOP)",
+   "url": "https://bonjourlafuite.eu.org/#Soci%C3%A9t%C3%A9%20des%20eaux%20de%20l%E2%80%99ouest%20parisien%20(SEOP)-2027-01-02",
+   "summary": "",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2027-01-02T00:00:00Z",
    "image": null
   },
   {
@@ -326,6 +348,17 @@
    "title": "🟢 Skello",
    "url": "https://bonjourlafuite.eu.org/#Skello-2026-12-28",
    "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Adresse IP · IBAN · Numéro de sécurité sociale · Mot de passe chiffré (🤷) · Données de contrat · Information RH",
+   "author": "",
+   "source": "bonjour-la-fuite",
+   "category": "cyberattaque",
+   "published": "2026-12-28T00:00:00Z",
+   "image": null
+  },
+  {
+   "id": "392f6cff62a3",
+   "title": "🟢 Fitness Park",
+   "url": "https://bonjourlafuite.eu.org/#Fitness%20Park-2026-12-28",
+   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Date de naissance · Informations d’inscription · Abonnement · Identifiant d’accès · Fréquentation",
    "author": "",
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
