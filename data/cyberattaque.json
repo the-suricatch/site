@@ -1,6 +1,6 @@
 {
  "category": "cyberattaque",
- "updated": "2027-01-01T19:57:03Z",
+ "updated": "2027-01-02T01:21:57Z",
  "articles": [
   {
    "id": "f3630c0d8b33",
@@ -2013,61 +2013,6 @@
    "source": "bonjour-la-fuite",
    "category": "cyberattaque",
    "published": "2026-12-04T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "ebd1ce2562ff",
-   "title": "🟢 Socram Banque",
-   "url": "https://bonjourlafuite.eu.org/#Socram%20Banque-2026-12-03",
-   "summary": "Nom, prénom · Date de naissance · Coordonnées · Catégorie socio-professionnel · Nature des revenus · Charges déclarés · Mandats SEPA",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-12-03T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "112ed4768dc0",
-   "title": "🟢 Tudigo",
-   "url": "https://bonjourlafuite.eu.org/#Tudigo-2026-12-03",
-   "summary": "Fiche contact",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-12-03T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "b36f9be55375",
-   "title": "🟢 Lendahand",
-   "url": "https://bonjourlafuite.eu.org/#Lendahand-2026-12-03",
-   "summary": "Nom · Adresse email · IBAN",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-12-03T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "3c7705116f6e",
-   "title": "🟢 Aqua Technique",
-   "url": "https://bonjourlafuite.eu.org/#Aqua%20Technique-2026-12-03",
-   "summary": "Nom, prénom · Adresse postale · Adresse email · Numéro de téléphone · Listes des commandes",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-12-03T00:00:00Z",
-   "image": null
-  },
-  {
-   "id": "2412c11495dd",
-   "title": "🟢 RESE",
-   "url": "https://bonjourlafuite.eu.org/#RESE-2026-12-03",
-   "summary": "Nom, prénom · Adresse postale · Référence du point de comptage · IBAN",
-   "author": "",
-   "source": "bonjour-la-fuite",
-   "category": "cyberattaque",
-   "published": "2026-12-03T00:00:00Z",
    "image": null
   }
  ]
