@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2027-01-02T08:58:24Z",
+ "updated": "2027-01-02T16:53:01Z",
  "articles": [
   {
    "id": "64c381819b6a",
@@ -1718,17 +1718,6 @@
    "category": "cyber",
    "published": "2026-12-03T17:00:00Z",
    "image": ""
-  },
-  {
-   "id": "1325a015ae06",
-   "title": "La NSA et huit géants de la tech pressent les entreprises de passer à la cryptographie post-quantique",
-   "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cryptographie-post-quantique-la-nsa-presse-les-organisations-d-accelerer-leur-migration",
-   "summary": "Après la divulgation de découvertes affectant la sécurité de certains systèmes cryptographiques, la NSA appelle à accélérer la transition vers la cryptographie post-quantique. L'agence américaine alerte particulièrement sur les équipements…",
-   "author": "Mohamed Ali Souissi",
-   "source": "lmi-securite",
-   "category": "cyber",
-   "published": "2026-12-03T16:52:52Z",
-   "image": "https://cdn.overlord.media/cryptographie_post_quantique_nsa_migration_rsa_bf316585c5.png"
   }
  ]
 }
