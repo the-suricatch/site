@@ -1,6 +1,6 @@
 {
  "category": "cyber",
- "updated": "2027-01-01T23:49:47Z",
+ "updated": "2027-01-02T03:01:04Z",
  "articles": [
   {
    "id": "64c381819b6a",
@@ -1729,17 +1729,6 @@
    "category": "cyber",
    "published": "2026-12-03T16:52:52Z",
    "image": "https://cdn.overlord.media/cryptographie_post_quantique_nsa_migration_rsa_bf316585c5.png"
-  },
-  {
-   "id": "63a9d84153c9",
-   "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-   "summary": "Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.",
-   "author": "Parth Jamodkar",
-   "source": "ms-security-blog",
-   "category": "cyber",
-   "published": "2026-12-03T02:34:26Z",
-   "image": ""
   }
  ]
 }
