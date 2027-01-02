@@ -1,6 +1,6 @@
 {
  "category": "sauvegarde",
- "updated": "2027-01-01T15:06:01Z",
+ "updated": "2027-01-02T07:18:06Z",
  "articles": [
   {
    "id": "548fd6294c5c",
@@ -199,27 +199,6 @@
    "category": "sauvegarde",
    "published": "2026-12-15T18:39:33Z",
    "image": ""
-  },
-  {
-   "id": "2e1d572b4888",
-   "title": "Synology-SA-26:24 Central Management System",
-   "url": "https://www.synology.com/en-global/support/security/Synology_SA_26_24",
-   "summary": "Synology has released a security update for the Central Management System package in DSM to address multiple vulnerabilities : CVE-2026-18919, CVE-2026-19214, CVE-2026-19215, and CVE-2026-19216 allow remote authenticated users to read or…",
-   "author": "security@synology.com (Synology Security Team)",
-   "source": "synology-security",
-   "category": "sauvegarde",
-   "published": "2026-12-03T06:57:55Z",
-   "image": "",
-   "cves": [
-    "CVE-2026-13660",
-    "CVE-2026-16549",
-    "CVE-2026-18919",
-    "CVE-2026-19214",
-    "CVE-2026-19215",
-    "CVE-2026-19216",
-    "CVE-2026-19689",
-    "CVE-2026-19690"
-   ]
   }
  ]
 }

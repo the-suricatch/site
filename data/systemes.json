@@ -1,7 +1,18 @@
 {
  "category": "systemes",
- "updated": "2027-01-01T23:49:47Z",
+ "updated": "2027-01-02T07:18:06Z",
  "articles": [
+  {
+   "id": "76c20d8ad235",
+   "title": "Ladybird sur Windows : ce navigateur open source n’utilise ni le moteur de Chrome, ni celui de Firefox",
+   "url": "https://www.it-connect.fr/ladybird-navigateur-windows-alpha/",
+   "summary": "Ladybird, le navigateur open source doté de son propre moteur, arrive sur Windows en alpha. Extensions, limites, installation : voici l'essentiel à savoir.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "systemes",
+   "published": "2027-01-02T06:30:00Z",
+   "image": ""
+  },
   {
    "id": "487e2d6dec3a",
    "title": "Caisse d’Épargne, Banque Populaire : des IBAN de pros potentiellement exposés suite à une cyberattaque",
