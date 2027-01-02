@@ -1,7 +1,18 @@
 {
  "category": "cloud",
- "updated": "2027-01-01T17:50:11Z",
+ "updated": "2027-01-02T08:58:24Z",
  "articles": [
+  {
+   "id": "e99a476fcb3c",
+   "title": "Cyberattaque chez Foxit : des documents eSign téléchargés et des secrets Entra ID exposés",
+   "url": "https://www.it-connect.fr/foxit-cyberattaque-esign-secrets-entra-id/",
+   "summary": "Cyberattaque chez Foxit : des documents eSign ont été téléchargés et des secrets Entra ID exposés. Voici les actions à mener pour vous protéger.",
+   "author": "Florian BURNEL",
+   "source": "it-connect",
+   "category": "cloud",
+   "published": "2027-01-02T06:00:00Z",
+   "image": ""
+  },
   {
    "id": "866a644b3aa4",
    "title": "Microsoft Defender XDR surveille les échecs de remédiation automatisée",
